@@ -1,6 +1,14 @@
 {
   "medical_news": [
     {
+      "title": "ブメリティはテクフィデラと何が違う？ 多発性硬化症の新しい飲み薬、ジロキシメルフマラート",
+      "url": "https://blog.ichisouzo-lab.com/entry/2026/11/30/011351",
+      "date": "2026-11-30",
+      "audience_label": "",
+      "summary": "「薬を飲み続けたいけれど、おなかの調子が悪い日がつらい」。",
+      "video": ""
+    },
+    {
       "title": "心と体が絡む不調の上手な向き合い方 — 受診のコツ・検査の受け止め方・脳を落ち着かせる工夫",
       "url": "https://blog.ichisouzo-lab.com/entry/2026/11/27/083122",
       "date": "2026-11-27",
@@ -15,14 +23,6 @@
       "audience_label": "",
       "summary": "肝細胞がんの治療は、がんの広がりと肝臓にどれだけ機能が残っているかで決まります。",
       "video": "iCBiRyRPAAs"
-    },
-    {
-      "title": "「ストレスでがんや認知症になる」は本当？ — 相関と因果の正しい見分け方",
-      "url": "https://blog.ichisouzo-lab.com/entry/2026/11/26/083458",
-      "date": "2026-11-26",
-      "audience_label": "",
-      "summary": "「強いストレスを受け続けると、がんや認知症になるのではないか」——。",
-      "video": "JGU-Na560aE"
     }
   ],
   "pro_tools": [
@@ -72,36 +72,36 @@
       "text": "178件：ツール71・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
     }
   },
-  "updated": "2026-11-26T23:49:52.757777+00:00",
+  "updated": "2026-11-29T22:09:55.488223+00:00",
   "weekly_picks": {
-    "week": "2026-11-23",
+    "week": "2026-11-30",
     "items": [
       {
-        "t": "働いているのに受診できない患者への支援｜手元資金がないときの公的制度",
-        "u": "https://blog.ichisouzo-lab.com/entry/2026/11/20/150844",
+        "t": "幸せとは何か｜哲学・脳科学・大規模研究が示す「3つの幸福」と今日からできる5つの習慣【脳神経内科医×Gemini 4 Argon High検証】",
+        "u": "https://blog.ichisouzo-lab.com/entry/2026/10/20/065900",
         "k": "記事",
-        "a": "both",
-        "d": "2026-11-20",
-        "img": "thumbs/articles/20261120-150844.webp",
-        "group": "https://blog.ichisouzo-lab.com/entry/2026/11/20/150844"
+        "a": "general",
+        "d": "2026-10-20",
+        "img": "thumbs/articles/20261020-065900.webp",
+        "group": "https://blog.ichisouzo-lab.com/entry/2026/10/20/065900"
       },
       {
-        "t": "PHPの脆弱性とは？｜一般の人がやること・クリニックHPの確認手順",
-        "u": "https://tools.ichisouzo-lab.com/infographics/php-vulnerability-clinic/",
+        "t": "2026年ノーベル生理学・医学賞「光遺伝学」",
+        "u": "https://tools.ichisouzo-lab.com/infographics/optogenetics-nobel-2026/",
         "k": "図解",
         "a": "general",
-        "d": "2026-10-22",
-        "img": "thumbs/php-vulnerability-clinic.webp",
-        "group": "https://blog.ichisouzo-lab.com/entry/2026/10/22/111317"
+        "d": "2026-10-07",
+        "img": "thumbs/optogenetics-nobel-2026.webp",
+        "group": "https://blog.ichisouzo-lab.com/entry/2026/10/07/054649"
       },
       {
-        "t": "ASPECTS（脳梗塞急性期の早期虚血変化スコア）計算ツール",
-        "u": "https://tools.ichisouzo-lab.com/aspects_calculator.html",
+        "t": "神経学的診察所見 記載補助ツール（EBPD対応）",
+        "u": "https://tools.ichisouzo-lab.com/neuro_exam_helper.html",
         "k": "ツール",
         "a": "professional",
         "d": "",
         "img": "",
-        "group": "https://tools.ichisouzo-lab.com/aspects_calculator.html"
+        "group": "https://tools.ichisouzo-lab.com/neuro_exam_helper.html"
       }
     ]
   },
