@@ -1,6 +1,14 @@
 {
- "cursor": 20,
+ "cursor": 21,
  "articles": {
+  "https://blog.ichisouzo-lab.com/entry/2026/12/01/073909": {
+   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261201/20261201074418.png",
+   "img": "thumbs/articles/20261201-073909.webp"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/12/01/041713": {
+   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261201/20261201041848.png",
+   "img": "thumbs/articles/20261201-041713.webp"
+  },
   "https://blog.ichisouzo-lab.com/entry/2026/11/30/011351": {
    "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261130/20261130023859.png",
    "img": "thumbs/articles/20261130-011351.webp"
