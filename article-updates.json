@@ -1,5 +1,15 @@
 [
   {
+    "id": "brain-mri-beginners-video-20261202",
+    "date": "2026-12-02",
+    "updated_at": "2026-12-02T07:25:24+09:00",
+    "title": "研修医のための頭部MRI読影入門：基本から学ぶ第一歩",
+    "summary": "動画とスライドビューアー（全12枚）を追加しました。実際のMRIで、撮像法ごとの見どころ、断面、代表的な病変と当直での読影手順を確認できます。",
+    "url": "https://blog.ichisouzo-lab.com/entry/2025/03/27/181507",
+    "public_verified": true,
+    "evidence": "2026-12-02T07:25:24+09:00 はてな公開記事で iframe・VideoObject 各1件と直下のスライドリンクを確認。YouTube GAOPwcxKMhQ（限定公開・埋め込み可）とスライドビューアー（全12枚、HTTP 200・配信画像の照合済み）。証跡 medical-content/youtube-slides/brain-mri-beginners/work/digest-20261202/publishing-20261202/embed-verification.json と viewer-http-check.json。"
+  },
+  {
     "id": "mind-body-06-practical-coping-20261127-video",
     "date": "2026-11-27",
     "updated_at": "2026-11-27T08:31:22+09:00",
