@@ -1,38 +1,38 @@
 {
   "medical_news": [
     {
+      "title": "片側の周期性放電・IICの高齢患者をどう扱うか｜様子観察・ベンゾジアゼピン試験・増量を文献で考える",
+      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/02/101710",
+      "date": "2026-12-02",
+      "audience_label": "",
+      "summary": "高齢で、もともとの認知機能ははっきりしない。",
+      "video": ""
+    },
+    {
+      "title": "言葉を変えれば、思考が変わる――医療対話とアンガーマネジメントに役立つ言い換え100選",
+      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/02/093358",
+      "date": "2026-12-02",
+      "audience_label": "",
+      "summary": "「なんでできないの？」。",
+      "video": "brqg98WSzG8"
+    },
+    {
       "title": "医療現場の怒りと不機嫌をどう扱うか？　感情労働・アンガーマネジメント・傾聴を研修から考える",
       "url": "https://blog.ichisouzo-lab.com/entry/2026/12/01/073909",
       "date": "2026-12-01",
       "audience_label": "",
       "summary": "「どうして、もっと早く言ってくれなかったの？」。",
       "video": ""
-    },
-    {
-      "title": "てんかん重積の脳波とMRI｜興奮優位の波形とASLの撮像時期",
-      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/01/041713",
-      "date": "2026-12-01",
-      "audience_label": "",
-      "summary": "脳波に側方性周期性放電が現れたとき、その名前に加えて、鋭い成分や重なる速波にも注目すると、DWIやFLAIRで異常が見つかりやすいかを考える手がかりが得られます。",
-      "video": "MlQu0cGGcaw"
-    },
-    {
-      "title": "ブメリティはテクフィデラと何が違う？ 多発性硬化症の新しい飲み薬、ジロキシメルフマラート",
-      "url": "https://blog.ichisouzo-lab.com/entry/2026/11/30/011351",
-      "date": "2026-11-30",
-      "audience_label": "",
-      "summary": "「薬を飲み続けたいけれど、おなかの調子が悪い日がつらい」。",
-      "video": "I8ICyLy5VFE"
     }
   ],
   "pro_tools": [
     {
-      "url": "https://tools.ichisouzo-lab.com/diplopia-differential.html",
-      "label": "成人の複視｜初診時の鑑別支援"
+      "url": "https://tools.ichisouzo-lab.com/paraphrase_quiz.html",
+      "label": "言い換えクイズ"
     },
     {
-      "url": "https://tools.ichisouzo-lab.com/warfarin_dose_adjuster.html",
-      "label": "ワーファリン用量調整の提案"
+      "url": "https://tools.ichisouzo-lab.com/diplopia-differential.html",
+      "label": "成人の複視｜初診時の鑑別支援"
     },
     {
       "url": "https://tools.ichisouzo-lab.com/hyponatremia.html",
@@ -72,7 +72,7 @@
       "text": "178件：ツール71・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
     }
   },
-  "updated": "2026-12-01T05:46:32.932350+00:00",
+  "updated": "2026-12-02T06:52:54.411509+00:00",
   "weekly_picks": {
     "week": "2026-11-30",
     "items": [
@@ -107,19 +107,19 @@
   },
   "latest_videos": [
     {
+      "id": "GAOPwcxKMhQ",
+      "title": "研修医のための頭部MRI読影入門｜実際のMRIで学ぶ読影の順序",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "brqg98WSzG8",
+      "title": "言葉を変えれば、思考が変わる｜言い換え100選ダイジェスト",
+      "date": "2026-12-02"
+    },
+    {
       "id": "MlQu0cGGcaw",
       "title": "てんかん重積の脳波とMRI｜波形は画像異常を予測する？",
       "date": "2026-12-01"
-    },
-    {
-      "id": "I8ICyLy5VFE",
-      "title": "ブメリティとテクフィデラの違い｜多発性硬化症の飲み薬と、飲み始めの胃腸症状",
-      "date": "2026-11-30"
-    },
-    {
-      "id": "lipaGAb_TIc",
-      "title": "心と体が絡む不調の上手な向き合い方｜受診のコツ・検査の受け止め方・脳を落ち着かせる工夫【脳神経内科医が解説】",
-      "date": "2026-11-27"
     }
   ]
 }

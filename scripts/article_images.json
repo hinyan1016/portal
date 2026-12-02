@@ -1,6 +1,18 @@
 {
- "cursor": 21,
+ "cursor": 22,
  "articles": {
+  "https://blog.ichisouzo-lab.com/entry/2026/12/02/101735": {
+   "src": "https://tools.ichisouzo-lab.com/infographics/personal-ai-agents-20261202/infographic.png",
+   "img": "thumbs/articles/20261202-101735.webp"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/12/02/101710": {
+   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261202/20261202101703.png",
+   "img": "thumbs/articles/20261202-101710.webp"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/12/02/093358": {
+   "src": "https://tools.ichisouzo-lab.com/infographics/anger-paraphrase-100/gif-v2/completed.png",
+   "img": "thumbs/articles/20261202-093358.webp"
+  },
   "https://blog.ichisouzo-lab.com/entry/2026/12/01/073909": {
    "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261201/20261201074418.png",
    "img": "thumbs/articles/20261201-073909.webp"
