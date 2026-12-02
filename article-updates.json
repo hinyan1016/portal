@@ -1,5 +1,15 @@
 [
   {
+    "id": "anger-paraphrase-100-video-20261202",
+    "date": "2026-12-02",
+    "updated_at": "2026-12-02T13:59:34+09:00",
+    "title": "言葉を変えれば、思考が変わる――医療対話とアンガーマネジメントに役立つ言い換え100選",
+    "summary": "動画とスライドビューアー（全16枚）を追加しました。職場・診察室・自分自身に向けた言い換えの要点を約9分の動画で確認でき、言い換えクイズへのリンクも概要欄に載せています。",
+    "url": "https://blog.ichisouzo-lab.com/entry/2026/12/02/093358",
+    "public_verified": true,
+    "evidence": "2026-12-02T13:59:44+09:00 はてな公開記事で iframe・VideoObject 各1件とその直下のスライドリンク1件を確認（URL・公開日・カテゴリー不変）。YouTube brqg98WSzG8（一般公開・埋め込み可・API再取得で概要欄一致）とスライドビューアー（全16枚、HTTP 200・配信画像18点の照合済み）。証跡 medical-content/youtube-slides/anger-paraphrase-100/work/digest-20261202/publishing-20261202/embed-verification.json・viewer-http-check.json・youtube-verified.json。"
+  },
+  {
     "id": "brain-mri-beginners-video-20261202",
     "date": "2026-12-02",
     "updated_at": "2026-12-02T07:25:24+09:00",
