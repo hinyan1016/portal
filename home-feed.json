@@ -1,6 +1,14 @@
 {
   "medical_news": [
     {
+      "title": "手術前の「自己血貯血」のあと、体をどう整える？ ― 水分・鉄・食事・生活の注意を指針から解説",
+      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/02/225729",
+      "date": "2026-12-02",
+      "audience_label": "",
+      "summary": "人工関節や脊椎の手術、婦人科・産科の手術など、出血が見込まれる予定手術の前に、自分の血液をあらかじめ採って保存しておく方法が貯血式自己血輸血です。",
+      "video": ""
+    },
+    {
       "title": "片側の周期性放電・IICの高齢患者をどう扱うか｜様子観察・ベンゾジアゼピン試験・増量を文献で考える",
       "url": "https://blog.ichisouzo-lab.com/entry/2026/12/02/101710",
       "date": "2026-12-02",
@@ -15,14 +23,6 @@
       "audience_label": "",
       "summary": "「なんでできないの？」。",
       "video": "brqg98WSzG8"
-    },
-    {
-      "title": "医療現場の怒りと不機嫌をどう扱うか？　感情労働・アンガーマネジメント・傾聴を研修から考える",
-      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/01/073909",
-      "date": "2026-12-01",
-      "audience_label": "",
-      "summary": "「どうして、もっと早く言ってくれなかったの？」。",
-      "video": ""
     }
   ],
   "pro_tools": [
@@ -58,21 +58,21 @@
     }
   ],
   "offline": {
-    "version": "v1.5",
-    "date": "2026-11-01",
-    "release_url": "https://github.com/hinyan1016/medical-ddx-tools/releases/tag/offline-v1.5",
+    "version": "v1.6",
+    "date": "2026-12-03",
+    "release_url": "https://github.com/hinyan1016/medical-ddx-tools/releases/tag/offline-v1.6",
     "full": {
-      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.5/ichisouzo-offline-v1.5-20261101.zip",
-      "size_mb": 254.5,
-      "text": "437件：ツール71・症状チェッカー30・ハンドアウト77（HTMLと印刷用PDF）・図解259"
+      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.6/ichisouzo-offline-v1.6-20261203.zip",
+      "size_mb": 1108.0,
+      "text": "586件：ツール82・症状チェッカー30・ハンドアウト77（HTMLと印刷用PDF）・図解397"
     },
     "lite": {
-      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.5/ichisouzo-offline-lite-v1.5-20261101.zip",
-      "size_mb": 12.2,
-      "text": "178件：ツール71・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
+      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.6/ichisouzo-offline-lite-v1.6-20261203.zip",
+      "size_mb": 12.8,
+      "text": "189件：ツール82・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
     }
   },
-  "updated": "2026-12-02T06:52:54.411509+00:00",
+  "updated": "2026-12-02T22:56:52.356888+00:00",
   "weekly_picks": {
     "week": "2026-11-30",
     "items": [

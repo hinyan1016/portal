@@ -1,6 +1,10 @@
 {
- "cursor": 22,
+ "cursor": 23,
  "articles": {
+  "https://blog.ichisouzo-lab.com/entry/2026/12/02/225729": {
+   "src": "https://tools.ichisouzo-lab.com/infographics/autologous-blood-donation-aftercare/v3/completed.png",
+   "img": "thumbs/articles/20261202-225729.webp"
+  },
   "https://blog.ichisouzo-lab.com/entry/2026/12/02/101735": {
    "src": "https://tools.ichisouzo-lab.com/infographics/personal-ai-agents-20261202/infographic.png",
    "img": "thumbs/articles/20261202-101735.webp"
