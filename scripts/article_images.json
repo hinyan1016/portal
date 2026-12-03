@@ -1,6 +1,10 @@
 {
- "cursor": 23,
+ "cursor": 24,
  "articles": {
+  "https://blog.ichisouzo-lab.com/entry/2026/12/03/114448": {
+   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261203/20261203150709.png",
+   "img": "thumbs/articles/20261203-114448.webp"
+  },
   "https://blog.ichisouzo-lab.com/entry/2026/12/02/225729": {
    "src": "https://tools.ichisouzo-lab.com/infographics/autologous-blood-donation-aftercare/v3/completed.png",
    "img": "thumbs/articles/20261202-225729.webp"
@@ -2718,7 +2722,7 @@
    "img": "thumbs/articles/20260110-025002.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2026/01/10/024125": {
-   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20260109/20260109165018.png",
+   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261123/20261123215155.png",
    "img": "thumbs/articles/20260110-024125.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2026/01/08/181551": {
