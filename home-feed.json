@@ -1,6 +1,14 @@
 {
   "medical_news": [
     {
+      "title": "無症候性WPW症候群を深掘り整理｜健診で毎回指摘される人が知っておくべき最新根拠と実務",
+      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/04/164246",
+      "date": "2026-12-04",
+      "audience_label": "",
+      "summary": "私自身も健康診断の心電図で昔からWPWと指摘されてきました。",
+      "video": "jtH0sOw6qD4"
+    },
+    {
       "title": "身寄りのない高齢者が脳卒中で食べられないとき｜経鼻胃管・胃瘻をどう決めるか",
       "url": "https://blog.ichisouzo-lab.com/entry/2026/12/03/114448",
       "date": "2026-12-03",
@@ -15,24 +23,16 @@
       "audience_label": "",
       "summary": "人工関節や脊椎の手術、婦人科・産科の手術など、出血が見込まれる予定手術の前に、自分の血液をあらかじめ採って保存しておく方法が貯血式自己血輸血です。",
       "video": ""
-    },
-    {
-      "title": "片側の周期性放電・IICの高齢患者をどう扱うか｜様子観察・ベンゾジアゼピン試験・増量を文献で考える",
-      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/02/101710",
-      "date": "2026-12-02",
-      "audience_label": "",
-      "summary": "高齢で、もともとの認知機能ははっきりしない。",
-      "video": ""
     }
   ],
   "pro_tools": [
     {
-      "url": "https://tools.ichisouzo-lab.com/paraphrase_quiz.html",
-      "label": "言い換えクイズ"
+      "url": "https://tools.ichisouzo-lab.com/general_exam_helper.html",
+      "label": "一般診察所見 記載補助"
     },
     {
-      "url": "https://tools.ichisouzo-lab.com/diplopia-differential.html",
-      "label": "成人の複視｜初診時の鑑別支援"
+      "url": "https://tools.ichisouzo-lab.com/paraphrase_quiz.html",
+      "label": "言い換えクイズ"
     },
     {
       "url": "https://tools.ichisouzo-lab.com/hyponatremia.html",
@@ -72,7 +72,7 @@
       "text": "189件：ツール82・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
     }
   },
-  "updated": "2026-12-03T11:30:41.431435+00:00",
+  "updated": "2026-12-04T08:44:48.474231+00:00",
   "weekly_picks": {
     "week": "2026-11-30",
     "items": [
@@ -107,6 +107,11 @@
   },
   "latest_videos": [
     {
+      "id": "jtH0sOw6qD4",
+      "title": "無症候性WPW症候群｜健診で指摘されたときの考え方と最新エビデンス【医師解説】",
+      "date": "2026-12-04"
+    },
+    {
       "id": "hZKilL53ZX8",
       "title": "脳卒中後の経鼻胃管と胃瘻｜身寄りがない人の意思決定",
       "date": "2026-12-03"
@@ -114,11 +119,6 @@
     {
       "id": "GAOPwcxKMhQ",
       "title": "研修医のための頭部MRI読影入門｜実際のMRIで学ぶ読影の順序",
-      "date": "2026-12-02"
-    },
-    {
-      "id": "brqg98WSzG8",
-      "title": "言葉を変えれば、思考が変わる｜言い換え100選ダイジェスト",
       "date": "2026-12-02"
     }
   ]
