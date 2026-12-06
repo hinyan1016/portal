@@ -2,12 +2,12 @@
   {
     "id": "sentei-ryoyo-zentaizo-video-20261207",
     "date": "2026-12-07",
-    "updated_at": "2026-12-07T03:53:48+09:00",
+    "updated_at": "2026-12-07T08:34:00+09:00",
     "title": "選定療養費とは何か｜差額ベッドから先発薬・OTC類似薬まで、保険の「上乗せ」を原文で整理【2026年版】",
-    "summary": "動画とスライドビューアー（全18枚）を追加しました。差額ベッドや紹介状なしの大病院受診、先発医薬品、2027年3月から始まる一部保険外療養まで、記事全体の要点を約11分半の動画で確認できます。",
+    "summary": "動画とスライドビューアー（全18枚）を追加しました。さらに、Google Colabで作った「Colab作成版」の動画も加えました。差額ベッドや紹介状なしの大病院受診、先発医薬品、2027年3月から始まる一部保険外療養まで、記事全体の要点を約11分の動画で確認できます。",
     "url": "https://blog.ichisouzo-lab.com/entry/2026/12/07/003604",
     "public_verified": true,
-    "evidence": "2026-12-07T03:55+09:00 公開記事HTTP 200でYouTube iframe・動画構造化データ・ビューアーリンク各1件を確認（題名・URL・公開日時・カテゴリー不変をAtomPubで照合）。YouTube FtHgNx0iMOM（一般公開・埋め込み可・PT11M37S）、スライド全18枚。証跡 medical-content/youtube-slides/sentei-ryoyo-zentaizo/work/digest-20261207/publishing/。"
+    "evidence": "2026-12-07T03:55+09:00 公開記事HTTP 200でYouTube iframe・動画構造化データ・ビューアーリンク各1件を確認（題名・URL・公開日時・カテゴリー不変をAtomPubで照合）。YouTube FtHgNx0iMOM（一般公開・埋め込み可・PT11M37S）、スライド全18枚。証跡 medical-content/youtube-slides/sentei-ryoyo-zentaizo/work/digest-20261207/publishing/。 2026-12-07 Colab作成版 YouTube P9COwJSGyfg（一般公開・埋め込み可・PT11M26S）のiframeと動画構造化データ各1件を公開記事で確認（題名・URL・公開日時・カテゴリー不変をAtomPubで照合）。証跡 同 publishing/colab/。"
   },
   {
     "id": "eeg-birds-video-20261206",
