@@ -1,5 +1,15 @@
 [
   {
+    "id": "eeg-birds-video-20261206",
+    "date": "2026-12-06",
+    "updated_at": "2026-12-06T19:03:00+09:00",
+    "title": "脳波所見BIRDs (Brief Potentially Ictal Rhythmic Discharges) の臨床的意義と実践的アプローチ：ACNS 2021ガイドラインに基づく総説",
+    "summary": "動画とスライドビューアー（全16枚・PDF付き）を追加しました。CC BY 4.0原著EEG波形7図を各節へ掲載し、ACNS 2021の定義・良性異型波との鑑別・2HELPS2BによるcEEG判断を約11分の解説動画とスライド資料で整理しました。",
+    "url": "https://blog.ichisouzo-lab.com/entry/2025/07/05/072731",
+    "public_verified": true,
+    "evidence": "2026-12-06 公開記事 https://blog.ichisouzo-lab.com/entry/2025/07/05/072731（HTTP 200・Atom本文再GET一致）にて YouTube動画 ESo4OVcTISQ（public・サムネイル設定済み・VideoObject JSON-LD）のiframeと、直下のスライドビューアー https://tools.ichisouzo-lab.com/slides/eeg-birds/（全16枚・slides.pdf 3,270,376 bytes、medical-ddx-tools コミット a5f32c81）、およびCC BY 4.0無改変EEG原著7図の掲載を確認。"
+  },
+  {
     "id": "20261204-asymptomatic-wpw-syndrome",
     "date": "2026-12-04",
     "title": "無症候性WPW症候群を深掘り整理｜健診で毎回指摘される人が知っておくべき最新根拠と実務",
