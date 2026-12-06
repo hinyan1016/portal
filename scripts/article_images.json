@@ -1,6 +1,10 @@
 {
- "cursor": 30,
+ "cursor": 31,
  "articles": {
+  "https://blog.ichisouzo-lab.com/entry/2026/12/07/003604": {
+   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261207/20261207002840.png",
+   "img": "thumbs/articles/20261207-003604.webp"
+  },
   "https://blog.ichisouzo-lab.com/entry/2026/12/05/070639": {
    "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261205/20261205064443.png",
    "img": "thumbs/articles/20261205-070639.webp"
@@ -3466,11 +3470,11 @@
    "img": "thumbs/articles/20251002-071920.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/10/02/071355": {
-   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20251002/20251002112944.png",
+   "src": "https://tools.ichisouzo-lab.com/infographics/sleep-deprivation-alzheimers-brain-guide/v1/reveal.gif",
    "img": "thumbs/articles/20251002-071355.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/10/01/114844": {
-   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20260203/20260203082416.png",
+   "src": "https://tools.ichisouzo-lab.com/infographics/drug-shortage-neurology-4-realities-guide/v1/reveal.gif",
    "img": "thumbs/articles/20251001-114844.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/10/01/114329": {
@@ -3478,15 +3482,15 @@
    "img": "thumbs/articles/20251001-114329.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/10/01/091049": {
-   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20260426/20260426052642.png",
+   "src": "https://tools.ichisouzo-lab.com/infographics/drug-induced-aseptic-meningitis-public/original.png",
    "img": "thumbs/articles/20251001-091049.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/09/30/185649": {
-   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20260426/20260426052622.png",
+   "src": "https://tools.ichisouzo-lab.com/infographics/stroke-antiplatelet-ppi-pitfalls-guide/v1/reveal.gif",
    "img": "thumbs/articles/20250930-185649.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/09/30/185441": {
-   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20251217/20251217084426.png",
+   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261118/20261118100308.png",
    "img": "thumbs/articles/20250930-185441.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/09/30/120845": {
@@ -3494,11 +3498,11 @@
    "img": "thumbs/articles/20250930-120845.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/09/30/115652": {
-   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20250930/20250930121733.png",
+   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261123/20261123222602.png",
    "img": "thumbs/articles/20250930-115652.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/09/30/090235": {
-   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20260121/20260121091705.png",
+   "src": "https://tools.ichisouzo-lab.com/infographics/parkinsons-levodopa-gut-absorption/v1/reveal.gif",
    "img": "thumbs/articles/20250930-090235.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/09/30/090108": {
@@ -3530,7 +3534,7 @@
    "img": "thumbs/articles/20250925-094947.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/09/25/053256": {
-   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20251205/20251205071051.png",
+   "src": "https://tools.ichisouzo-lab.com/infographics/b137-glp1ra-cancer-risk-evidence/infographic.png",
    "img": "thumbs/articles/20250925-053256.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/09/24/145335": {
