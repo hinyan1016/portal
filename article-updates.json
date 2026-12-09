@@ -3158,5 +3158,14 @@
     "url": "https://blog.ichisouzo-lab.com/entry/2026/03/01/051721",
     "public_verified": true,
     "evidence": "修正版の動画と全16枚のスライド。YouTube: https://www.youtube.com/watch?v=26EBc51wra4"
+  },
+  {
+    "id": "stemirac-spinal-cord-injury-video-20261209",
+    "date": "2026-12-09",
+    "title": "脊髄損傷の再生医療ステミラック注の本承認｜審査報告書で読む「本当に期待できる」のか【医師向け】",
+    "summary": "動画とスライドビューアー（全18枚）を追加しました。本承認の根拠になった使用成績比較調査の結果と、年齢・施設・リハビリ量の偏り、自然回復の幅、安全性、受傷早期に臨床でできることまで、記事全体の要点を約12分の動画で確認できます。",
+    "url": "https://blog.ichisouzo-lab.com/entry/2026/12/09/164558",
+    "public_verified": true,
+    "evidence": "2026-12-09 YouTube W6zn-7i7H5M を限定公開で投稿（publishing/youtube-upload.log・youtube-verified.json）。記事に動画ブロックとビューアーへのリンクを追加（同一URL上書き・current/work/live_entry_before_put_20261209_231946.xml）。"
   }
 ]
