@@ -35,6 +35,10 @@
       "label": "言い換えクイズ"
     },
     {
+      "url": "https://tools.ichisouzo-lab.com/neuro_test_navigator.html",
+      "label": "NeuroFind 検査検索"
+    },
+    {
       "url": "https://tools.ichisouzo-lab.com/hyponatremia.html",
       "label": "低Na血症"
     },
@@ -72,7 +76,7 @@
       "text": "189件：ツール82・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
     }
   },
-  "updated": "2026-12-08T21:20:49.371904+00:00",
+  "updated": "2026-12-09T00:00:32.493401+00:00",
   "weekly_picks": {
     "week": "2026-12-07",
     "items": [
