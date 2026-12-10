@@ -1,28 +1,28 @@
 {
   "medical_news": [
     {
+      "title": "「意識のある全身けいれん」はあり得るか｜補足運動野発作・ミオクロニー発作・TMS／TMAまで原則と例外を整理",
+      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/10/101611",
+      "date": "2026-12-10",
+      "audience_label": "医師向け",
+      "summary": "この記事では、その原則と例外を、国際抗てんかん連盟（ILAE）の発作分類と症例研究から整理します。",
+      "video": "gqKkm2tzJYw"
+    },
+    {
+      "title": "一般診察×神経診察の記載補助ツール2種と制作過程｜非破壊ハイライト・矛盾チェック・EBPDから相互改善まで",
+      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/10/013950",
+      "date": "2026-12-10",
+      "audience_label": "医師向け",
+      "summary": "本記事では、ブラウザだけで無料利用できる「一般診察所見 記載補助ツール」と「神経学的診察所見 記載補助ツール（EBPD対応）」の2つのツールの使い分けと…",
+      "video": ""
+    },
+    {
       "title": "脊髄損傷の再生医療ステミラック注が本承認｜審査報告書で読む「本当に期待できる薬なのか」",
       "url": "https://blog.ichisouzo-lab.com/entry/2026/12/09/164558",
       "date": "2026-12-09",
       "audience_label": "医師向け",
       "summary": "脊髄損傷の再生医療等製品「ステミラック注」が、2026年11月16日に本承認されました3。",
       "video": "cQQGyMkPRJQ"
-    },
-    {
-      "title": "プロポフォール・ミダゾラムの適応外使用と保険｜審査情報提供事例で認められる場面と院内運用",
-      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/08/181857",
-      "date": "2026-12-08",
-      "audience_label": "医師向け",
-      "summary": "内視鏡検査の鎮静にミダゾラムを使う、難治性のてんかん重積にプロポフォールを使う。",
-      "video": "XRyQx7Q-tfQ"
-    },
-    {
-      "title": "災害時の1型糖尿病インスリン管理｜基礎インスリンは止めない・食べた量に合わせて打つ・血糖は少し高めでよい",
-      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/08/071615",
-      "date": "2026-12-08",
-      "audience_label": "",
-      "summary": "地震や水害で避難所に身を寄せると、食事がいつ配られるのか、どれだけ食べられるのかが分からなくなります。",
-      "video": "7kKhGU_L0E8"
     }
   ],
   "pro_tools": [
@@ -62,21 +62,21 @@
     }
   ],
   "offline": {
-    "version": "v1.6",
-    "date": "2026-12-03",
-    "release_url": "https://github.com/hinyan1016/medical-ddx-tools/releases/tag/offline-v1.6",
+    "version": "v1.8",
+    "date": "2026-12-10",
+    "release_url": "https://github.com/hinyan1016/medical-ddx-tools/releases/tag/offline-v1.8",
     "full": {
-      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.6/ichisouzo-offline-v1.6-20261203.zip",
-      "size_mb": 1108.0,
-      "text": "586件：ツール82・症状チェッカー30・ハンドアウト77（HTMLと印刷用PDF）・図解397"
+      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.8/ichisouzo-offline-v1.8-20261210.zip",
+      "size_mb": 1646.0,
+      "text": "851件：ツール83・症状チェッカー30・ハンドアウト77（HTMLと印刷用PDF）・図解661"
     },
     "lite": {
-      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.6/ichisouzo-offline-lite-v1.6-20261203.zip",
-      "size_mb": 12.8,
-      "text": "189件：ツール82・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
+      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.8/ichisouzo-offline-lite-v1.8-20261210.zip",
+      "size_mb": 12.9,
+      "text": "190件：ツール83・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
     }
   },
-  "updated": "2026-12-09T16:34:59.748500+00:00",
+  "updated": "2026-12-10T09:32:32.871178+00:00",
   "weekly_picks": {
     "week": "2026-12-07",
     "items": [
@@ -111,6 +111,11 @@
   },
   "latest_videos": [
     {
+      "id": "gqKkm2tzJYw",
+      "title": "意識のある全身けいれん｜補足運動野発作からTMS／TMAまで、原則と例外【医師向け】",
+      "date": "2026-12-10"
+    },
+    {
       "id": "cQQGyMkPRJQ",
       "title": "脊髄損傷の再生医療ステミラック注の本承認｜審査報告書で読む「本当に期待できる」のか【医師向け】",
       "date": "2026-12-10"
@@ -118,11 +123,6 @@
     {
       "id": "XRyQx7Q-tfQ",
       "title": "プロポフォール・ミダゾラムの適応外使用と保険｜審査で認められる場面と院内運用【医師向け】",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "26EBc51wra4",
-      "title": "生命維持治療の終了・差し控え｜4学会合同ガイドライン確定版",
       "date": "2026-12-09"
     }
   ]
