@@ -3167,5 +3167,15 @@
     "url": "https://blog.ichisouzo-lab.com/entry/2026/12/09/164558",
     "public_verified": true,
     "evidence": "2026-12-09 YouTube W6zn-7i7H5M を限定公開で投稿（publishing/youtube-upload.log・youtube-verified.json）。記事に動画ブロックとビューアーへのリンクを追加（同一URL上書き・current/work/live_entry_before_put_20261209_231946.xml）。 2026-12-10 先生の実聴指摘（slide-01 の「ステミラック注」の読み）で音声を差し替え、cQQGyMkPRJQ として限定公開で再投稿（publishing/youtube-upload-v2.log）。記事・ビューアーのリンクを差し替え（current/work/live_entry_before_put_20261210_012201.xml）。旧 W6zn-7i7H5M は非公開に変更。"
+  },
+  {
+    "id": "triphasic-waves-ncse-eeg-20261210",
+    "date": "2026-12-10",
+    "updated_at": "2026-12-10T09:44:00+09:00",
+    "title": "三相波の鑑別｜てんかん重積（NCSE）vs 代謝性脳症の脳波の見分け方",
+    "summary": "一次文献14件の再照合と最新化に加え、全体図インフォグラフィックと査読済みオープンアクセス論文（CC BY）の無改変実臨床脳波4図を追加しました。ACNS 2021用語やSalzburg基準、抗てんかん薬トライアル後の脳波変化を実波形とあわせて確認できます。",
+    "url": "https://blog.ichisouzo-lab.com/entry/2026/03/18/100922",
+    "public_verified": true,
+    "evidence": "2026-12-10 09:44 JST に同一URL上書き公開（simple_tool.py put 17179246901366122764 --allow-live-drift --apply）。未ログイン公開URLをPlaywright（PC 1280×900・Mobile 375×812）で確認し、図1（1536×1024）と無改変CC-BY実臨床脳波4図（図2〜5：gelisse2025_fig1.jpg, miao2026_fig6.jpg, shebani2023_fig3.jpg, shebani2023_fig4.jpg）、外部リンク2件（PMC11514898, PMC12274759）、参考文献14件の表示を照合済み。"
   }
 ]
