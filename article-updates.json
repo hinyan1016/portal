@@ -3177,5 +3177,14 @@
     "url": "https://blog.ichisouzo-lab.com/entry/2026/03/18/100922",
     "public_verified": true,
     "evidence": "2026-12-10 09:44 JST に同一URL上書き公開（simple_tool.py put 17179246901366122764 --allow-live-drift --apply）。未ログイン公開URLをPlaywright（PC 1280×900・Mobile 375×812）で確認し、図1（1536×1024）と無改変CC-BY実臨床脳波4図（図2〜5：gelisse2025_fig1.jpg, miao2026_fig6.jpg, shebani2023_fig3.jpg, shebani2023_fig4.jpg）、外部リンク2件（PMC11514898, PMC12274759）、参考文献14件の表示を照合済み。"
+  },
+  {
+    "id": "conscious-bilateral-convulsions-new-20261210",
+    "date": "2026-12-10",
+    "title": "「意識のある全身けいれん」はあり得るか｜補足運動野発作・ミオクロニー発作・TMS／TMAまで原則と例外を整理【医師向け】",
+    "summary": "動画とスライドビューアー（全15枚）を追加しました。両側の強直間代発作で意識が失われるしくみ、「シルビウス裂より上」という教えの由来、補足運動野発作やミオクロニー発作などの例外、高齢者のTMS／TMA、機能性発作と取り違えないための確かめ方を、約10分の動画で確認できます。",
+    "url": "https://blog.ichisouzo-lab.com/entry/2026/12/10/101611",
+    "public_verified": true,
+    "evidence": "2026-12-10 YouTube gqKkm2tzJYw を先生が公開で投稿（upload_youtube_generic.py --key conscious_bilateral_convulsions --privacy public）。ビューアーは medical-ddx-tools 03f22a38。記事は先生が post_blog_generic.py --post --publish で動画入りの本文を新規公開（entry 14729835035352743845）。08:46 の動画なしの下書き（entry 14729835035352710379）は下書きのまま残っている。"
   }
 ]
