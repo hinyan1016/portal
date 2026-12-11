@@ -1,6 +1,10 @@
 {
- "cursor": 36,
+ "cursor": 37,
  "articles": {
+  "https://blog.ichisouzo-lab.com/entry/2026/12/11/084232": {
+   "src": "https://tools.ichisouzo-lab.com/infographics/paroxysmal-kinesigenic-dyskinesia/infographic.webp",
+   "img": "thumbs/articles/20261211-084232.webp"
+  },
   "https://blog.ichisouzo-lab.com/entry/2026/12/10/101611": {
    "src": "https://tools.ichisouzo-lab.com/infographics/conscious-bilateral-convulsions/infographic.webp",
    "img": "thumbs/articles/20261210-101611.webp"
@@ -4230,7 +4234,7 @@
    "img": "thumbs/articles/20250628-082358.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/06/28/065657": {
-   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20251225/20251225043621.png",
+   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261124/20261124065906.png",
    "img": "thumbs/articles/20250628-065657.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/06/27/082841": {
@@ -4242,7 +4246,7 @@
    "img": "thumbs/articles/20250626-124237.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/06/26/115618": {
-   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20250626/20250626112311.png",
+   "src": "https://tools.ichisouzo-lab.com/infographics/enteral-formula-drug-vs-food/v2/completed.png",
    "img": "thumbs/articles/20250626-115618.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/06/25/072020": {
@@ -4262,7 +4266,7 @@
    "img": "thumbs/articles/20250624-194029.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/06/24/150207": {
-   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20250624/20250624141949.jpg",
+   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261123/20261123222258.png",
    "img": "thumbs/articles/20250624-150207.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/06/24/071852": {

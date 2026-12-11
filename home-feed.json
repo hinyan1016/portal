@@ -1,6 +1,14 @@
 {
   "medical_news": [
     {
+      "title": "運動誘発性舞踏アテトーゼ（PKD）の最新知見｜カルバマゼピン安定例でもフォロー終了を見直す理由",
+      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/11/084232",
+      "date": "2026-12-11",
+      "audience_label": "医師向け",
+      "summary": "「座った状態から急に立ち上がった瞬間、片側の手足が勝手にくねり出すが、数十秒で収まり意識は保たれる」。",
+      "video": ""
+    },
+    {
       "title": "「意識のある全身けいれん」はあり得るか｜補足運動野発作・ミオクロニー発作・TMS／TMAまで原則と例外を整理",
       "url": "https://blog.ichisouzo-lab.com/entry/2026/12/10/101611",
       "date": "2026-12-10",
@@ -15,14 +23,6 @@
       "audience_label": "医師向け",
       "summary": "本記事では、ブラウザだけで無料利用できる「一般診察所見 記載補助ツール」と「神経学的診察所見 記載補助ツール（EBPD対応）」の2つのツールの使い分けと…",
       "video": ""
-    },
-    {
-      "title": "脊髄損傷の再生医療ステミラック注が本承認｜審査報告書で読む「本当に期待できる薬なのか」",
-      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/09/164558",
-      "date": "2026-12-09",
-      "audience_label": "医師向け",
-      "summary": "脊髄損傷の再生医療等製品「ステミラック注」が、2026年11月16日に本承認されました3。",
-      "video": "cQQGyMkPRJQ"
     }
   ],
   "pro_tools": [
@@ -62,21 +62,21 @@
     }
   ],
   "offline": {
-    "version": "v1.8",
-    "date": "2026-12-10",
-    "release_url": "https://github.com/hinyan1016/medical-ddx-tools/releases/tag/offline-v1.8",
+    "version": "v1.9",
+    "date": "2026-12-11",
+    "release_url": "https://github.com/hinyan1016/medical-ddx-tools/releases/tag/offline-v1.9",
     "full": {
-      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.8/ichisouzo-offline-v1.8-20261210.zip",
-      "size_mb": 1646.0,
-      "text": "851件：ツール83・症状チェッカー30・ハンドアウト77（HTMLと印刷用PDF）・図解661"
+      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.9/ichisouzo-offline-v1.9-20261211.zip",
+      "size_mb": 1016.4,
+      "text": "861件：ツール83・症状チェッカー30・ハンドアウト77（HTMLと印刷用PDF）・図解671"
     },
     "lite": {
-      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.8/ichisouzo-offline-lite-v1.8-20261210.zip",
+      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.9/ichisouzo-offline-lite-v1.9-20261211.zip",
       "size_mb": 12.9,
       "text": "190件：ツール83・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
     }
   },
-  "updated": "2026-12-10T09:32:32.871178+00:00",
+  "updated": "2026-12-11T07:37:14.913262+00:00",
   "weekly_picks": {
     "week": "2026-12-07",
     "items": [
