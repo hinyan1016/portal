@@ -10,6 +10,15 @@
     "evidence": "2026-12-11 はてなブログ公開投稿（entry 14729835035353178561・https://blog.ichisouzo-lab.com/entry/2026/12/11/084232）。YouTube yZiz_WDVaFE（限定公開・埋め込み可・PT9M55S）、スライドビューアー全15枚・インフォグラフィック拡大ページ（medical-ddx-tools 604bf242）。証跡 medical-content/youtube-slides/paroxysmal-kinesigenic-dyskinesia/work/digest-20261210/publishing/。"
   },
   {
+    "id": "referral-helper-making-update-20261210",
+    "date": "2026-12-10",
+    "title": "紹介状・返書の入力補助ツールをAIとの3段階対話で作って公開した記録｜患者呼称の一括切替・回復期リハ転院セット・未入力「○○」検出",
+    "summary": "紹介状・返書の入力補助ツールの改良に合わせて記事を更新しました。骨格セットを宛先と場面ごとのタブに分けて検索できるようにし、本文の「○○」をまとめて記入する入力欄、症状別の返書など12種類の文面、登録した単語・定型文の自動保存を追加しています。",
+    "url": "https://blog.ichisouzo-lab.com/entry/2026/10/29/113816",
+    "public_verified": true,
+    "evidence": "2026-12-10 同一URLへ本文を上書き（medical-content db935603・blog/_scripts/_backups/referral_helper_making_update_20261210/）。2026-12-11 に AtomPub で公開中の本文を取得し、「2026年12月10日の更新」の節と手元の確定版の一致を確認（blog/_scripts/_backups/offline_notice_20261211/making_live_before.html）。"
+  },
+  {
     "id": "offlabel-sedation-insurance-video-20261209",
     "date": "2026-12-09",
     "updated_at": "2026-12-09T14:50:00+09:00",
