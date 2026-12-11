@@ -176,10 +176,17 @@ def run():
             expect(fresh_page.locator('#catalog-status')).to_contain_text('に反映したカタログです')
             fresh_page.wait_for_timeout(2000)
             assert not feeds_requested, feeds_requested
+            # 切替用template内の6枚を除外し、初期画面にある3枚だけを使う。
+            news_urls = fresh_page.locator('#home-panel-new article:visible').evaluate_all(
+                'cards => cards.map(card => card.dataset.homeUrl)')
+            assert len(news_urls) == 3
+            for reader in ('general','professional','all'):
+                fresh_page.locator(f'#audience-filters [data-audience="{reader}"]').click()
+                expect(fresh_page.locator('#home-panel-new article:visible')).to_have_count(3)
+                expect(fresh_page.locator('#video-shelf .home-video:visible')).to_have_count(3)
             fresh.close()
 
-            # 絞り込みのない初期表示では、上の「新着記事」と同じ記事を一覧で繰り返さない。検索・並べ替えでは省かない。
-            news_urls = re.findall(r'medical-news-card" data-home-url="([^"]*)"', (ROOT / 'index.html').read_text(encoding='utf-8'))
+            # 絞り込みのない初期表示では、新着記事と同じ記事を一覧で繰り返さない。
             assert news_urls, 'index.html に新着記事のカードがない'
             news = [{'t': f'新着の重複確認{number}', 'u': url, 'k': '記事', 'a': 'general', 'd': '2026-11-09'} for number, url in enumerate(news_urls, 1)]
             dedupe = browser.new_context()

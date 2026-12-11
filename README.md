@@ -185,3 +185,11 @@ python tests/browser_home_discovery.py --shots tests/browser-artifacts/home-disc
 - 週内は同じ3件を維持する。カタログから選定中の項目が消えた場合は、その項目だけを差し替える。リンク確認や選定に失敗した場合は前回の選定を残し、次回の処理で再試行する。
 - HTMLは `home_sections.render_weekly_picks` で生成し、`src/index.html` の `<!-- WEEKLY_PICKS -->` に埋め込む。表示する週は実際の選定結果に合わせる。画像の無い候補や画像の取得失敗には形式のアイコンを使う。
 - 月曜の日本時間境界、年跨ぎ、週内の固定、翌週の入れ替え、テーマ重複、リンク切れ、カタログからの削除、履歴上限、取得失敗時の継続を `tests/test_weekly_picks.py` で検証する。
+
+### 2026-12-12　読者別の新着とテーマ案内
+
+- トップの正本は `src/index.html`。追加の配色とレイアウトは `assets/hub.css`。共通の `python build_portal.py` で `hub.py` が読者別の新着と動画、テーマ別の7ページを生成する。出力先は `scripts/stage_site.py` と定期更新の対象にも登録済み。
+- 読者別の新着は検索カタログから該当読者と両者向けを選び、医学カテゴリー・医療制度から新しい順に3件を表示。動画は `scripts/home_state.json` のチャンネル公開確認済みIDに限定する。全体の新着は従来のRSSと公開チャンネルを使う。
+- ブログ全体のアクセス上位5件は `scripts/refresh_home.py` がはてなの公開順位から取得する。取得に失敗した場合は前回取得日と順位を維持。一覧に該当記事がなければブログ側の人気欄を案内する。
+- 週間おすすめに添える引用は2026年10月28日の制作メモ。新着通知は、はてなブログの読者登録とメール通知機能を利用する。サイトはメールアドレスを収集しない。
+- `python scripts/stage_site.py` 後、`python -m http.server 4189 --bind 127.0.0.1 --directory _site` で配信対象を確認できる。

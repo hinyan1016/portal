@@ -46,7 +46,7 @@ jobs:
         env:
           PATHS: >-
             stats.json search-index.json catalog-meta.json thumbs
-            index.html guide.html home-feed.json scripts/home_state.json scripts/article_images.json
+            index.html guide.html epilepsy.html parkinson.html stroke.html vertigo.html numbness.html sleep.html medical-ai.html home-feed.json scripts/home_state.json scripts/article_images.json
             article-updates.json article-updates.html article-updates-widget.js
         run: |
           # 新しいサムネイルは未追跡ファイルなので、git diff ではなく status で検出する。

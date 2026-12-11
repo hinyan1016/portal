@@ -821,6 +821,9 @@ def main():
     if any(m in out for m in MARKERS):
         feed = json.loads((here / "home-feed.json").read_text(encoding="utf-8"))
         out = apply_home_sections(out, feed)
+    if "<!-- HUB_DATA -->" in out:
+        import hub
+        out = hub.build(here, out, feed)
     guide = here / "guide.html"
     guide_raw = guide.read_bytes() if guide.is_file() else b""
     text = serif_text(out, guide_raw.decode("utf-8"))

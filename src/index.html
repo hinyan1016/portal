@@ -78,6 +78,7 @@
 </script>
 <script>try{var savedTheme=localStorage.getItem('ichisouzo-theme');if(savedTheme==='light'||savedTheme==='dark')document.documentElement.dataset.theme=savedTheme;}catch(e){}</script><link rel="stylesheet" href="styles.css?v=20261110-top5"><link rel="stylesheet" href="article-updates.css"><link rel="stylesheet" href="assets/topic-guides.css?v=20261125">
 <link rel="stylesheet" href="assets/top-redesign.css?v=20261127b">
+<link rel="stylesheet" href="assets/hub.css">
 </head>
 <body class="tr-home">
 <a class="skip-link" href="#main">本文へ移動</a>
@@ -89,15 +90,20 @@
 <main id="main">
 <div class="tg-landing tg-wrap">
 <section class="tg-hero" aria-labelledby="hero-title">
-<div class="tg-hero-text"><h1 id="hero-title">AIで、知識を<br>ブーストする。</h1><p>脳神経内科医が届ける、暮らしと診療のための医学案内。</p></div>
+<div class="tg-hero-text"><h1 id="hero-title">AIで、知識を<br>ブーストする。</h1><p><span>脳神経内科医・今村久司が届ける</span><span>暮らしと診療のための医学案内</span></p></div>
 <figure class="tg-cover"><img src="assets/cafe/guide-hero.webp" srcset="assets/cafe/guide-hero-720.webp 720w, assets/cafe/guide-hero.webp 1200w" sizes="(max-width: 720px) 102px, (max-width: 1280px) 43vw, 540px" alt="医学のノートとタブレットが並ぶ、医知創造ラボの読書机" width="1200" height="800" fetchpriority="high"></figure>
 <div class="tg-search-zone">
+
+<nav class="medium-links" aria-label="発信先">
+  <a href="https://blog.ichisouzo-lab.com/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><path d="M12 6Q7 3.5 2 5V19Q7 17.5 12 20Q17 17.5 22 19V5Q17 3.5 12 6V20"/></svg>ブログを読む<span>↗</span></a>
+  <a href="https://www.youtube.com/channel/UCmZ9m9j2T9isCuJpsoiY9qQ"><svg width="22" height="22" viewBox="0 0 24 24"><rect x="1" y="4" width="22" height="16" rx="5" fill="#bd412f"/><path d="M10 8.3V15.7L16.2 12Z" fill="white"/></svg>YouTubeを見る<span>↗</span></a>
+</nav>
 <form id="hero-search" role="search" aria-label="公開資料を検索する" action="./#library" method="get"><label for="hero-q">病名・症状・ツール名から探す</label><div class="tg-search-field"><span class="tg-glass" aria-hidden="true"></span><input id="hero-q" name="q" type="search" placeholder="例　頭痛、物忘れ、HIT-6" maxlength="200" autocomplete="off" enterkeyhint="search"><kbd class="tr-kbd" aria-hidden="true">Ctrl K</kbd><button type="submit">探す</button></div></form><noscript><p>キーワード検索にはJavaScriptを使用します。頭痛・認知症の案内と各資料一覧は、そのまま開けます。</p></noscript>
-<div class="tg-topic-links" aria-label="テーマの案内"><span>テーマから</span><a href="headache.html">頭痛</a><a href="dementia.html">認知症</a><a class="tg-editorial" href="https://blog.ichisouzo-lab.com/entry/2026/05/22/074937">監修・編集方針</a></div>
+<div class="tg-topic-links" aria-label="テーマの案内"><a href="#themes">テーマ一覧</a><a href="headache.html">頭痛</a><a href="dementia.html">認知症</a><a class="tg-editorial" href="https://blog.ichisouzo-lab.com/entry/2026/05/22/074937">監修・編集方針</a></div>
 </div></section>
 <section id="routes" class="tg-routes" aria-label="読者別の案内">
-<div class="tg-route tg-family"><a class="tg-route-heading" href="https://check.ichisouzo-lab.com/"><h2>一般の方・ご家族</h2><p>症状セルフチェックの一覧を開く</p></a><div class="tg-route-links"><a href="headache.html#family">頭痛の受診目安</a><a href="dementia.html#family">物忘れ・運転の相談</a></div></div>
-<div class="tg-route tg-clinical"><a class="tg-route-heading" href="https://tools.ichisouzo-lab.com/"><h2>医療者・研修医</h2><p>診療ツールと配布資料の一覧を開く</p></a><div class="tg-route-links"><a href="headache.html#clinical">頭痛の鑑別・HIT-6</a><a href="dementia.html#clinical">認知症の運転評価</a></div></div>
+<div class="tg-route tg-family"><div class="reader-heading"><h2>一般の方・ご家族</h2><a href="./?audience=general#medical-news">記事・動画へ →</a></div><a class="reader-tools" href="https://check.ichisouzo-lab.com/">症状をセルフチェックする ↗</a><div class="tg-route-links"><a href="headache.html#family">頭痛の受診目安</a><a href="dementia.html#family">物忘れ・運転の相談</a></div></div>
+<div class="tg-route tg-clinical"><div class="reader-heading"><h2>医療者・研修医</h2><a href="./?audience=professional#medical-news">記事・動画へ →</a></div><a class="reader-tools" href="https://tools.ichisouzo-lab.com/">診療ツール・配布資料を探す ↗</a><div class="tg-route-links"><a href="headache.html#clinical">頭痛の鑑別・HIT-6</a><a href="dementia.html#clinical">認知症の運転評価</a></div></div>
 </section>
 <div class="tr-trust" aria-label="運営者と公開している資料の数"><p class="tr-trust-who"><strong>脳神経内科専門医が運営</strong><span>神経内科専門医・指導医</span><span>総合内科専門医・指導医</span><span>てんかん専門医・指導医</span></p><!-- SITE_STATS --></div>
 <section id="feature" class="tg-feature" aria-labelledby="feature-title">
@@ -108,7 +114,7 @@
 <section class="medical-news home-news wrap" id="medical-news" aria-labelledby="medical-news-title">
   <div class="section-heading"><div><p class="eyebrow">新着とおすすめ</p><h2 id="medical-news-title">新着記事と更新情報</h2></div><a class="quiet-link" href="https://blog.ichisouzo-lab.com/">記事一覧へ →</a></div>
   <div class="hero-audience">
-      <span class="filter-label" id="hero-audience-label">新着と資料一覧の対象読者</span>
+      <span class="filter-label" id="hero-audience-label">新着・動画・資料一覧の対象読者</span>
       <div class="segmented" id="audience-filters" role="group" aria-labelledby="hero-audience-label">
         <button type="button" data-audience="all" aria-pressed="true">すべて</button>
         <button type="button" data-audience="general" aria-pressed="false">一般の方・ご家族</button>
@@ -128,14 +134,27 @@
   <div class="home-feed-panel" id="home-panel-updates"><!-- ARTICLE_UPDATES_COMPACT --></div>
   <div class="home-feed-panel" id="home-panel-picks">
     <h3 class="home-panel-title">今週のおすすめ</h3>
+    <p class="hub-note">今村久司の制作メモより　「今は一歩踏み込み、記事の引用箇所の記述が、実際に引用文献の内容と一致しているかまで確認しています。」<a href="#columns">記事の見直しについて読む →</a></p>
     <!-- WEEKLY_PICKS -->
     <p class="home-feed-empty" hidden>この読者区分のおすすめはありません。<a href="./#medical-news" data-home-show-all>すべてのおすすめを見る →</a></p>
   </div>
 </section>
 <section class="home-videos wrap" id="videos" aria-labelledby="videos-title">
   <div class="section-heading"><div><p class="eyebrow">YouTube 動画</p><h2 id="videos-title">最新の解説動画</h2></div><a class="videos-subscribe" href="https://www.youtube.com/channel/UCmZ9m9j2T9isCuJpsoiY9qQ?sub_confirmation=1" aria-label="YouTubeでチャンネル登録"><span class="videos-subscribe-long">YouTubeで</span>チャンネル登録 ↗</a></div>
-  <!-- LATEST_VIDEOS -->
+  <div id="video-shelf" aria-live="polite"><!-- LATEST_VIDEOS --></div>
 </section>
+<section class="wrap hub-discovery" id="themes">
+<div><h2>テーマから探す</h2><nav aria-label="テーマ別の案内"><!-- TOPICS --></nav>
+<div id="reading-quiz" hidden><h3>今日の医学クイズ</h3>
+<p id="quiz-word"></p><button type="button" aria-expanded="false" aria-controls="quiz-answer">読み方を確認する</button>
+<p id="quiz-answer" hidden></p></div></div>
+<div id="popular"><!-- RANKING --></div>
+</section>
+<section class="wrap hub-subscribe"><h2>新着をメールで受け取る</h2>
+<p>はてなブログで読者登録をして、アカウント設定の「更新通知メールを受け取る」をオンにすると、購読中のブログの更新が毎朝届きます。</p>
+<a href="https://blog.hatena.ne.jp/hinyan1016/hinyan1016.hatenablog.com/subscribe">読者登録へ ↗</a>
+<a href="https://help.hatenablog.com/entry/config/account">通知の設定方法 ↗</a></section>
+<!-- HUB_DATA -->
 <section class="library-section" id="library" aria-labelledby="library-title"><div class="wrap">
 <div class="section-heading"><div><p class="eyebrow">資料をさがす</p><h2 id="library-title">知りたいことから、見つけよう。</h2></div><span class="section-aside">記事・図解・動画・スライド・ツールから探す</span></div>
 <p class="library-note">テーマごとのカードから、読む・見る・使う形式を選べます。詳しく調べるときは記事、全体像をつかむときは図解へ。</p>
@@ -166,6 +185,6 @@
 <aside class="notice wrap"><strong>ご利用にあたって</strong><p>本サイトは一般的な医療情報を提供するもので、個別の診断・治療に代わるものではありません。心配な症状は医療機関にご相談ください。</p></aside>
 </main>
 <footer class="site-footer"><div class="wrap"><div class="footer-main"><div><a class="brand" href="./"><img src="assets/mark.svg" width="38" height="38" alt=""><span>医知創造ラボ<small>ICHISOUZO LAB</small></span></a><p>AIで、知識をブーストする。</p></div><nav aria-label="関連サイト"><a href="guide.html">はじめての方へ →</a><a href="https://blog.ichisouzo-lab.com/entry/2026/05/22/074937">監修者紹介・編集方針 ↗</a><a href="https://blog.ichisouzo-lab.com/">ブログ ↗</a><a href="https://tools.ichisouzo-lab.com/">診断支援ツール ↗</a><a href="https://tools.ichisouzo-lab.com/infographics/">図解 ↗</a><a href="https://tools.ichisouzo-lab.com/slides/">スライド ↗</a><a href="https://check.ichisouzo-lab.com/">セルフチェック ↗</a><a href="https://www.youtube.com/channel/UCmZ9m9j2T9isCuJpsoiY9qQ">YouTube ↗</a></nav></div><div class="footer-bottom"><span>© 医知創造ラボ</span><a href="https://docs.google.com/forms/d/e/1FAIpQLSfxjQ6_k9eESWzXCdUDW5osxNsaJZtp6sRQN382st0_7rCyNg/viewform">ご意見・お問い合わせ（匿名可） ↗</a><a href="#main">ページの先頭へ ↑</a></div></div></footer>
-<dialog id="collection-dialog" aria-labelledby="collection-title"><div class="dialog-head"><div><p class="eyebrow">保存した資料</p><h2 id="collection-title">あなたのライブラリー</h2></div><button class="icon-button" id="close-collection" type="button" aria-label="ライブラリーを閉じる">×</button></div><p class="collection-note">このブラウザーだけに保存されます。ほかの端末との同期はありません。</p><div class="collection-tabs" role="group" aria-label="ライブラリーの種類"><button type="button" data-collection="saved" aria-pressed="true">あとで読む</button><button type="button" data-collection="recent" aria-pressed="false">最近見たもの</button></div><div id="collection-list"></div><button id="clear-history" type="button" class="quiet-link" hidden>閲覧履歴を消去</button></dialog><div id="toast" class="toast" role="status"></div><script src="app.js?v=20261125-guides"></script>
+<dialog id="collection-dialog" aria-labelledby="collection-title"><div class="dialog-head"><div><p class="eyebrow">保存した資料</p><h2 id="collection-title">あなたのライブラリー</h2></div><button class="icon-button" id="close-collection" type="button" aria-label="ライブラリーを閉じる">×</button></div><p class="collection-note">このブラウザーだけに保存されます。ほかの端末との同期はありません。</p><div class="collection-tabs" role="group" aria-label="ライブラリーの種類"><button type="button" data-collection="saved" aria-pressed="true">あとで読む</button><button type="button" data-collection="recent" aria-pressed="false">最近見たもの</button></div><div id="collection-list"></div><button id="clear-history" type="button" class="quiet-link" hidden>閲覧履歴を消去</button></dialog><div id="toast" class="toast" role="status"></div><script src="app.js?v=20261212-hub"></script>
 <script src="assets/top-enhance.js?v=20261127"></script>
 </body></html>

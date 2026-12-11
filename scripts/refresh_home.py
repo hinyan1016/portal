@@ -148,6 +148,20 @@ def lead_summary(description_html):
     return shorten(chosen)
 
 
+def blog_ranking(today):
+    html = fetch(BLOG + '/entries_access_ranking_module?count=5&source=access&enable_customize_format=0')
+    urls = []
+    for tag in re.findall(r'<a\b[^>]*>', html):
+        if 'entries-access-ranking-title-link' not in tag:
+            continue
+        target = re.search(r'href="([^"]+)"', tag)
+        if target and target[1].startswith(BLOG + '/entry/') and target[1] not in urls:
+            urls.append(target[1])
+    if not urls:
+        raise ValueError('アクセス順位が未取得です')
+    return {'date': today, 'urls': urls[:5]}
+
+
 def medical_news(rss_xml, config, public_videos):
     wanted = set(config['medical_categories'])
     out = []
@@ -485,6 +499,7 @@ def main():
 
     section('動画の公開確認', videos)
     section('医学の新着', news)
+    section('人気記事', lambda: feed.update(ranking=blog_ranking(today)))
     section('実用ツールの近道', tools)
     section('オフライン版', offline)
     section('最近更新した記事', revisions)

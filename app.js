@@ -270,10 +270,56 @@
     var entries = seriesEntries(state.series), first = entries.find(function (entry) { return entry.number === 1; });
     nav.innerHTML = '<div class="series-heading"><span>回の順に学ぶ</span><strong>' + escapeHTML(seriesLabels[state.series]) + '</strong></div><div class="series-actions">' + (first ? '<a class="series-start" data-track href="' + escapeHTML(first.article.u) + '">第1回から読む <span aria-hidden="true">↗</span></a>' : '') + '<button class="series-clear" type="button" data-clear-series>シリーズの絞り込みを解除</button></div><p class="series-note">記事に明記された回番号で並べます。表示順を変更するときは「表示順」から選べます。</p>';
   }
+  var narrowSearch = window.matchMedia('(max-width: 365px)');
+  var originalExample = $('hero-q').placeholder;
+  function fitExample() {
+    $('hero-q').placeholder = narrowSearch.matches ? '例　頭痛、物忘れ' : originalExample;
+  }
+  fitExample();
+  if (narrowSearch.addEventListener) narrowSearch.addEventListener('change', fitExample);
+
+  var shownReader = 'all';
+  var newsGrid = document.querySelector('#home-panel-new .medical-news-grid');
+  var videoShelf = $('video-shelf');
+  var defaultNews = newsGrid && newsGrid.innerHTML;
+  var defaultVideos = videoShelf && videoShelf.innerHTML;
+  function switchShelves(reader) {
+    if (!newsGrid || !videoShelf || shownReader === reader) return;
+    newsGrid.innerHTML = reader === 'all' ? defaultNews : $('news-' + reader).innerHTML;
+    videoShelf.innerHTML = reader === 'all' ? defaultVideos : $('videos-' + reader).innerHTML;
+    if (!videoShelf.querySelector('.home-video')) videoShelf.textContent = 'この対象の動画は準備中です。';
+    $('videos-title').textContent = reader === 'all' ? '最新の解説動画' :
+      (reader === 'general' ? '一般・ご家族向けの動画' : '医療者向けの動画');
+    shownReader = reader;
+  }
+
+  function initReadingQuiz() {
+    var quiz = $('reading-quiz');
+    if (!quiz) return;
+    var words = [['片頭痛','へんずつう'],['脳梗塞','のうこうそく'],['嚥下','えんげ'],['脳卒中','のうそっちゅう'],
+      ['脊髄','せきずい'],['貧血','ひんけつ'],['不整脈','ふせいみゃく'],['複視','ふくし'],['耳鳴り','みみなり']];
+    var pair = words[Math.floor((Date.now() + 9 * 3600000) / 86400000) % words.length];
+    $('quiz-word').textContent = '「' + pair[0] + '」を何と読みますか？';
+    var answer = $('quiz-answer'), toggle = quiz.querySelector('button');
+    answer.textContent = pair[1] + '　';
+    var link = document.createElement('a');
+    link.href = './?q=' + encodeURIComponent(pair[0]) + '#library';
+    link.textContent = '関連資料を見る →';
+    answer.appendChild(link);
+    toggle.onclick = function () {
+      answer.hidden = !answer.hidden;
+      toggle.setAttribute('aria-expanded', String(!answer.hidden));
+      toggle.textContent = answer.hidden ? '読み方を確認する' : '答えを閉じる';
+    };
+    quiz.hidden = false;
+  }
+  initReadingQuiz();
   function updateHomeAudience() {
+    switchShelves(state.audience);
     if ($('library-audience')) $('library-audience').value = state.audience;
     document.querySelectorAll('[data-home-url], [data-home-reader]').forEach(function (entry) {
       var item = byURL[entry.dataset.homeUrl], reader = item ? effectiveAudience(item) : entry.dataset.homeReader || 'unspecified';
+      if (entry.closest("#home-panel-new") && shownReader !== "all") return;
       entry.hidden = state.audience !== 'all' && reader !== state.audience && reader !== 'both';
       var meta = entry.querySelector('.medical-news-date');
       if (meta && !meta.dataset.audienceLabel && reader !== 'unspecified') {
