@@ -3244,5 +3244,35 @@
     "url": "https://blog.ichisouzo-lab.com/entry/2026/03/12/103828",
     "public_verified": true,
     "evidence": "2026-12-12 simple_tool.py put --batch B210 --apply で同一URL上書き（entry 17179246901363991053、元公開日 2026-03-12T10:38:28+09:00 保持）。公開URL HTTP 200・b210-autoimmune-cart-neurology 反映（medical-ddx-tools 24296d81）を確認。"
+  },
+  {
+    "id": "b211-warfarin-vs-doac-cost-20261212",
+    "updated_at": "2026-12-12T08:12:20+09:00",
+    "date": "2026-12-12",
+    "title": "ワーファリン vs DOAC：結局どちらが「得」か？",
+    "summary": "2026年（令和8年）4月改定薬価・D006/D026診療報酬点数、71,683例メタ解析（Ruff 2014）や日本の医療経済研究（Hokuriku-Plus・Kamae 2015）、機械弁・MS・TRAPS・FRAIL-AFの例外対応を反映し、天秤比較と臨床判断フローの全体図（拡大ページ付き）を更新しました。",
+    "url": "https://blog.ichisouzo-lab.com/entry/2026/01/27/192006",
+    "public_verified": true,
+    "evidence": "2026-12-12 simple_tool.py put --batch B211 --apply で同一URL上書き（entry 17179246901348385025、元公開日 2026-01-27T19:20:06+09:00 保持）。公開URL HTTP 200・b211-warfarin-vs-doac-cost 反映（medical-ddx-tools ec207f54）を確認。"
+  },
+  {
+    "id": "b211-peroneal-nerve-palsy-daily-20261212",
+    "updated_at": "2026-12-12T08:12:22+09:00",
+    "date": "2026-12-12",
+    "title": "腓骨神経麻痺と日常生活：転倒予防と生活の工夫",
+    "summary": "出典を日本整形外科学会とPubMed一次論文5報へ刷新し、AFO装具研究の現在地や急激な体重減少に伴う神経障害知見を反映、関連記事4本を整理しました。既存の清潔図解3点を保持しつつ、病態・転倒予防・受診目安の全体図（拡大ページ付き）へ差し替えています。",
+    "url": "https://blog.ichisouzo-lab.com/entry/2026/01/06/023400",
+    "public_verified": true,
+    "evidence": "2026-12-12 simple_tool.py put --batch B211 --apply で同一URL上書き（entry 17179246901340992606、元公開日 2026-01-06T02:34:00+09:00 保持）。公開URL HTTP 200・b211-peroneal-nerve-palsy-daily 反映（medical-ddx-tools ec207f54）を確認。"
+  },
+  {
+    "id": "b211-adrenomedullin-neurology-20261212",
+    "updated_at": "2026-12-12T08:12:24+09:00",
+    "date": "2026-12-12",
+    "title": "アドレノメデュリン（AM）と脳神経領域への応用 ― 血管を守るペプチドの可能性",
+    "summary": "AMFIS第2相RCT最終論文（安全性確認・有効性優越は未証明）やCADASIL対象AMCAD試験、CLR/RAMP2・3機能分化、半減期約22分、MR-proADM研究（2026年メタ解析含む）へ内容を整合し、機序・臨床展開の全体図（拡大ページ付き）を刷新しました。",
+    "url": "https://blog.ichisouzo-lab.com/entry/2026/02/26/150249",
+    "public_verified": true,
+    "evidence": "2026-12-12 simple_tool.py put --batch B211 --apply で同一URL上書き（entry 17179246901358720741、元公開日 2026-02-26T15:02:49+09:00 保持）。公開URL HTTP 200・b211-adrenomedullin-neurology 反映（medical-ddx-tools ec207f54）を確認。"
   }
 ]
