@@ -3205,5 +3205,14 @@
     "url": "https://blog.ichisouzo-lab.com/entry/2026/12/10/101611",
     "public_verified": true,
     "evidence": "2026-12-10 YouTube gqKkm2tzJYw を先生が公開で投稿（upload_youtube_generic.py --key conscious_bilateral_convulsions --privacy public）。ビューアーは medical-ddx-tools 03f22a38。記事は先生が post_blog_generic.py --post --publish で動画入りの本文を新規公開（entry 14729835035352743845）。08:46 の動画なしの下書き（entry 14729835035352710379）は下書きのまま残っている。"
+  },
+  {
+    "id": "aseptic-meningitis-empiric-treatment-video-20261212",
+    "date": "2026-12-12",
+    "title": "無菌性髄膜炎にアシクロビル・セフトリアキソンは全例必要？ 成人での開始・中止の判断【医師向け】",
+    "summary": "動画とスライドビューアー（全20枚）を追加しました。動画とスライドビューアー（全20枚）を追加し、本文を見直しました。成人の市中発症例で、細菌性髄膜炎とヘルペス脳炎をそれぞれどの程度疑うか、セフトリアキソンとアシクロビルを始める判断と、24〜48時間を目安にした薬ごとの見直しを、約15分の動画で確認できます。",
+    "url": "https://blog.ichisouzo-lab.com/entry/2026/12/11/232433",
+    "public_verified": true,
+    "evidence": "2026-12-12 YouTube jsGn2ZQzDLU を公開で投稿（upload_youtube_generic.py --key aseptic_meningitis_empiric_treatment --apply --privacy public）。ビューアーは medical-ddx-tools 2c49aa91。記事は _put_aseptic_meningitis_video_20261212.py --apply で同じURLに上書き（修正版＋動画ブロック＋ビューアーリンク、entry 14729835035353543088）。"
   }
 ]
