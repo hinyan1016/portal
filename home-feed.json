@@ -1,12 +1,20 @@
 {
   "medical_news": [
     {
+      "title": "無菌性髄膜炎にアシクロビル・セフトリアキソンは全例必要？ 成人での開始・中止の判断",
+      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/11/232433",
+      "date": "2026-12-11",
+      "audience_label": "医師向け",
+      "summary": "発熱と頭痛があり、髄液に細胞増多がある。",
+      "video": "jsGn2ZQzDLU"
+    },
+    {
       "title": "運動誘発性舞踏アテトーゼ（PKD）の最新知見｜カルバマゼピン安定例でもフォロー終了を見直す理由",
       "url": "https://blog.ichisouzo-lab.com/entry/2026/12/11/084232",
       "date": "2026-12-11",
       "audience_label": "医師向け",
       "summary": "「座った状態から急に立ち上がった瞬間、片側の手足が勝手にくねり出すが、数十秒で収まり意識は保たれる」。",
-      "video": ""
+      "video": "yZiz_WDVaFE"
     },
     {
       "title": "「意識のある全身けいれん」はあり得るか｜補足運動野発作・ミオクロニー発作・TMS／TMAまで原則と例外を整理",
@@ -15,14 +23,6 @@
       "audience_label": "医師向け",
       "summary": "この記事では、その原則と例外を、国際抗てんかん連盟（ILAE）の発作分類と症例研究から整理します。",
       "video": "gqKkm2tzJYw"
-    },
-    {
-      "title": "一般診察×神経診察の記載補助ツール2種と制作過程｜非破壊ハイライト・矛盾チェック・EBPDから相互改善まで",
-      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/10/013950",
-      "date": "2026-12-10",
-      "audience_label": "医師向け",
-      "summary": "本記事では、ブラウザだけで無料利用できる「一般診察所見 記載補助ツール」と「神経学的診察所見 記載補助ツール（EBPD対応）」の2つのツールの使い分けと…",
-      "video": ""
     }
   ],
   "pro_tools": [
@@ -76,7 +76,7 @@
       "text": "190件：ツール83・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
     }
   },
-  "updated": "2026-12-11T07:37:14.913262+00:00",
+  "updated": "2026-12-12T02:26:59.118181+00:00",
   "weekly_picks": {
     "week": "2026-12-07",
     "items": [
@@ -111,19 +111,19 @@
   },
   "latest_videos": [
     {
+      "id": "jsGn2ZQzDLU",
+      "title": "無菌性髄膜炎の経験的治療｜アシクロビルとセフトリアキソンは全例に必要か【医師向け】",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "yZiz_WDVaFE",
+      "title": "運動誘発性舞踏アテトーゼ（PKD）の最新像｜CBZ安定でもフォロー終了を見直す理由【医師向け】",
+      "date": "2026-12-11"
+    },
+    {
       "id": "gqKkm2tzJYw",
       "title": "意識のある全身けいれん｜補足運動野発作からTMS／TMAまで、原則と例外【医師向け】",
       "date": "2026-12-10"
-    },
-    {
-      "id": "cQQGyMkPRJQ",
-      "title": "脊髄損傷の再生医療ステミラック注の本承認｜審査報告書で読む「本当に期待できる」のか【医師向け】",
-      "date": "2026-12-10"
-    },
-    {
-      "id": "XRyQx7Q-tfQ",
-      "title": "プロポフォール・ミダゾラムの適応外使用と保険｜審査で認められる場面と院内運用【医師向け】",
-      "date": "2026-12-09"
     }
   ],
   "ranking": {
@@ -131,9 +131,9 @@
     "urls": [
       "https://blog.ichisouzo-lab.com/entry/2026/01/11/004510",
       "https://blog.ichisouzo-lab.com/entry/2025/06/17/142436",
-      "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547",
-      "https://blog.ichisouzo-lab.com/entry/2025/12/22/142408",
-      "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850"
+      "https://blog.ichisouzo-lab.com/entry/2025/04/25/194043",
+      "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850",
+      "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547"
     ]
   }
 }
