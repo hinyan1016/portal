@@ -76,7 +76,7 @@
       "text": "190件：ツール83・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
     }
   },
-  "updated": "2026-12-12T02:26:59.118181+00:00",
+  "updated": "2026-12-12T18:05:09.635237+00:00",
   "weekly_picks": {
     "week": "2026-12-07",
     "items": [
@@ -111,6 +111,11 @@
   },
   "latest_videos": [
     {
+      "id": "AZ_EkHH1amw",
+      "title": "京都を巡る3D地図｜京都駅から嵐山・清水寺・宇治・比叡山へ【Blender・日本語解説】",
+      "date": "2026-12-13"
+    },
+    {
       "id": "jsGn2ZQzDLU",
       "title": "無菌性髄膜炎の経験的治療｜アシクロビルとセフトリアキソンは全例に必要か【医師向け】",
       "date": "2026-12-12"
@@ -119,21 +124,16 @@
       "id": "yZiz_WDVaFE",
       "title": "運動誘発性舞踏アテトーゼ（PKD）の最新像｜CBZ安定でもフォロー終了を見直す理由【医師向け】",
       "date": "2026-12-11"
-    },
-    {
-      "id": "gqKkm2tzJYw",
-      "title": "意識のある全身けいれん｜補足運動野発作からTMS／TMAまで、原則と例外【医師向け】",
-      "date": "2026-12-10"
     }
   ],
   "ranking": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "urls": [
       "https://blog.ichisouzo-lab.com/entry/2026/01/11/004510",
       "https://blog.ichisouzo-lab.com/entry/2025/06/17/142436",
-      "https://blog.ichisouzo-lab.com/entry/2025/04/25/194043",
       "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850",
-      "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547"
+      "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547",
+      "https://blog.ichisouzo-lab.com/entry/2026/01/22/183958"
     ]
   }
 }
