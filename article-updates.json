@@ -3274,5 +3274,15 @@
     "url": "https://blog.ichisouzo-lab.com/entry/2026/02/26/150249",
     "public_verified": true,
     "evidence": "2026-12-12 simple_tool.py put --batch B211 --apply で同一URL上書き（entry 17179246901358720741、元公開日 2026-02-26T15:02:49+09:00 保持）。公開URL HTTP 200・b211-adrenomedullin-neurology 反映（medical-ddx-tools ec207f54）を確認。"
+  },
+  {
+    "id": "parkinson-rehab-3d-video-20261214",
+    "date": "2026-12-14",
+    "title": "パーキンソン病のリハビリ指導テンプレート｜エビデンスに基づく運動処方・外来トーク例・自宅メニュー【脳神経内科医向け】",
+    "summary": "動画とスライドビューアー（全19枚）を追加しました。患者さん向けの動作練習を3D版に更新し、椅子からの立ち上がり、床の目印をまたぐ歩行、方向転換、すくみ足への対処を紹介しています。",
+    "url": "https://blog.ichisouzo-lab.com/entry/2026/07/06/054358",
+    "public_verified": true,
+    "evidence": "2026-12-14T00:20:08+09:00 公開記事を確認。gZll5cEymNM の埋め込み・直リンクと全19枚のビューアーに更新。動画用QRも変更（medical-ddx-tools 0e17320f）。parkinson-rehab/work/blender-20261213/publishing/ の article-changes.diff、article-public.json、online-viewer-handout.json。",
+    "updated_at": "2026-12-14T00:20:08+09:00"
   }
 ]
