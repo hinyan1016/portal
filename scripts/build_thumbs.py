@@ -28,9 +28,15 @@ HEADERS = {'User-Agent': 'IchisouzoThumbs/1.0'}
 
 
 def remote_size(url):
-    """公開画像の大きさ。無ければ None。"""
+    """公開画像の大きさ。無ければ None。
+
+    tools サイトは存在しないパスにもトップページのHTMLを200で返す。画像以外の応答は「無い」と扱う
+    （HTMLを画像として開いて失敗し、次の候補 infographic.png まで進めなかった・2026-12-15）。
+    """
     try:
         with urlopen(Request(url, headers=HEADERS, method='HEAD'), timeout=30) as response:
+            if not response.headers.get('Content-Type', '').lower().startswith('image/'):
+                return None
             size = response.headers.get('Content-Length', '')
             return int(size) if size.isdigit() else -1
     except HTTPError as error:

@@ -63,3 +63,24 @@ def test_catalog_uses_eyecatch_only_when_manifest_has_none(tmp_path, monkeypatch
     assert records[u1]['img'] == 'thumbs/articles/a.webp'
     assert records[u2]['img'] == 'thumbs/manifest.webp'  # 図解マニフェストの画像を優先
     assert 'img' not in records[u3]  # 消えたサムネイルを参照しない
+
+
+def test_manifest_article_without_thumb_falls_back_to_eyecatch(tmp_path, monkeypatch):
+    """図解に登録済みでも図解サムネイルが未作成なら、アイキャッチ由来の画像を使う。"""
+    import scripts.refresh_catalog as rc
+    monkeypatch.setattr(rc, 'ROOT', tmp_path)
+    (tmp_path / 'scripts').mkdir()
+    (tmp_path / 'thumbs' / 'articles').mkdir(parents=True)
+    (tmp_path / 'thumbs' / 'articles' / 'a.webp').write_bytes(b'x')
+    (tmp_path / 'thumbs' / 'ready.webp').write_bytes(b'x')
+    u1, u2 = (f'https://blog.ichisouzo-lab.com/entry/2026/12/1{n}/000000' for n in (4, 5))
+    (tmp_path / 'scripts' / 'article_images.json').write_text(json.dumps({'articles': {
+        u1: {'img': 'thumbs/articles/a.webp'}, u2: {'img': 'thumbs/articles/a.webp'}}}), encoding='utf-8')
+    records = {u1: {'k': '記事'}, u2: {'k': '記事'}}
+    items = [{'slug': 'not-built', 'blog_url': u1}, {'slug': 'ready', 'blog_url': u2},
+             {'slug': '../x', 'blog_url': u1}, {'slug': 'ready', 'blog_url': 'https://example.com/none'}]
+    manifest_images = rc.apply_manifest_images(records, items)
+    assert manifest_images == {u2}
+    assert apply_article_images(records, manifest_images) == 1
+    assert records[u1]['img'] == 'thumbs/articles/a.webp'  # 図解サムネイルが無い記事はアイキャッチで補う
+    assert records[u2]['img'] == 'thumbs/ready.webp'  # 図解サムネイルがあればそちらを優先

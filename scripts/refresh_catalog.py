@@ -79,6 +79,22 @@ def replace_legacy_image(record):
     if legacy:
         set_card_image(record, legacy.group(1))
 
+def apply_manifest_images(records, items):
+    """図解マニフェストのサムネイルを記事に付け、実際に画像が付いた記事URLの集合を返す。
+
+    図解サムネイルが未作成の記事は集合に入れない。アイキャッチ由来の画像で補えるようにする
+    （図解に登録した記事だけ画像なしになった・2026-12-15）。
+    """
+    applied = set()
+    for entry in items:
+        url = entry.get('blog_url')
+        if url in records and re.fullmatch(r'[a-zA-Z0-9_-]+', entry.get('slug', '')):
+            set_card_image(records[url], entry['slug'])
+            if records[url].get('img'):
+                applied.add(url)
+    return applied
+
+
 def apply_article_images(records, skip=()):
     """図解マニフェストで画像が決まらなかった記事に、アイキャッチから作ったサムネイルを付ける。
 
@@ -376,11 +392,7 @@ def main():
         if (record.get('a') == 'unspecified' and source and source.get('k') == '記事'
                 and source.get('a') == records[record['u']].get('a') and source.get('a') != 'unspecified'):
             records[record['u']]['audience_source'] = record['group']
-    manifest_images = set()
-    for entry in ig_data.get('items', []):
-        if entry.get('blog_url') in records and re.fullmatch(r'[a-zA-Z0-9_-]+', entry.get('slug', '')):
-            set_card_image(records[entry['blog_url']], entry['slug'])
-            manifest_images.add(entry['blog_url'])
+    manifest_images = apply_manifest_images(records, ig_data.get('items', []))
     article_images_applied = apply_article_images(records, manifest_images)
     for record in records.values():
         if record.get('a') == 'unspecified':

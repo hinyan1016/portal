@@ -36,6 +36,44 @@ def test_title_strip_is_skipped_and_transparency_becomes_white():
         assert min(out.convert('RGB').getpixel((10, 10))) >= 245
 
 
+class FakeResponse:
+    def __init__(self, headers):
+        self.headers = headers
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *args):
+        return False
+
+
+def test_html_fallback_page_is_treated_as_missing_image(monkeypatch):
+    """存在しない thumb.png にHTMLを200で返すサイトでも、infographic.png からサムネイルを作る。"""
+    import scripts.build_thumbs as bt
+
+    def fake_urlopen(request, timeout=0):
+        if request.full_url.endswith('/thumb.png'):
+            return FakeResponse({'Content-Type': 'text/html; charset=utf-8'})
+        return FakeResponse({'Content-Type': 'image/png', 'Content-Length': '1234'})
+
+    monkeypatch.setattr(bt, 'urlopen', fake_urlopen)
+    assert bt.remote_size(bt.TOOLS + '/infographics/x/thumb.png') is None
+    assert bt.remote_size(bt.TOOLS + '/infographics/x/infographic.png') == 1234
+
+
+def test_build_falls_through_to_infographic_png(tmp_path, monkeypatch):
+    import scripts.build_thumbs as bt
+    out, og = tmp_path / 'thumbs', tmp_path / 'thumbs' / 'og'
+    og.mkdir(parents=True)
+    monkeypatch.setattr(bt, 'OUT', out)
+    monkeypatch.setattr(bt, 'OG', og)
+    monkeypatch.setattr(bt, 'remote_size', lambda url: None if url.endswith('/thumb.png') else 99)
+    monkeypatch.setattr(bt, 'download', lambda url: png(1080, 1920))
+    slug, record, state = bt.build('x', None, None)
+    assert state == 'made' and record == {'source': 'infographic.png', 'bytes': 99}
+    assert (out / 'x.webp').is_file() and (og / 'x.jpg').is_file()
+
+
 def test_share_image_is_a_top_crop_jpeg_never_enlarged():
     source = Image.new('RGB', (1080, 1920), 'white')
     source.paste((200, 30, 30), (0, 0, 1080, 200))
