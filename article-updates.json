@@ -3311,5 +3311,14 @@
     "url": "https://blog.ichisouzo-lab.com/entry/2026/12/14/132219",
     "public_verified": true,
     "evidence": "2026-12-14 動画 https://youtu.be/XbzCjkEgr-A と全24枚のスライドを記事に掲載。https://tools.ichisouzo-lab.com/slides/tuberculosis-02-treatment/"
+  },
+  {
+    "id": "trochlear-nerve-palsy-new-20261214",
+    "date": "2026-12-14",
+    "title": "滑車神経障害（第IV脳神経麻痺）の診断と鑑別｜3ステップテスト・斜偏位・MRI所見を徹底解説【医師向け】",
+    "summary": "動画とスライドビューアー（全21枚）を追加しました。中脳背側から唯一起始・交叉する解剖学的特徴、Parks-Bielschowsky 3ステップテストの感度限界（MRI上斜筋萎縮例の約30%を見逃す）、Hessチャート・眼底外方回旋原図、斜偏位やサギングアイ症候群との鑑別、50歳以上での早期MRI根拠、治療方針を医師向けに解説しています。",
+    "url": "https://blog.ichisouzo-lab.com/entry/2026/12/14/154143",
+    "public_verified": true,
+    "evidence": "2026-12-14 YouTube Z76_hVyCy6Y を限定公開で投稿（upload_youtube_generic.py --key trochlear_nerve_palsy --apply --privacy unlisted）。はてなブログは post_blog_generic.py --key trochlear_nerve_palsy --post --publish で1回のみ公開（entry 14729835035354787430・https://blog.ichisouzo-lab.com/entry/2026/12/14/154143）。ツールサイトは medical-ddx-tools にインフォグラフィック拡大ページ・スライドビューアー（全21枚）を配備。"
   }
 ]
