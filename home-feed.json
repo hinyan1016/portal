@@ -1,6 +1,14 @@
 {
   "medical_news": [
     {
+      "title": "結核性髄膜炎の診断と治療｜MRI所見・髄液検査・2026年国際ガイドラインまで徹底解説",
+      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/14/070414",
+      "date": "2026-12-14",
+      "audience_label": "",
+      "summary": "数日から数週間にわたって発熱と頭痛が続き、複視や意識の変化が加わったときは、結核性髄膜炎（TBM）も考えます。",
+      "video": "n_8cFE9hZvM"
+    },
+    {
       "title": "無菌性髄膜炎にアシクロビル・セフトリアキソンは全例必要？ 成人での開始・中止の判断",
       "url": "https://blog.ichisouzo-lab.com/entry/2026/12/11/232433",
       "date": "2026-12-11",
@@ -15,14 +23,6 @@
       "audience_label": "医師向け",
       "summary": "「座った状態から急に立ち上がった瞬間、片側の手足が勝手にくねり出すが、数十秒で収まり意識は保たれる」。",
       "video": "yZiz_WDVaFE"
-    },
-    {
-      "title": "「意識のある全身けいれん」はあり得るか｜補足運動野発作・ミオクロニー発作・TMS／TMAまで原則と例外を整理",
-      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/10/101611",
-      "date": "2026-12-10",
-      "audience_label": "医師向け",
-      "summary": "この記事では、その原則と例外を、国際抗てんかん連盟（ILAE）の発作分類と症例研究から整理します。",
-      "video": "gqKkm2tzJYw"
     }
   ],
   "pro_tools": [
@@ -76,64 +76,64 @@
       "text": "190件：ツール83・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
     }
   },
-  "updated": "2026-12-13T09:06:40.565323+00:00",
+  "updated": "2026-12-14T00:53:05.537983+00:00",
   "weekly_picks": {
-    "week": "2026-12-07",
+    "week": "2026-12-14",
     "items": [
       {
-        "t": "動く図で読みやすく。日本の世代と高齢者のかゆみ、2記事を更新しました",
-        "u": "https://blog.ichisouzo-lab.com/entry/2026/11/06/183535",
+        "t": "脳梗塞・認知症で運転能力が落ちてきたら？警察の検査、診断書を求められたときの対応、脳神経内科での評価手順",
+        "u": "https://blog.ichisouzo-lab.com/entry/2026/10/23/193352",
         "k": "記事",
         "a": "general",
-        "d": "2026-11-06",
-        "img": "thumbs/articles/20261106-183535.webp",
-        "group": "https://blog.ichisouzo-lab.com/entry/2026/11/06/183535"
+        "d": "2026-10-23",
+        "img": "thumbs/articles/20261023-193352.webp",
+        "group": "https://blog.ichisouzo-lab.com/entry/2026/10/23/193352"
       },
       {
-        "t": "MRI造影剤アレルギーと副作用の真実｜CTとの違い・アレルギー既往時の安全な再検査戦略",
-        "u": "https://tools.ichisouzo-lab.com/infographics/mri-contrast-allergy/",
+        "t": "寝違え（急性の首の痛み）",
+        "u": "https://tools.ichisouzo-lab.com/infographics/acute-neck-pain/",
         "k": "図解",
-        "a": "both",
-        "d": "2026-09-02",
-        "img": "thumbs/mri-contrast-allergy.webp",
-        "group": "https://blog.ichisouzo-lab.com/entry/2026/09/02/060750"
+        "a": "general",
+        "d": "2026-10-22",
+        "img": "thumbs/acute-neck-pain.webp",
+        "group": "https://blog.ichisouzo-lab.com/entry/2026/02/24/185136"
       },
       {
-        "t": "CCEEG 薬剤調整判断サポートツール",
-        "u": "https://tools.ichisouzo-lab.com/cceeg.html",
+        "t": "前庭性片頭痛 セルフチェック",
+        "u": "https://tools.ichisouzo-lab.com/vestibular_migraine.html",
         "k": "ツール",
         "a": "professional",
         "d": "",
         "img": "",
-        "group": "https://tools.ichisouzo-lab.com/cceeg.html"
+        "group": "https://tools.ichisouzo-lab.com/vestibular_migraine.html"
       }
     ]
   },
   "latest_videos": [
     {
+      "id": "n_8cFE9hZvM",
+      "title": "結核性髄膜炎の診断と治療｜髄液検査が陰性でも疑うとき・MRI所見と治療中の悪化【医師向け】",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "gZll5cEymNM",
+      "title": "パーキンソン病のリハビリ｜立ち上がり・歩き方・すくみ足の対処を3Dアニメで解説",
+      "date": "2026-12-14"
+    },
+    {
       "id": "lVK4S927Peg",
       "title": "京都を空から巡る3D地図｜清水寺の舞台から宇治・比叡山へ【街並みを描き直した新版・日本語解説】",
       "date": "2026-12-13"
-    },
-    {
-      "id": "jsGn2ZQzDLU",
-      "title": "無菌性髄膜炎の経験的治療｜アシクロビルとセフトリアキソンは全例に必要か【医師向け】",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "yZiz_WDVaFE",
-      "title": "運動誘発性舞踏アテトーゼ（PKD）の最新像｜CBZ安定でもフォロー終了を見直す理由【医師向け】",
-      "date": "2026-12-11"
     }
   ],
   "ranking": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "urls": [
       "https://blog.ichisouzo-lab.com/entry/2026/01/11/004510",
       "https://blog.ichisouzo-lab.com/entry/2025/06/17/142436",
-      "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850",
-      "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547",
-      "https://blog.ichisouzo-lab.com/entry/2026/12/13/074326"
+      "https://blog.ichisouzo-lab.com/entry/2025/12/22/142408",
+      "https://blog.ichisouzo-lab.com/entry/2025/03/31/141108",
+      "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547"
     ]
   }
 }
