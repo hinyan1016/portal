@@ -1,7 +1,7 @@
 {
  "abducens-palsy": {
   "source": "infographic.png",
-  "bytes": 1806172
+  "bytes": 660253
  },
  "abi-epilepsy": {
   "source": "infographic.png",
@@ -17,7 +17,7 @@
  },
  "acute-neck-pain": {
   "source": "infographic.png",
-  "bytes": 1938179
+  "bytes": 706938
  },
  "acute-stroke-bp-practical": {
   "source": "infographic.png",
@@ -29,7 +29,7 @@
  },
  "af-treatment-20y": {
   "source": "infographic.png",
-  "bytes": 1849307
+  "bytes": 788165
  },
  "alcohol-reduction-guidance": {
   "source": "thumb.png",
@@ -41,7 +41,7 @@
  },
  "amygdala-enlargement-tle": {
   "source": "infographic.png",
-  "bytes": 1910129
+  "bytes": 664169
  },
  "anemia-headache": {
   "source": "infographic.png",
@@ -117,7 +117,7 @@
  },
  "aseptic-meningitis-treatment": {
   "source": "infographic.png",
-  "bytes": 1850850
+  "bytes": 677238
  },
  "asm-drug-interactions": {
   "source": "infographic.png",
@@ -125,7 +125,7 @@
  },
  "asm-lab-monitoring": {
   "source": "infographic.png",
-  "bytes": 1896444
+  "bytes": 718778
  },
  "aspiration-prevention-guidance": {
   "source": "thumb.png",
@@ -141,7 +141,7 @@
  },
  "benzodiazepine-withdrawal": {
   "source": "infographic.png",
-  "bytes": 1931175
+  "bytes": 693859
  },
  "bilateral-leg-edema-guidance": {
   "source": "thumb.png",
@@ -153,7 +153,7 @@
  },
  "carotid-web-a-to-a-stroke": {
   "source": "infographic.png",
-  "bytes": 1095585
+  "bytes": 533241
  },
  "carpal-tunnel-b12": {
   "source": "infographic.png",
@@ -161,7 +161,7 @@
  },
  "carpal-tunnel-gliding": {
   "source": "infographic.png",
-  "bytes": 1679632
+  "bytes": 712882
  },
  "carpal-tunnel-syndrome-guidance": {
   "source": "thumb.png",
@@ -201,7 +201,7 @@
  },
  "comt-inhibitors": {
   "source": "infographic.png",
-  "bytes": 1613023
+  "bytes": 542177
  },
  "cpap-adherence-guidance": {
   "source": "thumb.png",
@@ -301,11 +301,11 @@
  },
  "dka-initial-assessment": {
   "source": "infographic.png",
-  "bytes": 1457237
+  "bytes": 517362
  },
  "drug-eruption": {
   "source": "infographic.png",
-  "bytes": 1629699
+  "bytes": 617849
  },
  "dyslipidemia-lifestyle-guidance": {
   "source": "thumb.png",
@@ -313,11 +313,11 @@
  },
  "eagle-syndrome": {
   "source": "infographic.png",
-  "bytes": 1002885
+  "bytes": 394890
  },
  "eeg-birds": {
   "source": "infographic.png",
-  "bytes": 2047967
+  "bytes": 743681
  },
  "elderly-itch-pruritus": {
   "source": "infographic.png",
@@ -389,7 +389,7 @@
  },
  "gambling-payout-rate": {
   "source": "infographic.png",
-  "bytes": 971951
+  "bytes": 415459
  },
  "gerd-lifestyle-guidance": {
   "source": "thumb.png",
@@ -417,15 +417,15 @@
  },
  "hemorrhagic-stroke-seizure-prophylaxis": {
   "source": "infographic.png",
-  "bytes": 1584605
+  "bytes": 584375
  },
  "hereditary-spastic-paraplegia": {
   "source": "infographic.png",
-  "bytes": 1850458
+  "bytes": 695737
  },
  "herpes-zoster-vaccine-comparison": {
   "source": "infographic.png",
-  "bytes": 1881771
+  "bytes": 746309
  },
  "high-cost-medical-expense": {
   "source": "infographic.png",
@@ -449,7 +449,7 @@
  },
  "hypoglycemic-encephalopathy": {
   "source": "infographic.png",
-  "bytes": 2043141
+  "bytes": 810102
  },
  "icans": {
   "source": "thumb.png",
@@ -457,7 +457,7 @@
  },
  "ich-initial-management": {
   "source": "infographic.png",
-  "bytes": 1872658
+  "bytes": 638564
  },
  "imaging-radiation-exposure": {
   "source": "thumb.png",
@@ -493,7 +493,7 @@
  },
  "japan-corporate-data-leaks": {
   "source": "infographic.png",
-  "bytes": 1670407
+  "bytes": 632908
  },
  "japan-healthcare-intl": {
   "source": "thumb.png",
@@ -501,7 +501,7 @@
  },
  "japan-religion-top10": {
   "source": "infographic.png",
-  "bytes": 1841236
+  "bytes": 685944
  },
  "japanese-generations-2026": {
   "source": "thumb.png",
@@ -525,15 +525,15 @@
  },
  "lennox-gastaut-diagnosis": {
   "source": "infographic.png",
-  "bytes": 2116340
+  "bytes": 904461
  },
  "lennox-gastaut-treatment": {
   "source": "infographic.png",
-  "bytes": 358574
+  "bytes": 138571
  },
  "levodopa-3omd": {
   "source": "infographic.png",
-  "bytes": 1034677
+  "bytes": 383015
  },
  "lowering-cholesterol": {
   "source": "infographic.png",
@@ -545,7 +545,7 @@
  },
  "mg-crisis": {
   "source": "infographic.png",
-  "bytes": 2032872
+  "bytes": 773974
  },
  "migraine-selfcare-guidance": {
   "source": "infographic.png",
@@ -561,7 +561,7 @@
  },
  "movicol-supply-alternatives": {
   "source": "infographic.png",
-  "bytes": 2040069
+  "bytes": 760812
  },
  "mrhe-siadh-differential": {
   "source": "thumb.png",
@@ -609,7 +609,7 @@
  },
  "olfactory-dysfunction": {
   "source": "infographic.png",
-  "bytes": 2050934
+  "bytes": 648703
  },
  "ons-product-comparison": {
   "source": "infographic.png",
@@ -649,7 +649,7 @@
  },
  "parkinson-non-motor-symptoms": {
   "source": "infographic.png",
-  "bytes": 886841
+  "bytes": 393481
  },
  "parkinson-rehab-guidance": {
   "source": "thumb.png",
@@ -665,23 +665,23 @@
  },
  "php-vulnerability-clinic": {
   "source": "infographic.png",
-  "bytes": 1461241
+  "bytes": 527680
  },
  "poems-syndrome": {
   "source": "infographic.png",
-  "bytes": 891539
+  "bytes": 381232
  },
  "prescription-days-tonpuku": {
   "source": "infographic.png",
-  "bytes": 2027405
+  "bytes": 939613
  },
  "ptau217-approval-future": {
   "source": "infographic.png",
-  "bytes": 972406
+  "bytes": 402792
  },
  "radiation-leukoencephalopathy": {
   "source": "infographic.png",
-  "bytes": 778141
+  "bytes": 372075
  },
  "refeeding-syndrome": {
   "source": "infographic.png",
@@ -717,7 +717,7 @@
  },
  "shojo-shoki-helper-guide": {
   "source": "infographic.png",
-  "bytes": 1605486
+  "bytes": 699112
  },
  "sickness-allowance": {
   "source": "infographic.png",
@@ -759,6 +759,10 @@
   "source": "infographic.png",
   "bytes": 313096
  },
+ "trochlear-nerve-palsy": {
+  "source": "infographic.png",
+  "bytes": 615464
+ },
  "type2-diabetes-lifestyle-guidance": {
   "source": "thumb.png",
   "bytes": 52953
@@ -773,7 +777,7 @@
  },
  "ward-alarm-fatigue": {
   "source": "infographic.png",
-  "bytes": 1894198
+  "bytes": 718896
  },
  "what-is-happiness": {
   "source": "infographic.png",
