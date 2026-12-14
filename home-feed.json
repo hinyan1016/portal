@@ -1,28 +1,28 @@
 {
   "medical_news": [
     {
-      "title": "結核性髄膜炎の診断と治療｜MRI所見・髄液検査・2026年国際ガイドラインまで徹底解説",
-      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/14/070414",
+      "title": "滑車神経障害（第IV脳神経麻痺）の診断と鑑別｜3ステップテスト・斜偏位・MRI所見を徹底解説",
+      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/14/154143",
+      "date": "2026-12-14",
+      "audience_label": "医師向け",
+      "summary": "階段を下りるときや読書時にものが上下・斜めに二重に見える場合、まず疑うのが滑車神経障害（第IV脳神経麻痺）です。",
+      "video": "Z76_hVyCy6Y"
+    },
+    {
+      "title": "結核の治療をわかりやすく解説｜標準治療・副作用・隔離・耐性結核と新しい短期治療",
+      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/14/132219",
       "date": "2026-12-14",
       "audience_label": "",
-      "summary": "数日から数週間にわたって発熱と頭痛が続き、複視や意識の変化が加わったときは、結核性髄膜炎（TBM）も考えます。",
-      "video": "n_8cFE9hZvM"
+      "summary": "標準治療は、最初の2か月に4種類、そのあと4か月に2種類の薬を飲む、合わせて6か月の治療です。",
+      "video": "XbzCjkEgr-A"
     },
     {
-      "title": "無菌性髄膜炎にアシクロビル・セフトリアキソンは全例必要？ 成人での開始・中止の判断",
-      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/11/232433",
-      "date": "2026-12-11",
-      "audience_label": "医師向け",
-      "summary": "発熱と頭痛があり、髄液に細胞増多がある。",
-      "video": "jsGn2ZQzDLU"
-    },
-    {
-      "title": "運動誘発性舞踏アテトーゼ（PKD）の最新知見｜カルバマゼピン安定例でもフォロー終了を見直す理由",
-      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/11/084232",
-      "date": "2026-12-11",
-      "audience_label": "医師向け",
-      "summary": "「座った状態から急に立ち上がった瞬間、片側の手足が勝手にくねり出すが、数十秒で収まり意識は保たれる」。",
-      "video": "yZiz_WDVaFE"
+      "title": "結核の診断をわかりやすく解説｜疑うきっかけ・胸部画像の見方・検査の選び方",
+      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/14/131158",
+      "date": "2026-12-14",
+      "audience_label": "",
+      "summary": "肺炎として抗菌薬を出した高齢の患者さんが、2週間たっても咳き込んでいる。",
+      "video": "cpLzBm8pUzA"
     }
   ],
   "pro_tools": [
@@ -76,7 +76,7 @@
       "text": "190件：ツール83・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
     }
   },
-  "updated": "2026-12-14T00:53:05.537983+00:00",
+  "updated": "2026-12-14T19:05:22.249377+00:00",
   "weekly_picks": {
     "week": "2026-12-14",
     "items": [
@@ -111,29 +111,29 @@
   },
   "latest_videos": [
     {
-      "id": "n_8cFE9hZvM",
-      "title": "結核性髄膜炎の診断と治療｜髄液検査が陰性でも疑うとき・MRI所見と治療中の悪化【医師向け】",
+      "id": "Z76_hVyCy6Y",
+      "title": "滑車神経障害（第IV脳神経麻痺）の診断と鑑別｜3ステップテスト・斜偏位・MRI所見【医師向け】",
       "date": "2026-12-14"
     },
     {
-      "id": "gZll5cEymNM",
-      "title": "パーキンソン病のリハビリ｜立ち上がり・歩き方・すくみ足の対処を3Dアニメで解説",
+      "id": "XbzCjkEgr-A",
+      "title": "結核の治療【後編】｜標準治療・副作用・隔離・耐性結核",
       "date": "2026-12-14"
     },
     {
-      "id": "lVK4S927Peg",
-      "title": "京都を空から巡る3D地図｜清水寺の舞台から宇治・比叡山へ【街並みを描き直した新版・日本語解説】",
-      "date": "2026-12-13"
+      "id": "cpLzBm8pUzA",
+      "title": "結核の診断【前編】｜疑うきっかけ・胸部画像・検査の選び方",
+      "date": "2026-12-14"
     }
   ],
   "ranking": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "urls": [
+      "https://blog.ichisouzo-lab.com/entry/2026/05/09/060709",
       "https://blog.ichisouzo-lab.com/entry/2026/01/11/004510",
+      "https://blog.ichisouzo-lab.com/entry/2026/01/08/181551",
       "https://blog.ichisouzo-lab.com/entry/2025/06/17/142436",
-      "https://blog.ichisouzo-lab.com/entry/2025/12/22/142408",
-      "https://blog.ichisouzo-lab.com/entry/2025/03/31/141108",
-      "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547"
+      "https://blog.ichisouzo-lab.com/entry/2025/12/22/142408"
     ]
   }
 }
