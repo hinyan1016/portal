@@ -6,7 +6,7 @@
       "date": "2026-12-15",
       "audience_label": "",
       "summary": "この記事では、3つのパターンの定義と原図、てんかんとの関係、そして所見の書き方と解釈の手順を、一次資料に沿って整理します。",
-      "video": ""
+      "video": "PqUz5aNOO80"
     },
     {
       "title": "滑車神経障害（第IV脳神経麻痺）の診断と鑑別｜3ステップテスト・斜偏位・MRI所見を徹底解説",
@@ -27,12 +27,12 @@
   ],
   "pro_tools": [
     {
-      "url": "https://tools.ichisouzo-lab.com/general_exam_helper.html",
-      "label": "一般診察所見 記載補助"
+      "url": "https://tools.ichisouzo-lab.com/epilepsy_english_certificate.html",
+      "label": "てんかん 英文診断書 作成"
     },
     {
-      "url": "https://tools.ichisouzo-lab.com/paraphrase_quiz.html",
-      "label": "言い換えクイズ"
+      "url": "https://tools.ichisouzo-lab.com/general_exam_helper.html",
+      "label": "一般診察所見 記載補助"
     },
     {
       "url": "https://tools.ichisouzo-lab.com/neuro_test_navigator.html",
@@ -62,21 +62,21 @@
     }
   ],
   "offline": {
-    "version": "v1.11",
+    "version": "v1.12",
     "date": "2026-12-15",
-    "release_url": "https://github.com/hinyan1016/medical-ddx-tools/releases/tag/offline-v1.11",
+    "release_url": "https://github.com/hinyan1016/medical-ddx-tools/releases/tag/offline-v1.12",
     "full": {
-      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.11/ichisouzo-offline-v1.11-20261215.zip",
-      "size_mb": 1077.7,
-      "text": "920件：ツール83・症状チェッカー30・ハンドアウト77（HTMLと印刷用PDF）・図解730"
+      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.12/ichisouzo-offline-v1.12-20261215.zip",
+      "size_mb": 1078.7,
+      "text": "921件：ツール83・症状チェッカー30・ハンドアウト77（HTMLと印刷用PDF）・図解731"
     },
     "lite": {
-      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.11/ichisouzo-offline-lite-v1.11-20261215.zip",
+      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.12/ichisouzo-offline-lite-v1.12-20261215.zip",
       "size_mb": 13.0,
       "text": "190件：ツール83・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
     }
   },
-  "updated": "2026-12-15T03:18:39.502508+00:00",
+  "updated": "2026-12-15T15:25:24.338166+00:00",
   "weekly_picks": {
     "week": "2026-12-14",
     "items": [
@@ -111,6 +111,11 @@
   },
   "latest_videos": [
     {
+      "id": "PqUz5aNOO80",
+      "title": "脳波のFIRDA・TIRDA・OIRDA｜間欠性律動性デルタ活動とてんかんの関係、所見の書き方",
+      "date": "2026-12-15"
+    },
+    {
       "id": "Z76_hVyCy6Y",
       "title": "滑車神経障害（第IV脳神経麻痺）の診断と鑑別｜3ステップテスト・斜偏位・MRI所見【医師向け】",
       "date": "2026-12-14"
@@ -119,21 +124,16 @@
       "id": "XbzCjkEgr-A",
       "title": "結核の治療【後編】｜標準治療・副作用・隔離・耐性結核",
       "date": "2026-12-14"
-    },
-    {
-      "id": "cpLzBm8pUzA",
-      "title": "結核の診断【前編】｜疑うきっかけ・胸部画像・検査の選び方",
-      "date": "2026-12-14"
     }
   ],
   "ranking": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "urls": [
-      "https://blog.ichisouzo-lab.com/entry/2026/05/09/060709",
       "https://blog.ichisouzo-lab.com/entry/2026/01/11/004510",
-      "https://blog.ichisouzo-lab.com/entry/2025/06/17/142436",
-      "https://blog.ichisouzo-lab.com/entry/2026/01/08/181551",
-      "https://blog.ichisouzo-lab.com/entry/2026/05/07/161948"
+      "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850",
+      "https://blog.ichisouzo-lab.com/entry/2026/12/15/114928",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/09/060709",
+      "https://blog.ichisouzo-lab.com/entry/2025/04/26/092856"
     ]
   }
 }
