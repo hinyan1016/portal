@@ -3320,5 +3320,15 @@
     "url": "https://blog.ichisouzo-lab.com/entry/2026/12/14/154143",
     "public_verified": true,
     "evidence": "2026-12-14 YouTube Z76_hVyCy6Y を限定公開で投稿（upload_youtube_generic.py --key trochlear_nerve_palsy --apply --privacy unlisted）。はてなブログは post_blog_generic.py --key trochlear_nerve_palsy --post --publish で1回のみ公開（entry 14729835035354787430・https://blog.ichisouzo-lab.com/entry/2026/12/14/154143）。ツールサイトは medical-ddx-tools にインフォグラフィック拡大ページ・スライドビューアー（全21枚）を配備。"
+  },
+  {
+    "id": "intermittent-rhythmic-delta-activity-video-20261215",
+    "date": "2026-12-15",
+    "updated_at": "2026-12-15T17:32:45+09:00",
+    "title": "脳波のFIRDA・TIRDA・OIRDA｜間欠性律動性デルタ活動とてんかんの関係、所見の書き方",
+    "summary": "動画とスライドビューアー（全24枚）を追加しました。TIRDA・FIRDA・OIRDAの違い、てんかんとの関係、報告書での所見の書き方を、論文の原図をもとに整理しています。",
+    "url": "https://blog.ichisouzo-lab.com/entry/2026/12/15/114928",
+    "public_verified": true,
+    "evidence": "2026-12-15 動画 https://youtu.be/PqUz5aNOO80 と全24枚のスライドを記事に掲載。https://tools.ichisouzo-lab.com/slides/intermittent-rhythmic-delta-activity/"
   }
 ]
