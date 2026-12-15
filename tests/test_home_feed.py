@@ -168,6 +168,12 @@ def test_offline_release_table_format_and_unknown_counts():
         offline_release(json.dumps([release('offline-v1.6', 'x', assets=('other.zip',))]))
 
 
+def test_offline_release_picks_highest_version_not_api_order():
+    # API が v1.9 を v1.10 より先に返しても、v1.10 を選ぶ（2026-12-11 の事例）
+    data = json.dumps([release('offline-v1.9', 'x'), release('offline-v1.10', 'y'), release('offline-v1.8', 'z')])
+    assert offline_release(data)['version'] == 'v1.10'
+
+
 # ---- 最近更新した記事 ----------------------------------------------------------
 
 def page(body, title='記事の題名'):

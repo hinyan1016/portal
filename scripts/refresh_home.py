@@ -270,11 +270,19 @@ def _counts_text(body, full):
     return f'{lite_total}件{detail}。容量の制限が厳しい環境向け'
 
 
+def _offline_version_key(rel):
+    tag = rel.get('tag_name', '')
+    if rel.get('draft') or rel.get('prerelease') or not re.fullmatch(r'offline-v\d+(?:\.\d+)*', tag):
+        return None
+    return tuple(int(x) for x in tag[len('offline-v'):].split('.'))
+
+
 def offline_release(releases_json):
-    for rel in json.loads(releases_json):
+    # API の並びは版の順ではない（2026-12-11 に v1.9 が v1.10 より先に返り、トップが v1.9 のままになった）。
+    # 版番号を数として比べ、大きい順に見る。
+    rels = [r for r in json.loads(releases_json) if _offline_version_key(r) is not None]
+    for rel in sorted(rels, key=_offline_version_key, reverse=True):
         tag = rel.get('tag_name', '')
-        if rel.get('draft') or rel.get('prerelease') or not re.fullmatch(r'offline-v\d+(?:\.\d+)*', tag):
-            continue
         assets = {a.get('name', ''): a for a in rel.get('assets', [])}
         full = next((a for n, a in assets.items() if re.fullmatch(r'ichisouzo-offline-v[\w.-]*\.zip', n)), None)
         lite = next((a for n, a in assets.items() if re.fullmatch(r'ichisouzo-offline-lite-[\w.-]*\.zip', n)), None)
