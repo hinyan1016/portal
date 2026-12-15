@@ -1,5 +1,15 @@
 [
   {
+    "id": "niid-figures-infographic-20261215",
+    "date": "2026-12-15",
+    "updated_at": "2026-12-15T19:20:00+09:00",
+    "title": "神経核内封入体病（NIID）の最新解説：疫学から病態、診断、治療まで",
+    "summary": "記事全体のインフォグラフィックと要点、論文の原図2点（皮膚生検と頭部MRI、脳炎様エピソード中と1か月後のDWI・SPECT）、症状と画像所見の頻度グラフ、年表、診断の流れ図を追加し、よくある質問を3問増やして読みやすくしました。",
+    "url": "https://blog.ichisouzo-lab.com/entry/2026/01/21/111020",
+    "public_verified": true,
+    "evidence": "2026-12-15 公開記事 https://blog.ichisouzo-lab.com/entry/2026/01/21/111020 を未ログインで取得し、全体図 https://tools.ichisouzo-lab.com/infographics/b62-niid/ 、Tai 2023 図2・Ataka 2021 図（CC BY-NC-ND 4.0・無改変）、図表・追加FAQの掲載を390px・1280px幅で確認。URL・公開日は保持。改訂前の本文は medical-content/blog/reference-repair/simple/2026-01-21_神経核内封入体病（NIID）…_17179246901346152755/prepublish-backup.xml（updated_at は同ファイルの保存時刻）。"
+  },
+  {
     "id": "paroxysmal-kinesigenic-dyskinesia-new-20261211",
     "date": "2026-12-11",
     "updated_at": "2026-12-11T08:42:32+09:00",
