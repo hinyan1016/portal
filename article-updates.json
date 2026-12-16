@@ -3370,5 +3370,14 @@
     "public_verified": true,
     "source": "auto",
     "evidence": "自動登録：公開URLの本文にある改訂告知「2026年12月9日更新。新型コロナの薬を選ぶときは、発症した人の治療、接触後の発症予防、曝露前の予防を区別します。治療では酸素化と重症化リスクを見て…」（取得 2026-12-16 18:30 JST・サイトマップ lastmod 2026-12-09T11:14:37+09:00）"
+  },
+  {
+    "id": "postprandial-sleepiness-video-20261217",
+    "date": "2026-12-17",
+    "title": "食後に眠くなるのはなぜ？｜「胃に血が集まるから」は本当か・しくみと今日からできる対策",
+    "summary": "動画とスライドビューアー（全22枚）を追加しました。昼過ぎの眠気の土台にある体内時計、量の多い昼食と睡眠不足の影響、「胃に血が集まるから」という説を確かめた研究、夜の睡眠・昼食の量・10〜20分の昼寝などの対策を、一般の方向けに約15分で解説しています。",
+    "url": "https://blog.ichisouzo-lab.com/entry/2026/12/17/013421",
+    "public_verified": true,
+    "evidence": "2026-12-17 YouTube EDfOfS271ZY を公開で投稿（upload_youtube_generic.py --key postprandial_sleepiness --apply --privacy public）。記事は 2026-12-17 公開済み（https://blog.ichisouzo-lab.com/entry/2026/12/17/013421）。先生の承認は production/authorizations/postprandial-sleepiness-publish-20261217.json。"
   }
 ]
