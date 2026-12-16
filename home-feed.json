@@ -1,6 +1,14 @@
 {
   "medical_news": [
     {
+      "title": "食後に眠くなるのはなぜ？「胃に血が集まるから」は本当か｜眠気のしくみと今日からできる対策",
+      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/17/013421",
+      "date": "2026-12-17",
+      "audience_label": "",
+      "summary": "昼ごはんのあと、会議の声がだんだん遠くなる。",
+      "video": "EDfOfS271ZY"
+    },
+    {
       "title": "高齢者の HbA1c 6.5％、食事指導はどこまで厳しくするか｜栄養指導の3つの目的と、制限を緩めたい人",
       "url": "https://blog.ichisouzo-lab.com/entry/2026/12/16/073951",
       "date": "2026-12-16",
@@ -15,14 +23,6 @@
       "audience_label": "",
       "summary": "経腸栄養中の患者さんをケアする方から、こんな相談を受けたとします。",
       "video": "UUplpsHArg8"
-    },
-    {
-      "title": "脳波の全般性突発性速波活動（GPFA）は全般てんかんと関係するか｜LGS以外でみられたときの見分け方",
-      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/16/061411",
-      "date": "2026-12-16",
-      "audience_label": "医師向け",
-      "summary": "睡眠脳波を判読していて、全般性の速い律動が数秒だけ走る所見に出会うことがあります。",
-      "video": "uL_AWwIItdg"
     }
   ],
   "pro_tools": [
@@ -62,21 +62,21 @@
     }
   ],
   "offline": {
-    "version": "v1.13",
-    "date": "2026-12-16",
-    "release_url": "https://github.com/hinyan1016/medical-ddx-tools/releases/tag/offline-v1.13",
+    "version": "v1.14",
+    "date": "2026-12-17",
+    "release_url": "https://github.com/hinyan1016/medical-ddx-tools/releases/tag/offline-v1.14",
     "full": {
-      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.13/ichisouzo-offline-v1.13-20261216.zip",
-      "size_mb": 1084.8,
-      "text": "925件：ツール84・症状チェッカー30・ハンドアウト77（HTMLと印刷用PDF）・図解734"
+      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.14/ichisouzo-offline-v1.14-20261217.zip",
+      "size_mb": 1111.7,
+      "text": "961件：ツール84・症状チェッカー30・ハンドアウト77（HTMLと印刷用PDF）・図解770"
     },
     "lite": {
-      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.13/ichisouzo-offline-lite-v1.13-20261216.zip",
+      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.14/ichisouzo-offline-lite-v1.14-20261217.zip",
       "size_mb": 13.0,
       "text": "191件：ツール84・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
     }
   },
-  "updated": "2026-12-16T09:30:29.449862+00:00",
+  "updated": "2026-12-16T22:38:14.113589+00:00",
   "weekly_picks": {
     "week": "2026-12-14",
     "items": [
@@ -111,6 +111,11 @@
   },
   "latest_videos": [
     {
+      "id": "EDfOfS271ZY",
+      "title": "食後に眠くなるのはなぜ？｜「胃に血が集まるから」は本当か・しくみと今日からできる対策【一般向け】",
+      "date": "2026-12-17"
+    },
+    {
       "id": "ri7Qs6LAmBk",
       "title": "高齢者の食事指導：HbA1c 6.5％、どこまで厳しくするか",
       "date": "2026-12-16"
@@ -119,21 +124,16 @@
       "id": "UUplpsHArg8",
       "title": "経腸栄養中の誤嚥性肺炎｜唾液と胃からの逆流を見分ける手がかりと予防策（音声修正版）",
       "date": "2026-12-16"
-    },
-    {
-      "id": "uL_AWwIItdg",
-      "title": "脳波のGPFAは全般てんかんと関係するか｜LGSとの見分け方と治りにくさ",
-      "date": "2026-12-16"
     }
   ],
   "ranking": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "urls": [
       "https://blog.ichisouzo-lab.com/entry/2026/01/11/004510",
-      "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850",
-      "https://blog.ichisouzo-lab.com/entry/2025/04/26/092856",
+      "https://blog.ichisouzo-lab.com/entry/2026/02/06/181603",
+      "https://blog.ichisouzo-lab.com/entry/2025/12/22/142408",
       "https://blog.ichisouzo-lab.com/entry/2025/06/17/142436",
-      "https://blog.ichisouzo-lab.com/entry/2025/12/22/142408"
+      "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547"
     ]
   }
 }
