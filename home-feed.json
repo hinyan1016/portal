@@ -1,28 +1,28 @@
 {
   "medical_news": [
     {
-      "title": "脳波のFIRDA・TIRDA・OIRDA｜間欠性律動性デルタ活動とてんかんの関係、所見の書き方",
-      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/15/114928",
-      "date": "2026-12-15",
+      "title": "高齢者の HbA1c 6.5％、食事指導はどこまで厳しくするか｜栄養指導の3つの目的と、制限を緩めたい人",
+      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/16/073951",
+      "date": "2026-12-16",
       "audience_label": "",
-      "summary": "この記事では、3つのパターンの定義と原図、てんかんとの関係、そして所見の書き方と解釈の手順を、一次資料に沿って整理します。",
-      "video": "PqUz5aNOO80"
+      "summary": "HbA1c が6.5％前後で落ち着いている高齢の患者さんに、食事指導をどこまで厳しくするか。",
+      "video": "ri7Qs6LAmBk"
     },
     {
-      "title": "滑車神経障害（第IV脳神経麻痺）の診断と鑑別｜3ステップテスト・斜偏位・MRI所見を徹底解説",
-      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/14/154143",
-      "date": "2026-12-14",
+      "title": "経腸栄養中の誤嚥性肺炎を防ぐには？ のどの「ゴロゴロ」から考える唾液の誤嚥と胃からの逆流",
+      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/16/064538",
+      "date": "2026-12-16",
+      "audience_label": "",
+      "summary": "経腸栄養中の患者さんをケアする方から、こんな相談を受けたとします。",
+      "video": "UUplpsHArg8"
+    },
+    {
+      "title": "脳波の全般性突発性速波活動（GPFA）は全般てんかんと関係するか｜LGS以外でみられたときの見分け方",
+      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/16/061411",
+      "date": "2026-12-16",
       "audience_label": "医師向け",
-      "summary": "階段を下りるときや読書時にものが上下・斜めに二重に見える場合、まず疑うのが滑車神経障害（第IV脳神経麻痺）です。",
-      "video": "Z76_hVyCy6Y"
-    },
-    {
-      "title": "結核の治療をわかりやすく解説｜標準治療・副作用・隔離・耐性結核と新しい短期治療",
-      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/14/132219",
-      "date": "2026-12-14",
-      "audience_label": "",
-      "summary": "標準治療は、最初の2か月に4種類、そのあと4か月に2種類の薬を飲む、合わせて6か月の治療です。",
-      "video": "XbzCjkEgr-A"
+      "summary": "睡眠脳波を判読していて、全般性の速い律動が数秒だけ走る所見に出会うことがあります。",
+      "video": "uL_AWwIItdg"
     }
   ],
   "pro_tools": [
@@ -62,21 +62,21 @@
     }
   ],
   "offline": {
-    "version": "v1.12",
-    "date": "2026-12-15",
-    "release_url": "https://github.com/hinyan1016/medical-ddx-tools/releases/tag/offline-v1.12",
+    "version": "v1.13",
+    "date": "2026-12-16",
+    "release_url": "https://github.com/hinyan1016/medical-ddx-tools/releases/tag/offline-v1.13",
     "full": {
-      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.12/ichisouzo-offline-v1.12-20261215.zip",
-      "size_mb": 1078.7,
-      "text": "921件：ツール83・症状チェッカー30・ハンドアウト77（HTMLと印刷用PDF）・図解731"
+      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.13/ichisouzo-offline-v1.13-20261216.zip",
+      "size_mb": 1084.8,
+      "text": "925件：ツール84・症状チェッカー30・ハンドアウト77（HTMLと印刷用PDF）・図解734"
     },
     "lite": {
-      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.12/ichisouzo-offline-lite-v1.12-20261215.zip",
+      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.13/ichisouzo-offline-lite-v1.13-20261216.zip",
       "size_mb": 13.0,
-      "text": "190件：ツール83・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
+      "text": "191件：ツール84・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
     }
   },
-  "updated": "2026-12-15T15:25:24.338166+00:00",
+  "updated": "2026-12-16T09:30:29.449862+00:00",
   "weekly_picks": {
     "week": "2026-12-14",
     "items": [
@@ -111,19 +111,19 @@
   },
   "latest_videos": [
     {
-      "id": "PqUz5aNOO80",
-      "title": "脳波のFIRDA・TIRDA・OIRDA｜間欠性律動性デルタ活動とてんかんの関係、所見の書き方",
-      "date": "2026-12-15"
+      "id": "ri7Qs6LAmBk",
+      "title": "高齢者の食事指導：HbA1c 6.5％、どこまで厳しくするか",
+      "date": "2026-12-16"
     },
     {
-      "id": "Z76_hVyCy6Y",
-      "title": "滑車神経障害（第IV脳神経麻痺）の診断と鑑別｜3ステップテスト・斜偏位・MRI所見【医師向け】",
-      "date": "2026-12-14"
+      "id": "UUplpsHArg8",
+      "title": "経腸栄養中の誤嚥性肺炎｜唾液と胃からの逆流を見分ける手がかりと予防策（音声修正版）",
+      "date": "2026-12-16"
     },
     {
-      "id": "XbzCjkEgr-A",
-      "title": "結核の治療【後編】｜標準治療・副作用・隔離・耐性結核",
-      "date": "2026-12-14"
+      "id": "uL_AWwIItdg",
+      "title": "脳波のGPFAは全般てんかんと関係するか｜LGSとの見分け方と治りにくさ",
+      "date": "2026-12-16"
     }
   ],
   "ranking": {
@@ -131,9 +131,9 @@
     "urls": [
       "https://blog.ichisouzo-lab.com/entry/2026/01/11/004510",
       "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850",
-      "https://blog.ichisouzo-lab.com/entry/2026/12/15/114928",
-      "https://blog.ichisouzo-lab.com/entry/2026/05/09/060709",
-      "https://blog.ichisouzo-lab.com/entry/2025/04/26/092856"
+      "https://blog.ichisouzo-lab.com/entry/2025/04/26/092856",
+      "https://blog.ichisouzo-lab.com/entry/2025/06/17/142436",
+      "https://blog.ichisouzo-lab.com/entry/2025/12/22/142408"
     ]
   }
 }

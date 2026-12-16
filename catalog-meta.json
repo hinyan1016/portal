@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T15:24:53.101029+00:00",
-  "items": 2380,
+  "updated": "2026-12-16T09:30:00.581823+00:00",
+  "items": 2388,
   "sources": [
     "https://blog.ichisouzo-lab.com/rss",
     "https://tools.ichisouzo-lab.com/infographics/manifest.json",
@@ -9,10 +9,10 @@
     "https://blog.ichisouzo-lab.com/sitemap.xml"
   ],
   "audiences": {
-    "professional": 1057,
+    "professional": 1064,
+    "both": 139,
     "unspecified": 702,
-    "general": 483,
-    "both": 138
+    "general": 483
   },
   "series_articles": {
     "body-mysteries": 19
