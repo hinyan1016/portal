@@ -1,6 +1,14 @@
 {
   "medical_news": [
     {
+      "title": "てんかんの新着論文9本｜高齢発症の予後・髄膜腫・薬疹の時期から脳波アーチファクトまで",
+      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/17/195523",
+      "date": "2026-12-17",
+      "audience_label": "",
+      "summary": "高齢になってから始まったてんかんは、薬でどのくらい落ち着くのでしょうか。",
+      "video": ""
+    },
+    {
       "title": "食後に眠くなるのはなぜ？「胃に血が集まるから」は本当か｜眠気のしくみと今日からできる対策",
       "url": "https://blog.ichisouzo-lab.com/entry/2026/12/17/013421",
       "date": "2026-12-17",
@@ -15,14 +23,6 @@
       "audience_label": "",
       "summary": "HbA1c が6.5％前後で落ち着いている高齢の患者さんに、食事指導をどこまで厳しくするか。",
       "video": "ri7Qs6LAmBk"
-    },
-    {
-      "title": "経腸栄養中の誤嚥性肺炎を防ぐには？ のどの「ゴロゴロ」から考える唾液の誤嚥と胃からの逆流",
-      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/16/064538",
-      "date": "2026-12-16",
-      "audience_label": "",
-      "summary": "経腸栄養中の患者さんをケアする方から、こんな相談を受けたとします。",
-      "video": "UUplpsHArg8"
     }
   ],
   "pro_tools": [
@@ -62,21 +62,21 @@
     }
   ],
   "offline": {
-    "version": "v1.14",
-    "date": "2026-12-17",
-    "release_url": "https://github.com/hinyan1016/medical-ddx-tools/releases/tag/offline-v1.14",
+    "version": "v1.15",
+    "date": "2026-12-18",
+    "release_url": "https://github.com/hinyan1016/medical-ddx-tools/releases/tag/offline-v1.15",
     "full": {
-      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.14/ichisouzo-offline-v1.14-20261217.zip",
-      "size_mb": 1111.7,
-      "text": "961件：ツール84・症状チェッカー30・ハンドアウト77（HTMLと印刷用PDF）・図解770"
+      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.15/ichisouzo-offline-v1.15-20261218.zip",
+      "size_mb": 1169.9,
+      "text": "1045件：ツール84・症状チェッカー30・ハンドアウト77（HTMLと印刷用PDF）・図解854"
     },
     "lite": {
-      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.14/ichisouzo-offline-lite-v1.14-20261217.zip",
+      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.15/ichisouzo-offline-lite-v1.15-20261218.zip",
       "size_mb": 13.0,
       "text": "191件：ツール84・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
     }
   },
-  "updated": "2026-12-17T09:44:26.865497+00:00",
+  "updated": "2026-12-17T19:44:12.436565+00:00",
   "weekly_picks": {
     "week": "2026-12-14",
     "items": [
@@ -127,13 +127,13 @@
     }
   ],
   "ranking": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "urls": [
       "https://blog.ichisouzo-lab.com/entry/2026/01/11/004510",
       "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850",
-      "https://blog.ichisouzo-lab.com/entry/2025/04/26/092856",
-      "https://blog.ichisouzo-lab.com/entry/2026/05/09/060709",
-      "https://blog.ichisouzo-lab.com/entry/2026/01/08/181551"
+      "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547",
+      "https://blog.ichisouzo-lab.com/entry/2025/12/22/142408",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/09/060709"
     ]
   }
 }
