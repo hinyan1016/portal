@@ -1,5 +1,15 @@
 [
   {
+    "id": "adult-obesity-treatment-figures-tables-20261217",
+    "date": "2026-12-17",
+    "updated_at": "2026-12-17T14:41:06+09:00",
+    "title": "成人肥満症の治療：日本基準にもとづく最新の知見",
+    "summary": "図と表を足して読みやすくしました。記事全体の要約図を本文に合わせて作り直し、「肥満」と「肥満症」の違い、GLP-1受容体作動薬のしくみ、スリーブ状胃切除術とルーワイ胃バイパス術の図を追加しています。主な臨床試験の体重変化の表と棒グラフ、国内で使える薬の早見表、手術を検討するBMIの目安の表も加えました。",
+    "url": "https://blog.ichisouzo-lab.com/entry/2025/04/02/011059",
+    "public_verified": true,
+    "evidence": "2026-12-17 公開記事 https://blog.ichisouzo-lab.com/entry/2025/04/02/011059 を未ログインで取得し、要点の囲み・図5枚・表6つ・棒グラフ・学会ステートメントの引用2か所、要約図の拡大ページ https://tools.ichisouzo-lab.com/infographics/adult-obesity-treatment-japan-20261217/ を PC幅1366px・スマートフォン幅390pxで確認（画像欠け0・目次リンク切れ0・ページの横はみ出しなし）。本文の文言・数値は2026-11-22の改訂版から変更なし。URL・公開日は保持。記録は medical-content/blog/reference-repair/simple/2025-04-02_成人肥満症の治療：日本基準にもとづく最新の知見_6802418398341233219/notes.md。"
+  },
+  {
     "id": "niid-figures-infographic-20261215",
     "date": "2026-12-15",
     "updated_at": "2026-12-15T19:20:00+09:00",
