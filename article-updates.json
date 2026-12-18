@@ -1,5 +1,15 @@
 [
   {
+    "id": "young-onset-stroke-new-20261219",
+    "date": "2026-12-19",
+    "updated_at": "2026-12-19T03:48:56+09:00",
+    "title": "若年性脳梗塞の総合診療ガイド｜SKYSTER研究・ABCアプローチ・血管壁MRI・RNF213まで",
+    "summary": "動画とスライドビューアー（全20枚）を追加しました。18〜50歳の若年性脳梗塞について、SKYSTER研究に基づく病型・危険因子、ABCアプローチと日本版3段階ワークアップ、頭蓋内動脈解離の経時的MRI/MRA・血管壁MRI・BPAS診断、RNF213関連血管症、BSH 2022凝固検索適正化、PFOのRoPE・PASCAL分類、3か月後の復職・抑うつフォローまでを一次資料と図表で解説しています。",
+    "url": "https://blog.ichisouzo-lab.com/entry/2026/12/19/034856",
+    "public_verified": true,
+    "evidence": "2026-12-19 YouTube ctN8q50O6oA を限定公開で投稿（upload_new_video.py --privacy unlisted、概要欄へ記事URL追記済み）。はてなブログは post_single_blog.py --publish で1回のみ公開（https://blog.ichisouzo-lab.com/entry/2026/12/19/034856）。medical-ddx-tools にインフォグラフィック拡大ページ・スライドビューアー（全20枚）を配備（commit b05152498df564579a4801c2a3e297d81d886cbd）。承認記録は production/authorizations/young-onset-stroke-publish-20261219.json。"
+  },
+  {
     "id": "adult-obesity-treatment-figures-tables-20261217",
     "date": "2026-12-17",
     "updated_at": "2026-12-17T14:41:06+09:00",
