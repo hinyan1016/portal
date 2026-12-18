@@ -1,6 +1,10 @@
 {
- "cursor": 2,
+ "cursor": 3,
  "articles": {
+  "https://blog.ichisouzo-lab.com/entry/2026/12/18/130219": {
+   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261218/20261218130124.png",
+   "img": "thumbs/articles/20261218-130219.webp"
+  },
   "https://blog.ichisouzo-lab.com/entry/2026/12/17/195523": {
    "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261217/20261217192452.png",
    "img": "thumbs/articles/20261217-195523.webp"
@@ -146,7 +150,7 @@
    "img": "thumbs/articles/20261127-083122.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2026/11/26/183243": {
-   "src": "https://cdn.image.st-hatena.com/image/scale/92c75f638a31f2ad8a7d071cafe91c1ce88cf36a/backend=imagemagick;height=500;quality=80;version=1;width=500/https%3A%2F%2Fganjoho.jp%2Fpublic%2Fcancer%2Fliver%2Fimage%2Fliver_fig03.png",
+   "src": "https://tools.ichisouzo-lab.com/infographics/ig08-hcc-treatment-2026/overview.png",
    "img": "thumbs/articles/20261126-183243.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2026/11/26/083458": {

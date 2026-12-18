@@ -1,6 +1,14 @@
 {
   "medical_news": [
     {
+      "title": "身寄りのない失語症のある脳卒中患者の診療と臨床倫理｜意思決定支援から緊急処置・自己抜去・胃瘻まで",
+      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/18/130219",
+      "date": "2026-12-18",
+      "audience_label": "医師向け",
+      "summary": "一人暮らしで頼れる親族や緊急連絡先が見当たらない高齢者が、脳卒中で救急搬送され、失語症のため言葉で意思を伝えられない。",
+      "video": "V5h5_HPS2IE"
+    },
+    {
       "title": "てんかんの新着論文9本｜高齢発症の予後・髄膜腫・薬疹の時期から脳波アーチファクトまで",
       "url": "https://blog.ichisouzo-lab.com/entry/2026/12/17/195523",
       "date": "2026-12-17",
@@ -15,14 +23,6 @@
       "audience_label": "",
       "summary": "昼ごはんのあと、会議の声がだんだん遠くなる。",
       "video": "EDfOfS271ZY"
-    },
-    {
-      "title": "高齢者の HbA1c 6.5％、食事指導はどこまで厳しくするか｜栄養指導の3つの目的と、制限を緩めたい人",
-      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/16/073951",
-      "date": "2026-12-16",
-      "audience_label": "",
-      "summary": "HbA1c が6.5％前後で落ち着いている高齢の患者さんに、食事指導をどこまで厳しくするか。",
-      "video": "ri7Qs6LAmBk"
     }
   ],
   "pro_tools": [
@@ -76,7 +76,7 @@
       "text": "191件：ツール84・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
     }
   },
-  "updated": "2026-12-18T00:31:50.533258+00:00",
+  "updated": "2026-12-18T09:31:06.836311+00:00",
   "weekly_picks": {
     "week": "2026-12-14",
     "items": [
@@ -111,6 +111,11 @@
   },
   "latest_videos": [
     {
+      "id": "V5h5_HPS2IE",
+      "title": "身寄りのない失語症のある脳卒中患者の診療と臨床倫理｜意思決定支援・緊急処置・自己抜去・胃瘻【医師向け】",
+      "date": "2026-12-18"
+    },
+    {
       "id": "EDfOfS271ZY",
       "title": "食後に眠くなるのはなぜ？｜「胃に血が集まるから」は本当か・しくみと今日からできる対策【一般向け】",
       "date": "2026-12-17"
@@ -119,21 +124,16 @@
       "id": "ri7Qs6LAmBk",
       "title": "高齢者の食事指導：HbA1c 6.5％、どこまで厳しくするか",
       "date": "2026-12-16"
-    },
-    {
-      "id": "UUplpsHArg8",
-      "title": "経腸栄養中の誤嚥性肺炎｜唾液と胃からの逆流を見分ける手がかりと予防策（音声修正版）",
-      "date": "2026-12-16"
     }
   ],
   "ranking": {
     "date": "2026-12-18",
     "urls": [
-      "https://blog.ichisouzo-lab.com/entry/2026/01/11/004510",
       "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850",
-      "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547",
+      "https://blog.ichisouzo-lab.com/entry/2026/01/11/004510",
       "https://blog.ichisouzo-lab.com/entry/2025/04/26/092856",
-      "https://blog.ichisouzo-lab.com/entry/2026/05/06/204047"
+      "https://blog.ichisouzo-lab.com/entry/2026/05/07/161948",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/09/060709"
     ]
   }
 }

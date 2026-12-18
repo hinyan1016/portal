@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T00:31:20.407649+00:00",
-  "items": 2393,
+  "updated": "2026-12-18T09:30:38.017727+00:00",
+  "items": 2396,
   "sources": [
     "https://blog.ichisouzo-lab.com/rss",
     "https://tools.ichisouzo-lab.com/infographics/manifest.json",
@@ -9,8 +9,8 @@
     "https://blog.ichisouzo-lab.com/sitemap.xml"
   ],
   "audiences": {
+    "professional": 1068,
     "general": 487,
-    "professional": 1065,
     "both": 139,
     "unspecified": 702
   },
