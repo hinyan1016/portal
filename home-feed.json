@@ -1,6 +1,14 @@
 {
   "medical_news": [
     {
+      "title": "若年性脳梗塞の総合診療ガイド｜SKYSTER研究・ABCアプローチ・血管壁MRI・RNF213まで",
+      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/19/034856",
+      "date": "2026-12-19",
+      "audience_label": "",
+      "summary": "18〜50歳の若年性脳梗塞は、日本の大規模比較研究でも高齢者（非若年群）に比べて心原性脳塞栓症やアテローム血栓性脳梗塞が少なく…",
+      "video": ""
+    },
+    {
       "title": "身寄りのない失語症のある脳卒中患者の診療と臨床倫理｜意思決定支援から緊急処置・自己抜去・胃瘻まで",
       "url": "https://blog.ichisouzo-lab.com/entry/2026/12/18/130219",
       "date": "2026-12-18",
@@ -15,14 +23,6 @@
       "audience_label": "",
       "summary": "高齢になってから始まったてんかんは、薬でどのくらい落ち着くのでしょうか。",
       "video": ""
-    },
-    {
-      "title": "食後に眠くなるのはなぜ？「胃に血が集まるから」は本当か｜眠気のしくみと今日からできる対策",
-      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/17/013421",
-      "date": "2026-12-17",
-      "audience_label": "",
-      "summary": "昼ごはんのあと、会議の声がだんだん遠くなる。",
-      "video": "EDfOfS271ZY"
     }
   ],
   "pro_tools": [
@@ -62,21 +62,21 @@
     }
   ],
   "offline": {
-    "version": "v1.15",
-    "date": "2026-12-18",
-    "release_url": "https://github.com/hinyan1016/medical-ddx-tools/releases/tag/offline-v1.15",
+    "version": "v1.16",
+    "date": "2026-12-19",
+    "release_url": "https://github.com/hinyan1016/medical-ddx-tools/releases/tag/offline-v1.16",
     "full": {
-      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.15/ichisouzo-offline-v1.15-20261218.zip",
-      "size_mb": 1169.9,
-      "text": "1045件：ツール84・症状チェッカー30・ハンドアウト77（HTMLと印刷用PDF）・図解854"
+      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.16/ichisouzo-offline-v1.16-20261219.zip",
+      "size_mb": 1175.6,
+      "text": "1047件：ツール84・症状チェッカー30・ハンドアウト77（HTMLと印刷用PDF）・図解856"
     },
     "lite": {
-      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.15/ichisouzo-offline-lite-v1.15-20261218.zip",
-      "size_mb": 13.0,
+      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.16/ichisouzo-offline-lite-v1.16-20261219.zip",
+      "size_mb": 13.1,
       "text": "191件：ツール84・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
     }
   },
-  "updated": "2026-12-18T09:31:06.836311+00:00",
+  "updated": "2026-12-18T19:45:28.415498+00:00",
   "weekly_picks": {
     "week": "2026-12-14",
     "items": [
@@ -127,13 +127,13 @@
     }
   ],
   "ranking": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "urls": [
-      "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850",
       "https://blog.ichisouzo-lab.com/entry/2026/01/11/004510",
-      "https://blog.ichisouzo-lab.com/entry/2025/04/26/092856",
-      "https://blog.ichisouzo-lab.com/entry/2026/05/07/161948",
-      "https://blog.ichisouzo-lab.com/entry/2026/05/09/060709"
+      "https://blog.ichisouzo-lab.com/entry/2025/12/22/142408",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/09/060709",
+      "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850",
+      "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547"
     ]
   }
 }

@@ -1,6 +1,10 @@
 {
- "cursor": 3,
+ "cursor": 4,
  "articles": {
+  "https://blog.ichisouzo-lab.com/entry/2026/12/19/034856": {
+   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261219/20261219034601.png",
+   "img": "thumbs/articles/20261219-034856.webp"
+  },
   "https://blog.ichisouzo-lab.com/entry/2026/12/18/130219": {
    "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261218/20261218130124.png",
    "img": "thumbs/articles/20261218-130219.webp"
