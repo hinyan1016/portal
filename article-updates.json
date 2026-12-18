@@ -3389,5 +3389,14 @@
     "url": "https://blog.ichisouzo-lab.com/entry/2026/12/17/013421",
     "public_verified": true,
     "evidence": "2026-12-17 YouTube EDfOfS271ZY を公開で投稿（upload_youtube_generic.py --key postprandial_sleepiness --apply --privacy public）。記事は 2026-12-17 公開済み（https://blog.ichisouzo-lab.com/entry/2026/12/17/013421）。先生の承認は production/authorizations/postprandial-sleepiness-publish-20261217.json。"
+  },
+  {
+    "id": "stroke-aphasia-unrepresented-new-20261218",
+    "date": "2026-12-18",
+    "title": "身寄りのない失語症のある脳卒中患者の診療と臨床倫理｜意思決定支援から緊急処置・自己抜去・胃瘻まで【医師向け】",
+    "summary": "動画とスライドビューアー（全20枚）を追加しました。失語症を同意不能と決めつけずSCAとST協働で意思を確認する方法、成年後見人・身元保証人の法的限界、血栓回収と開頭外減圧術の倫理的差異、食事・内服困難や自己抜去と令和8年度身体的拘束最小化基準、胃瘻検討と診療録の5要素を医師向けに解説しています。",
+    "url": "https://blog.ichisouzo-lab.com/entry/2026/12/18/130219",
+    "public_verified": true,
+    "evidence": "2026-12-18 YouTube V5h5_HPS2IE を限定公開で投稿（upload_youtube_generic.py --key stroke_aphasia_unrepresented --apply --privacy unlisted）。はてなブログは post_blog_generic.py --key stroke_aphasia_unrepresented --post --publish で1回のみ公開（entry 14729835035356834606・https://blog.ichisouzo-lab.com/entry/2026/12/18/130219）。medical-ddx-tools にインフォグラフィック拡大ページ・スライドビューアー（全20枚）を配備（commit 77afc411b1bd6e18fcad33f43dc0ca4c55f303e8）。先生の承認は production/authorizations/stroke-aphasia-unrepresented-publish-20261218.json。"
   }
 ]
