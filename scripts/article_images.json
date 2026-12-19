@@ -1,5 +1,5 @@
 {
- "cursor": 6,
+ "cursor": 7,
  "articles": {
   "https://blog.ichisouzo-lab.com/entry/2026/12/19/034856": {
    "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261219/20261219034601.png",
@@ -654,8 +654,8 @@
    "img": "thumbs/anti-aging-vitamind-omega3.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2026/10/04/011804": {
-   "src": "",
-   "img": ""
+   "src": "https://tools.ichisouzo-lab.com/infographics/ig05-seeg-presurgical-evaluation/overview.png",
+   "img": "thumbs/articles/20261004-011804.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2026/10/04/005829": {
    "src": "https://tools.ichisouzo-lab.com/infographics/anti-aging-mediterranean-vegan/infographic.png",
@@ -690,11 +690,11 @@
    "img": "thumbs/anti-aging-rapamycin.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2026/09/30/090518": {
-   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20260930/20260930084126.png",
+   "src": "https://tools.ichisouzo-lab.com/infographics/ig09-infusion-pump-flow-vs-drop/overview.png",
    "img": "thumbs/articles/20260930-090518.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2026/09/29/151939": {
-   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20260929/20260929181415.png",
+   "src": "https://tools.ichisouzo-lab.com/infographics/ig09-perioperative-drug-hold-resume/overview.png",
    "img": "thumbs/articles/20260929-151939.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2026/09/29/121452": {
