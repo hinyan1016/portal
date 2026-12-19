@@ -62,21 +62,21 @@
     }
   ],
   "offline": {
-    "version": "v1.16",
-    "date": "2026-12-19",
-    "release_url": "https://github.com/hinyan1016/medical-ddx-tools/releases/tag/offline-v1.16",
+    "version": "v1.17",
+    "date": "2026-12-20",
+    "release_url": "https://github.com/hinyan1016/medical-ddx-tools/releases/tag/offline-v1.17",
     "full": {
-      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.16/ichisouzo-offline-v1.16-20261219.zip",
-      "size_mb": 1175.6,
-      "text": "1047件：ツール84・症状チェッカー30・ハンドアウト77（HTMLと印刷用PDF）・図解856"
+      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.17/ichisouzo-offline-v1.17-20261220.zip",
+      "size_mb": 1179.8,
+      "text": "1050件：ツール84・症状チェッカー30・ハンドアウト77（HTMLと印刷用PDF）・図解859"
     },
     "lite": {
-      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.16/ichisouzo-offline-lite-v1.16-20261219.zip",
+      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.17/ichisouzo-offline-lite-v1.17-20261220.zip",
       "size_mb": 13.1,
       "text": "191件：ツール84・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
     }
   },
-  "updated": "2026-12-19T15:00:14.288782+00:00",
+  "updated": "2026-12-19T19:06:29.446242+00:00",
   "weekly_picks": {
     "week": "2026-12-14",
     "items": [
@@ -127,13 +127,13 @@
     }
   ],
   "ranking": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "urls": [
       "https://blog.ichisouzo-lab.com/entry/2026/01/11/004510",
-      "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850",
       "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547",
+      "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850",
       "https://blog.ichisouzo-lab.com/entry/2025/06/17/142436",
-      "https://blog.ichisouzo-lab.com/entry/2025/03/31/141108"
+      "https://blog.ichisouzo-lab.com/entry/2025/12/22/142408"
     ]
   }
 }
