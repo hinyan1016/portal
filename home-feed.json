@@ -1,6 +1,14 @@
 {
   "medical_news": [
     {
+      "title": "BPPVの眼振から責任半規管を見分ける｜後・外側・前半規管の診察所見と耳石置換法の選び方",
+      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/20/082621",
+      "date": "2026-12-20",
+      "audience_label": "医師向け",
+      "summary": "この記事では、Bárány Societyの診断基準、米国耳鼻咽喉科・頭頸部外科学会（AAO-HNS）の診療ガイドライン、日本めまい平衡医学会の診断基準を原文で確かめながら…",
+      "video": ""
+    },
+    {
       "title": "若年性脳梗塞の総合診療ガイド｜SKYSTER研究・ABCアプローチ・血管壁MRI・RNF213まで",
       "url": "https://blog.ichisouzo-lab.com/entry/2026/12/19/034856",
       "date": "2026-12-19",
@@ -15,14 +23,6 @@
       "audience_label": "医師向け",
       "summary": "一人暮らしで頼れる親族や緊急連絡先が見当たらない高齢者が、脳卒中で救急搬送され、失語症のため言葉で意思を伝えられない。",
       "video": "V5h5_HPS2IE"
-    },
-    {
-      "title": "てんかんの新着論文9本｜高齢発症の予後・髄膜腫・薬疹の時期から脳波アーチファクトまで",
-      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/17/195523",
-      "date": "2026-12-17",
-      "audience_label": "",
-      "summary": "高齢になってから始まったてんかんは、薬でどのくらい落ち着くのでしょうか。",
-      "video": ""
     }
   ],
   "pro_tools": [
@@ -76,7 +76,7 @@
       "text": "191件：ツール84・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
     }
   },
-  "updated": "2026-12-19T19:06:29.446242+00:00",
+  "updated": "2026-12-19T23:52:17.912655+00:00",
   "weekly_picks": {
     "week": "2026-12-14",
     "items": [
@@ -130,9 +130,9 @@
     "date": "2026-12-20",
     "urls": [
       "https://blog.ichisouzo-lab.com/entry/2026/01/11/004510",
-      "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547",
-      "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850",
       "https://blog.ichisouzo-lab.com/entry/2025/06/17/142436",
+      "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850",
+      "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547",
       "https://blog.ichisouzo-lab.com/entry/2025/12/22/142408"
     ]
   }

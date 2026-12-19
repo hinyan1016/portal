@@ -147,6 +147,10 @@
   "source": "thumb.png",
   "bytes": 45963
  },
+ "bppv-canal-localization": {
+  "source": "infographic.png",
+  "bytes": 645626
+ },
  "bpsd-family-care": {
   "source": "thumb.png",
   "bytes": 56240

@@ -1,12 +1,16 @@
 {
- "cursor": 8,
+ "cursor": 9,
  "articles": {
+  "https://blog.ichisouzo-lab.com/entry/2026/12/20/082621": {
+   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261220/20261220082118.png",
+   "img": "thumbs/articles/20261220-082621.webp"
+  },
   "https://blog.ichisouzo-lab.com/entry/2026/12/19/034856": {
    "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261219/20261219034601.png",
    "img": "thumbs/articles/20261219-034856.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2026/12/18/130219": {
-   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261218/20261218130124.png",
+   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261219/20261219041905.jpg",
    "img": "thumbs/articles/20261218-130219.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2026/12/17/195523": {
@@ -842,7 +846,7 @@
    "img": "thumbs/articles/20260910-032151.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2026/09/09/034525": {
-   "src": "https://tools.ichisouzo-lab.com/slides/thiamine-deficiency-3-wernicke/assets/wernicke-patel-2018-figure1.jpg",
+   "src": "https://tools.ichisouzo-lab.com/infographics/ig10-wernicke-encephalopathy-mri/overview.png",
    "img": "thumbs/articles/20260909-034525.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2026/09/09/030416": {
@@ -854,7 +858,7 @@
    "img": "thumbs/articles/20260908-190255.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2026/09/08/090114": {
-   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20260908/20260908183216.png",
+   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261204/20261204181713.png",
    "img": "thumbs/articles/20260908-090114.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2026/09/07/071412": {
