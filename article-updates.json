@@ -3408,5 +3408,14 @@
     "url": "https://blog.ichisouzo-lab.com/entry/2026/12/18/130219",
     "public_verified": true,
     "evidence": "2026-12-18 YouTube V5h5_HPS2IE を限定公開で投稿（upload_youtube_generic.py --key stroke_aphasia_unrepresented --apply --privacy unlisted）。はてなブログは post_blog_generic.py --key stroke_aphasia_unrepresented --post --publish で1回のみ公開（entry 14729835035356834606・https://blog.ichisouzo-lab.com/entry/2026/12/18/130219）。medical-ddx-tools にインフォグラフィック拡大ページ・スライドビューアー（全20枚）を配備（commit 77afc411b1bd6e18fcad33f43dc0ca4c55f303e8）。先生の承認は production/authorizations/stroke-aphasia-unrepresented-publish-20261218.json。"
+  },
+  {
+    "id": "bppv-canal-localization-video-20261221",
+    "date": "2026-12-21",
+    "title": "BPPVの眼振から責任半規管を見分ける｜診察所見と耳石置換法の選び方・眼振シミュレーター付き【医師向け】",
+    "summary": "動画とスライドビューアー（全20枚）を追加しました。眼振の向き・持続・強さから責任半規管と患側を見分ける手順を約13分で解説し、Epley法の頭位と耳石の動きをアニメーションで示しています。",
+    "url": "https://blog.ichisouzo-lab.com/entry/2026/12/20/082621",
+    "public_verified": true,
+    "evidence": "2026-12-21 公開前。記事は公開済み（動画ブロックなし）。YouTube Lj4oCNd2_rM を公開でアップロード済み。"
   }
 ]
