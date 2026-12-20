@@ -280,33 +280,33 @@
     "xXp9DywlVu0"
   ],
   "sitemaps": {
-    "https://blog.ichisouzo-lab.com/sitemap_common.xml": "2026-12-20T16:40:15+09:00",
+    "https://blog.ichisouzo-lab.com/sitemap_common.xml": "2026-12-20T23:23:23+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=10": "2026-12-20T07:24:29+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=9": "2026-12-19T07:10:25+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=8": "2026-12-20T07:04:28+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=7": "2026-12-19T07:04:39+09:00",
-    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=6": "2026-12-20T08:33:02+09:00",
-    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=5": "2026-12-20T08:33:02+09:00",
-    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=4": "2026-12-20T12:48:08+09:00",
-    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=3": "2026-12-20T10:37:49+09:00",
-    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=2": "2026-12-20T16:40:13+09:00",
-    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=1": "2026-12-20T16:40:15+09:00",
+    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=6": "2026-12-20T23:23:23+09:00",
+    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=5": "2026-12-20T23:23:22+09:00",
+    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=4": "2026-12-20T21:02:00+09:00",
+    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=3": "2026-12-20T21:48:46+09:00",
+    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=2": "2026-12-20T21:02:02+09:00",
+    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=1": "2026-12-20T21:48:45+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=12": "2026-12-20T15:15:56+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=11": "2026-12-20T12:48:05+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=10": "2026-12-20T12:48:07+09:00",
-    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=9": "2026-12-20T10:37:50+09:00",
-    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=8": "2026-12-20T10:37:51+09:00",
+    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=9": "2026-12-20T21:48:47+09:00",
+    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=8": "2026-12-20T21:48:48+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=7": "2026-12-20T16:40:14+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=6": "2026-12-19T06:46:40+09:00",
-    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=5": "2026-12-20T10:00:32+09:00",
+    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=5": "2026-12-20T21:02:04+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=4": "2026-12-20T02:14:12+09:00",
-    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=3": "2026-12-20T08:17:45+09:00",
-    "https://blog.ichisouzo-lab.com/sitemap_page.xml": "2026-12-20T16:40:15+09:00",
+    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=3": "2026-12-20T22:59:54+09:00",
+    "https://blog.ichisouzo-lab.com/sitemap_page.xml": "2026-12-20T23:23:23+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=11": "2026-12-20T06:43:25+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=12": "2026-12-20T13:26:08+09:00"
   },
   "revisions": {
-    "watermark": "2026-12-20T16:40:15+09:00",
+    "watermark": "2026-12-20T23:23:23+09:00",
     "pending": {
       "https://blog.ichisouzo-lab.com/entry/2025/06/17/085350": "2026-11-30T00:17:22+09:00",
       "https://blog.ichisouzo-lab.com/entry/2025/06/13/175944": "2026-12-17T05:46:32+09:00",
@@ -491,24 +491,35 @@
       "https://blog.ichisouzo-lab.com/entry/2026/04/27/212110": "2026-12-20T07:04:24+09:00",
       "https://blog.ichisouzo-lab.com/entry/2026/04/21/224442": "2026-12-20T12:14:10+09:00",
       "https://blog.ichisouzo-lab.com/entry/2026/02/02/021350": "2026-12-20T07:04:21+09:00",
-      "https://blog.ichisouzo-lab.com/entry/2026/04/05/081707": "2026-12-20T09:59:36+09:00",
-      "https://blog.ichisouzo-lab.com/entry/2026/03/02/055927": "2026-12-20T10:37:49+09:00",
-      "https://blog.ichisouzo-lab.com/entry/2026/03/01/164259": "2026-12-20T09:59:34+09:00",
+      "https://blog.ichisouzo-lab.com/entry/2026/04/05/081707": "2026-12-20T21:02:00+09:00",
+      "https://blog.ichisouzo-lab.com/entry/2026/03/02/055927": "2026-12-20T21:48:46+09:00",
+      "https://blog.ichisouzo-lab.com/entry/2026/03/01/164259": "2026-12-20T21:01:58+09:00",
       "https://blog.ichisouzo-lab.com/entry/2026/02/27/021111": "2026-12-20T12:14:11+09:00",
-      "https://blog.ichisouzo-lab.com/entry/2026/02/13/024135": "2026-12-20T10:00:31+09:00",
+      "https://blog.ichisouzo-lab.com/entry/2026/02/13/024135": "2026-12-20T21:02:02+09:00",
       "https://blog.ichisouzo-lab.com/entry/2026/02/08/025521": "2026-12-20T12:14:08+09:00",
       "https://blog.ichisouzo-lab.com/entry/2026/01/23/213313": "2026-12-20T12:14:07+09:00",
-      "https://blog.ichisouzo-lab.com/entry/2026/01/22/115317": "2026-12-20T10:37:48+09:00",
+      "https://blog.ichisouzo-lab.com/entry/2026/01/22/115317": "2026-12-20T21:48:45+09:00",
       "https://blog.ichisouzo-lab.com/entry/2026/01/08/132500": "2026-12-20T12:14:09+09:00",
       "https://blog.ichisouzo-lab.com/entry/2025/10/07/071626": "2026-12-20T12:48:04+09:00",
-      "https://blog.ichisouzo-lab.com/entry/2025/09/30/120845": "2026-12-20T10:37:50+09:00",
-      "https://blog.ichisouzo-lab.com/entry/2025/09/28/065959": "2026-12-20T09:59:37+09:00",
-      "https://blog.ichisouzo-lab.com/entry/2025/08/19/204155": "2026-12-20T10:37:46+09:00",
-      "https://blog.ichisouzo-lab.com/entry/2025/08/17/082426": "2026-12-20T10:37:51+09:00",
-      "https://blog.ichisouzo-lab.com/entry/2025/05/11/091936": "2026-12-20T10:00:32+09:00"
+      "https://blog.ichisouzo-lab.com/entry/2025/09/28/065959": "2026-12-20T21:02:01+09:00",
+      "https://blog.ichisouzo-lab.com/entry/2025/08/19/204155": "2026-12-20T21:48:43+09:00",
+      "https://blog.ichisouzo-lab.com/entry/2025/05/11/091936": "2026-12-20T21:02:04+09:00"
     }
   },
   "weekly_picks_history": [
+    {
+      "week": "2026-12-21",
+      "urls": [
+        "https://blog.ichisouzo-lab.com/entry/2026/12/05/070639",
+        "https://tools.ichisouzo-lab.com/infographics/shingles-adult-vaccines-guidance/",
+        "https://tools.ichisouzo-lab.com/nad_calculator.html"
+      ],
+      "groups": [
+        "https://blog.ichisouzo-lab.com/entry/2026/12/05/070639",
+        "https://blog.ichisouzo-lab.com/entry/2026/09/01/182953",
+        "https://tools.ichisouzo-lab.com/nad_calculator.html"
+      ]
+    },
     {
       "week": "2026-12-14",
       "urls": [

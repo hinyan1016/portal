@@ -62,50 +62,50 @@
     }
   ],
   "offline": {
-    "version": "v1.17",
-    "date": "2026-12-20",
-    "release_url": "https://github.com/hinyan1016/medical-ddx-tools/releases/tag/offline-v1.17",
+    "version": "v1.18",
+    "date": "2026-12-21",
+    "release_url": "https://github.com/hinyan1016/medical-ddx-tools/releases/tag/offline-v1.18",
     "full": {
-      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.17/ichisouzo-offline-v1.17-20261220.zip",
-      "size_mb": 1179.8,
-      "text": "1050件：ツール84・症状チェッカー30・ハンドアウト77（HTMLと印刷用PDF）・図解859"
+      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.18/ichisouzo-offline-v1.18-20261221.zip",
+      "size_mb": 1188.3,
+      "text": "1066件：ツール86・症状チェッカー30・ハンドアウト77（HTMLと印刷用PDF）・図解873"
     },
     "lite": {
-      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.17/ichisouzo-offline-lite-v1.17-20261220.zip",
-      "size_mb": 13.1,
-      "text": "191件：ツール84・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
+      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.18/ichisouzo-offline-lite-v1.18-20261221.zip",
+      "size_mb": 13.2,
+      "text": "193件：ツール86・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
     }
   },
-  "updated": "2026-12-20T09:18:25.147201+00:00",
+  "updated": "2026-12-20T19:19:15.966793+00:00",
   "weekly_picks": {
-    "week": "2026-12-14",
+    "week": "2026-12-21",
     "items": [
       {
-        "t": "脳梗塞・認知症で運転能力が落ちてきたら？警察の検査、診断書を求められたときの対応、脳神経内科での評価手順",
-        "u": "https://blog.ichisouzo-lab.com/entry/2026/10/23/193352",
+        "t": "【2026年12月】京都から30分圏内中心！関西イルミネーション人気＆穴場12選（城陽・亀岡・梅田も網羅）",
+        "u": "https://blog.ichisouzo-lab.com/entry/2026/12/05/070639",
         "k": "記事",
         "a": "general",
-        "d": "2026-10-23",
-        "img": "thumbs/articles/20261023-193352.webp",
-        "group": "https://blog.ichisouzo-lab.com/entry/2026/10/23/193352"
+        "d": "2026-12-05",
+        "img": "thumbs/articles/20261205-070639.webp",
+        "group": "https://blog.ichisouzo-lab.com/entry/2026/12/05/070639"
       },
       {
-        "t": "寝違え（急性の首の痛み）",
-        "u": "https://tools.ichisouzo-lab.com/infographics/acute-neck-pain/",
+        "t": "帯状疱疹と大人のワクチン安心ガイド｜ピリピリする痛みに気づいたら「その日」に受診",
+        "u": "https://tools.ichisouzo-lab.com/infographics/shingles-adult-vaccines-guidance/",
         "k": "図解",
-        "a": "general",
-        "d": "2026-10-22",
-        "img": "thumbs/acute-neck-pain.webp",
-        "group": "https://blog.ichisouzo-lab.com/entry/2026/02/24/185136"
+        "a": "both",
+        "d": "2026-09-01",
+        "img": "thumbs/shingles-adult-vaccines-guidance.webp",
+        "group": "https://blog.ichisouzo-lab.com/entry/2026/09/01/182953"
       },
       {
-        "t": "前庭性片頭痛 セルフチェック",
-        "u": "https://tools.ichisouzo-lab.com/vestibular_migraine.html",
+        "t": "ノルアドレナリン投与量計算機（γ⇄mL/hr）",
+        "u": "https://tools.ichisouzo-lab.com/nad_calculator.html",
         "k": "ツール",
         "a": "professional",
         "d": "",
         "img": "",
-        "group": "https://tools.ichisouzo-lab.com/vestibular_migraine.html"
+        "group": "https://tools.ichisouzo-lab.com/nad_calculator.html"
       }
     ]
   },
@@ -127,13 +127,13 @@
     }
   ],
   "ranking": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "urls": [
       "https://blog.ichisouzo-lab.com/entry/2026/01/11/004510",
-      "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547",
-      "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850",
       "https://blog.ichisouzo-lab.com/entry/2025/12/22/142408",
-      "https://blog.ichisouzo-lab.com/entry/2025/06/17/142436"
+      "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850",
+      "https://blog.ichisouzo-lab.com/entry/2025/06/17/142436",
+      "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547"
     ]
   }
 }
