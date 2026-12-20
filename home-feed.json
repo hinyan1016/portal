@@ -1,7 +1,7 @@
 {
   "medical_news": [
     {
-      "title": "BPPVの眼振から責任半規管を見分ける｜後・外側・前半規管の診察所見と耳石置換法の選び方",
+      "title": "BPPVの眼振から責任半規管を見分ける｜診察所見と耳石置換法の選び方・眼振シミュレーター付き",
       "url": "https://blog.ichisouzo-lab.com/entry/2026/12/20/082621",
       "date": "2026-12-20",
       "audience_label": "医師向け",
@@ -27,12 +27,12 @@
   ],
   "pro_tools": [
     {
-      "url": "https://tools.ichisouzo-lab.com/epilepsy_english_certificate.html",
-      "label": "てんかん 英文診断書 作成"
+      "url": "https://tools.ichisouzo-lab.com/bppv_canal_simulator.html",
+      "label": "BPPV 半規管・耳石・眼振シミュレーター"
     },
     {
-      "url": "https://tools.ichisouzo-lab.com/general_exam_helper.html",
-      "label": "一般診察所見 記載補助"
+      "url": "https://tools.ichisouzo-lab.com/bppv_nystagmus_quiz.html",
+      "label": "BPPV 眼振クイズ"
     },
     {
       "url": "https://tools.ichisouzo-lab.com/neuro_test_navigator.html",
@@ -76,7 +76,7 @@
       "text": "191件：ツール84・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
     }
   },
-  "updated": "2026-12-19T23:52:17.912655+00:00",
+  "updated": "2026-12-20T09:18:25.147201+00:00",
   "weekly_picks": {
     "week": "2026-12-14",
     "items": [
@@ -130,10 +130,10 @@
     "date": "2026-12-20",
     "urls": [
       "https://blog.ichisouzo-lab.com/entry/2026/01/11/004510",
-      "https://blog.ichisouzo-lab.com/entry/2025/06/17/142436",
-      "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850",
       "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547",
-      "https://blog.ichisouzo-lab.com/entry/2025/12/22/142408"
+      "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850",
+      "https://blog.ichisouzo-lab.com/entry/2025/12/22/142408",
+      "https://blog.ichisouzo-lab.com/entry/2025/06/17/142436"
     ]
   }
 }
