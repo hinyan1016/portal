@@ -1,6 +1,14 @@
 {
   "medical_news": [
     {
+      "title": "下垂指の診かた｜後骨間神経麻痺の見分け方と治療、回復までの経過",
+      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/21/182636",
+      "date": "2026-12-21",
+      "audience_label": "",
+      "summary": "「手首は反らせるのに、指を付け根から伸ばせない」。",
+      "video": ""
+    },
+    {
       "title": "BPPVの眼振から責任半規管を見分ける｜診察所見と耳石置換法の選び方・眼振シミュレーター付き",
       "url": "https://blog.ichisouzo-lab.com/entry/2026/12/20/082621",
       "date": "2026-12-20",
@@ -15,14 +23,6 @@
       "audience_label": "",
       "summary": "18〜50歳の若年性脳梗塞は、日本の大規模比較研究でも高齢者（非若年群）に比べて心原性脳塞栓症やアテローム血栓性脳梗塞が少なく…",
       "video": "ctN8q50O6oA"
-    },
-    {
-      "title": "身寄りのない失語症のある脳卒中患者の診療と臨床倫理｜意思決定支援から緊急処置・自己抜去・胃瘻まで",
-      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/18/130219",
-      "date": "2026-12-18",
-      "audience_label": "医師向け",
-      "summary": "一人暮らしで頼れる親族や緊急連絡先が見当たらない高齢者が、脳卒中で救急搬送され、失語症のため言葉で意思を伝えられない。",
-      "video": "V5h5_HPS2IE"
     }
   ],
   "pro_tools": [
@@ -76,7 +76,7 @@
       "text": "193件：ツール86・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
     }
   },
-  "updated": "2026-12-21T00:23:39.357491+00:00",
+  "updated": "2026-12-21T10:29:15.167255+00:00",
   "weekly_picks": {
     "week": "2026-12-21",
     "items": [
@@ -129,11 +129,11 @@
   "ranking": {
     "date": "2026-12-21",
     "urls": [
-      "https://blog.ichisouzo-lab.com/entry/2026/01/11/004510",
-      "https://blog.ichisouzo-lab.com/entry/2025/12/22/142408",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/24/103920",
       "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/09/060709",
       "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547",
-      "https://blog.ichisouzo-lab.com/entry/2025/06/17/142436"
+      "https://blog.ichisouzo-lab.com/entry/2026/01/11/004510"
     ]
   }
 }
