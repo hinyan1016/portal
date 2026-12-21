@@ -16,6 +16,33 @@ TOPICS = {
     'sleep': ('睡眠障害', '睡眠'),
     'medical-ai': ('医療とAI', 'AI'),
 }
+# 救急の案内。文言の根拠は docs/home-stage1-20261222/DELIVERY.md（消防庁の救急車利用マニュアルなど）。
+# 症状を足し引きするときは、原典と照合して DELIVERY.md の対応表も直す。
+EMERGENCY = {
+    'stroke': {
+        'lead': '次の症状が突然ひとつでも現れたら、軽く見えても119番へ連絡してください。数分で治まったときも同じです。',
+        'signs': ('顔の片側が動きにくい、ゆがむ', '片方の腕や足に力が入らない、しびれる', 'ろれつが回らない、うまく話せない',
+                  '見える範囲が狭くなる、ものが二重に見える', '支えなしでは立てないほどふらつく', '激しい頭痛がする'),
+        'link': (BLOG + '2026/02/01/161420', '119番で伝えることと、待つ間の対応を読む'),
+    },
+    'epilepsy': {
+        'lead': 'けいれんを見かけたら、始まった時刻を確かめてください。次のどれかに当てはまるときは、119番へ連絡してください。',
+        'signs': ('けいれんが5分以上続く', 'けいれんが止まっても、意識が戻らない', '意識が戻らないうちに、次のけいれんが起きる'),
+        'link': (BLOG + '2026/02/13/024135', 'そのほかの119番の目安と、発作中の対応を読む'),
+    },
+    'vertigo': {
+        'lead': 'めまいと一緒に、次の症状が突然ひとつでも現れたら、119番へ連絡してください。',
+        'signs': ('支えなしでは立てないほどふらつく', 'ものが二重に見える', 'ろれつが回らない、うまく話せない',
+                  '顔の片側が動きにくい、しびれる', '片方の腕や足に力が入らない', '激しい頭痛がする'),
+        'link': (BLOG + '2026/02/01/175844', 'めまいで受診する目安を読む'),
+    },
+    'numbness': {
+        'lead': '顔や手足の片側が突然しびれたら、119番へ連絡してください。次の症状が突然現れたときも同じです。',
+        'signs': ('顔の片側が動きにくい、ゆがむ', '片方の腕や足に力が入らない', 'ろれつが回らない、うまく話せない',
+                  '急に立てない、息が苦しい'),
+        'link': (BLOG + '2026/04/14/200622', 'しびれで受診する科の選び方を読む'),
+    },
+}
 READERS = {'general': '一般の方・ご家族', 'professional': '医療者・研修医'}
 
 
@@ -47,6 +74,29 @@ def news_card(item, media, reader):
     return (f'<article class="medical-news-card" data-home-url="{escape(item["u"])}">'
             f'<p class="medical-news-date" data-audience-label="対象別">{escape(item["d"])} 公開</p>'
             f'<h3>{anchor(item, title)}</h3>{links(item, media, reader)}</article>')
+
+
+def emergency_notice(slug):
+    """救急車を呼ぶ症状の案内。読者を問わず、ページの先頭に置く。"""
+    notice = EMERGENCY.get(slug)
+    if not notice:
+        return ''
+    signs = ''.join(f'<li>{escape(sign)}</li>' for sign in notice['signs'])
+    url, label = notice['link']
+    return ('<aside class="hub-emergency" aria-labelledby="emergency-title"><h2 id="emergency-title">すぐに119番へ</h2>'
+            f'<p>{escape(notice["lead"])}</p><ul>{signs}</ul>'
+            f'<p><a data-track href="{escape(url)}">{escape(label)} →</a></p>'
+            '<p class="hub-emergency-note">ほかの症状で救急車を呼ぶか迷うときは、救急相談窓口（#7119など）に相談できます。</p></aside>')
+
+
+def popular_articles(ranking, by_url, medical):
+    """アクセス順のまま、医学記事だけを5件選ぶ。暮らしの話題（「生活」）は載せない。"""
+    rows = []
+    for url in ranking.get('urls', []):
+        tags = set(by_url.get(url, {}).get('tags', []))
+        if tags & medical and '生活' not in tags:
+            rows.append(by_url[url])
+    return rows[:5]
 
 
 def topic_page(slug, spec, items, media):
@@ -83,10 +133,11 @@ def topic_page(slug, spec, items, media):
 <meta property="og:type" content="website"><meta property="og:image" content="{SITE}assets/topics/{slug}.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="{name}に関する医知創造ラボの解説記事と関連資料を探せます。">
-<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="assets/hub.css"></head>
+<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="assets/hub.css?v=20261222"></head>
 <body class="hub-page"><main><a href="./">← 医知創造ラボ</a><h1>{name}</h1>
+{emergency_notice(slug)}
 <a href="./?q={quote(term)}#library">すべての関連資料を探す →</a>
-{body}<p><a href="./#themes">ほかのテーマを見る →</a></p></main></body></html>
+{body}<p><a href="./#themes">ほかのテーマを見る →</a></p><p class="hub-foot"><a href="guide.html#analytics">アクセス計測について</a></p></main></body></html>
 """
 
 
@@ -131,7 +182,10 @@ def build(root, html, feed):
     menu = ''.join(f'<a href="{slug}.html">{name} →</a>' for slug,name in themes.items())
     rank = feed.get('ranking', {})
     by_url = {x['u']:x for x in items if x['k']=='記事'}
-    urls = rank.get('urls', [])
-    rows = ''.join('<li>'+anchor(by_url[u], by_url[u]['t'].split('｜')[0])+'</li>' for u in urls) if all(u in by_url for u in urls) else ''
-    ranking = ('<h2>ブログの人気記事</h2><p>アクセス順・'+escape(rank['date'])+' 取得</p><ol>'+rows+'</ol>') if rows else '<a href="https://blog.ichisouzo-lab.com/#ich-popular">ブログで人気記事を見る ↗</a>'
+    popular = popular_articles(rank, by_url, set(read('home-config.json')['medical_categories']))
+    if len(popular) >= 3:
+        rows = ''.join('<li>' + anchor(x, x['t'].split('｜')[0]) + '</li>' for x in popular)
+        ranking = ('<h2>よく読まれている医学記事</h2><p>ブログのアクセス順・' + escape(rank['date']) + ' 取得</p><ol>' + rows + '</ol>')
+    else:
+        ranking = '<a href="https://blog.ichisouzo-lab.com/#ich-popular">ブログで人気記事を見る ↗</a>'
     return html.replace('<!-- HUB_DATA -->', templates).replace('<!-- TOPICS -->',menu).replace('<!-- RANKING -->',ranking)

@@ -9,12 +9,26 @@ FILES = ['article-updates.html', 'article-updates.css', 'article-updates-widget.
          # 検索エンジン向けの案内と、SVGアイコンを読めないブラウザ用のアイコン。
          'robots.txt', 'sitemap.xml', 'favicon.ico', 'blog-topic-search.js']
 
+# アクセス計測の読み込みタグ。公開用の _site/ にだけ入れ、手元のHTMLには書き込まない。
+ANALYTICS_TAG = '<script defer src="/assets/analytics.js?v=20261222"></script>'
+
+def add_analytics(html):
+    """ページの題名の直後に計測タグを1回だけ入れる（更新履歴のページは </head> を省いている）。"""
+    if ANALYTICS_TAG in html:
+        return html
+    if '</title>' not in html:
+        raise ValueError('計測タグを入れる場所がありません')
+    return html.replace('</title>', '</title>\n' + ANALYTICS_TAG, 1)
+
 def main():
     subprocess.run([sys.executable, str(ROOT / 'build_portal.py')], check=True)
     out = ROOT / '_site'
     out.mkdir(exist_ok=True)
     for name in FILES:
         shutil.copyfile(ROOT / name, out / name)
+        if name.endswith('.html'):
+            page = (out / name).read_bytes().decode('utf-8')
+            (out / name).write_bytes(add_analytics(page).encode('utf-8'))
     shutil.copytree(ROOT / 'assets', out / 'assets', dirs_exist_ok=True)
     # カード用の軽量サムネイル。元画像の照合記録（sources.json）は配信しない。
     shutil.copytree(ROOT / 'thumbs', out / 'thumbs', dirs_exist_ok=True, ignore=shutil.ignore_patterns('*.json'))

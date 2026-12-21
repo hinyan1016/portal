@@ -97,3 +97,13 @@
 @media(max-width:920px){.hub-discovery{grid-template-columns:1fr;gap:28px}}
 @media(max-width:465px){.hub-discovery nav{grid-template-columns:1fr 1fr}.hub-discovery nav a{font-size:.88rem}}
 @media(max-width:365px){.tr-home .tg-landing .tg-hero-text p span {white-space:normal}}
+/* 救急車を呼ぶ症状の案内（テーマページの先頭） */
+.hub-emergency {margin-block:1.3rem;padding:1.1rem 1.25rem 1.2rem;background:#fdf2f0;border:1px solid #ecc6c0;border-left:6px solid #b3261e;border-radius:10px;color:#2b2320}
+.hub-page .hub-emergency h2 {margin:0 0 .5rem;color:#9b1c15;font-size:1.35rem}
+.hub-page .hub-emergency p {margin:.5rem 0;line-height:1.75}
+.hub-page .hub-emergency ul {margin:.6rem 0;padding-left:1.3em;list-style:disc;display:grid;gap:.35rem 2.2rem}
+.hub-page .hub-emergency li {padding:0;border:0;font-weight:700;line-height:1.6}
+.hub-page .hub-emergency a {display:inline-block;padding-block:.55rem;color:#7d1610;font-weight:700}
+.hub-page .hub-emergency .hub-emergency-note {margin-bottom:0;font-size:.92rem}
+@media(min-width:720px){.hub-page .hub-emergency ul{grid-template-columns:repeat(2,max-content)}}
+.hub-page .hub-foot {margin-top:2.4rem;font-size:.9rem}

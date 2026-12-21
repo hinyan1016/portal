@@ -149,7 +149,7 @@ def lead_summary(description_html):
 
 
 def blog_ranking(today):
-    html = fetch(BLOG + '/entries_access_ranking_module?count=5&source=access&enable_customize_format=0')
+    html = fetch(BLOG + '/entries_access_ranking_module?count=30&source=access&enable_customize_format=0')
     urls = []
     for tag in re.findall(r'<a\b[^>]*>', html):
         if 'entries-access-ranking-title-link' not in tag:
@@ -159,7 +159,8 @@ def blog_ranking(today):
             urls.append(target[1])
     if not urls:
         raise ValueError('アクセス順位が未取得です')
-    return {'date': today, 'urls': urls[:5]}
+    # 医学記事だけを5件選ぶ処理は hub.popular_articles。候補を残すため多めに保存する。
+    return {'date': today, 'urls': urls[:30]}
 
 
 def medical_news(rss_xml, config, public_videos):

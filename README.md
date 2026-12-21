@@ -193,3 +193,9 @@ python tests/browser_home_discovery.py --shots tests/browser-artifacts/home-disc
 - ブログ全体のアクセス上位5件は `scripts/refresh_home.py` がはてなの公開順位から取得する。取得に失敗した場合は前回取得日と順位を維持。一覧に該当記事がなければブログ側の人気欄を案内する。
 - 週間おすすめに添える引用は2026年10月28日の制作メモ。新着通知は、はてなブログの読者登録とメール通知機能を利用する。サイトはメールアドレスを収集しない。
 - `python scripts/stage_site.py` 後、`python -m http.server 4189 --bind 127.0.0.1 --directory _site` で配信対象を確認できる。
+
+### 2026-12-22　救急の案内・医学記事の人気順・アクセス計測
+
+- 脳卒中・てんかん・めまい・手足のしびれのページ先頭に「すぐに119番へ」を表示する。文言は `hub.py` の `EMERGENCY`、根拠との対応表は `docs/home-stage1-20261222/DELIVERY.md`。
+- 人気記事は、アクセス上位30件から医学記事だけを順位どおりに5件載せる（`hub.popular_articles`）。
+- 計測タグは `scripts/stage_site.py` が公開用ファイルにだけ入れる。検索語は送らない。計測のコードを変えたら、`python scripts/stage_site.py` の後に `python tests/browser_analytics.py` を通す。
