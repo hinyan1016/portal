@@ -1,6 +1,14 @@
 {
- "cursor": 13,
+ "cursor": 14,
  "articles": {
+  "https://blog.ichisouzo-lab.com/entry/2026/12/22/065520": {
+   "src": "https://tools.ichisouzo-lab.com/infographics/claude-opus-sonnet-5-6/infographic.png",
+   "img": "thumbs/articles/20261222-065520.webp"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/12/22/064620": {
+   "src": "https://tools.ichisouzo-lab.com/infographics/mmt-bppv-tools-intro/overview.png",
+   "img": "thumbs/articles/20261222-064620.webp"
+  },
   "https://blog.ichisouzo-lab.com/entry/2026/12/21/182636": {
    "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261221/20261221181709.png",
    "img": "thumbs/articles/20261221-182636.webp"
