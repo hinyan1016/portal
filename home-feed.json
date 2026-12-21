@@ -6,7 +6,7 @@
       "date": "2026-12-20",
       "audience_label": "医師向け",
       "summary": "この記事では、Bárány Societyの診断基準、米国耳鼻咽喉科・頭頸部外科学会（AAO-HNS）の診療ガイドライン、日本めまい平衡医学会の診断基準を原文で確かめながら…",
-      "video": ""
+      "video": "Lj4oCNd2_rM"
     },
     {
       "title": "若年性脳梗塞の総合診療ガイド｜SKYSTER研究・ABCアプローチ・血管壁MRI・RNF213まで",
@@ -76,7 +76,7 @@
       "text": "193件：ツール86・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
     }
   },
-  "updated": "2026-12-20T19:19:15.966793+00:00",
+  "updated": "2026-12-21T00:23:39.357491+00:00",
   "weekly_picks": {
     "week": "2026-12-21",
     "items": [
@@ -111,6 +111,11 @@
   },
   "latest_videos": [
     {
+      "id": "Lj4oCNd2_rM",
+      "title": "BPPVの眼振から責任半規管を見分ける｜診察所見と耳石置換法の選び方【医師向け】",
+      "date": "2026-12-21"
+    },
+    {
       "id": "ctN8q50O6oA",
       "title": "若年性脳梗塞の総合診療ガイド｜SKYSTER研究・ABCアプローチ・血管壁MRI・RNF213まで",
       "date": "2026-12-19"
@@ -119,11 +124,6 @@
       "id": "V5h5_HPS2IE",
       "title": "身寄りのない失語症のある脳卒中患者の診療と臨床倫理｜意思決定支援・緊急処置・自己抜去・胃瘻【医師向け】",
       "date": "2026-12-18"
-    },
-    {
-      "id": "EDfOfS271ZY",
-      "title": "食後に眠くなるのはなぜ？｜「胃に血が集まるから」は本当か・しくみと今日からできる対策【一般向け】",
-      "date": "2026-12-17"
     }
   ],
   "ranking": {
@@ -132,8 +132,8 @@
       "https://blog.ichisouzo-lab.com/entry/2026/01/11/004510",
       "https://blog.ichisouzo-lab.com/entry/2025/12/22/142408",
       "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850",
-      "https://blog.ichisouzo-lab.com/entry/2025/06/17/142436",
-      "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547"
+      "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547",
+      "https://blog.ichisouzo-lab.com/entry/2025/06/17/142436"
     ]
   }
 }
