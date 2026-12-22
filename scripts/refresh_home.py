@@ -30,8 +30,9 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 from article_updates import validate as validate_updates  # noqa: E402
-from home_sections import LATEST_VIDEOS_MARKER, MARKERS, WEEKLY_PICKS_MARKER, apply as apply_sections, render_weekly_picks  # noqa: E402
+from home_sections import LATEST_VIDEOS_MARKER, MARKERS, WEEKLY_FEATURE_MARKER, WEEKLY_PICKS_MARKER, apply as apply_sections, render_weekly_picks  # noqa: E402
 from scripts.refresh_catalog import ToolParser, clean_text  # noqa: E402
+from weekly_feature import load_features, render_feature, select_feature, update_feature_history  # noqa: E402
 from weekly_picks import select_weekly, update_history  # noqa: E402
 
 JST = timezone(timedelta(hours=9))
@@ -42,6 +43,7 @@ RELEASES_API = 'https://api.github.com/repos/hinyan1016/medical-ddx-tools/releas
 FEED_PATH, STATE_PATH, CONFIG_PATH = ROOT / 'home-feed.json', ROOT / 'scripts' / 'home_state.json', ROOT / 'home-config.json'
 UPDATES_PATH = ROOT / 'article-updates.json'
 CATALOG_PATH = ROOT / 'search-index.json'
+FEATURES_PATH = ROOT / 'features.json'
 ENTRY_RE = re.compile(re.escape(BLOG) + r'/entry/(\d{4})/(\d{2})/(\d{2})/\d{6}')
 EMBED_RE = re.compile(r'youtube(?:-nocookie)?\.com/embed/([\w-]{11})')
 BLOCK_TAGS = {'p', 'div', 'li', 'ul', 'ol', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'br', 'tr', 'td', 'th',
@@ -487,6 +489,13 @@ def main():
         feed['weekly_picks'] = selection
         state['weekly_picks_history'] = history
 
+    def feature():
+        selection = select_feature(load_features(FEATURES_PATH), load_json(CATALOG_PATH, []), feed.get('weekly_feature'),
+                                   state.get('weekly_feature_history', []), today_jst(), public_link_available)
+        render_feature(selection)
+        state['weekly_feature_history'] = update_feature_history(state.get('weekly_feature_history', []), selection)
+        feed['weekly_feature'] = selection
+
     updates = load_json(UPDATES_PATH, [])
     added = []
 
@@ -513,10 +522,11 @@ def main():
     section('オフライン版', offline)
     section('最近更新した記事', revisions)
     section('今週のおすすめ', weekly)
+    section('今週の特集', feature)
     for row in added:
         print(f'  + {row["date"]} {row["title"]} — {row["summary"]}')
     # 書き込む前に、トップへ埋め込めるかを確かめる（不正な値で index.html を壊さない）。
-    probe = '\n'.join(MARKERS + (WEEKLY_PICKS_MARKER, LATEST_VIDEOS_MARKER))
+    probe = '\n'.join(MARKERS + (WEEKLY_PICKS_MARKER, LATEST_VIDEOS_MARKER, WEEKLY_FEATURE_MARKER))
     apply_sections(probe, feed)
     if args.dry_run:
         print(json.dumps(feed, ensure_ascii=False, indent=2))

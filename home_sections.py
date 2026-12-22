@@ -9,6 +9,7 @@ from pathlib import Path
 import re
 from urllib.parse import urlsplit
 
+from weekly_feature import render_feature
 from weekly_picks import validate_selection
 
 BLOG_ENTRY = 'https://blog.ichisouzo-lab.com/entry/'
@@ -17,6 +18,7 @@ RELEASE_PREFIX = 'https://github.com/hinyan1016/medical-ddx-tools/releases/'
 VIDEO_ID = re.compile(r'[\w-]{11}')
 WEEKLY_PICKS_MARKER = '<!-- WEEKLY_PICKS -->'
 LATEST_VIDEOS_MARKER = '<!-- LATEST_VIDEOS -->'
+WEEKLY_FEATURE_MARKER = '<!-- WEEKLY_FEATURE -->'
 MARKERS = ('<!-- MEDICAL_NEWS -->', '<!-- PRO_TOOL_SHORTCUTS -->', '<!-- GENERAL_TOOL_SHORTCUTS -->',
            '<!-- OFFLINE_ASIDE -->', '<!-- OFFLINE_CARDS -->', '<!-- OFFLINE_RELEASE_LINK -->')
 
@@ -179,7 +181,7 @@ def render_offline(offline):
 
 def apply(page, feed):
     """マーカーを置き換える。マーカーが無い旧テンプレートはそのまま返す。"""
-    if not any(marker in page for marker in MARKERS + (WEEKLY_PICKS_MARKER, LATEST_VIDEOS_MARKER)):
+    if not any(marker in page for marker in MARKERS + (WEEKLY_PICKS_MARKER, LATEST_VIDEOS_MARKER, WEEKLY_FEATURE_MARKER)):
         return page
     for marker in MARKERS:
         if page.count(marker) != 1:
@@ -201,4 +203,8 @@ def apply(page, feed):
         if page.count(LATEST_VIDEOS_MARKER) != 1:
             raise ValueError('最新動画の目印はトップに1つだけ置いてください')
         page = page.replace(LATEST_VIDEOS_MARKER, render_latest_videos(feed.get('latest_videos')), 1)
+    if WEEKLY_FEATURE_MARKER in page:
+        if page.count(WEEKLY_FEATURE_MARKER) != 1:
+            raise ValueError('特集の目印はトップに1つだけ置いてください')
+        page = page.replace(WEEKLY_FEATURE_MARKER, render_feature(feed.get('weekly_feature')), 1)
     return page

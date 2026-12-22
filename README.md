@@ -206,3 +206,11 @@ python tests/browser_home_discovery.py --shots tests/browser-artifacts/home-disc
 - 119番の文言を変えるときは、`docs/home-stage2-20261222/DELIVERY.md` の対応表と原典を照合する。
 - 読者区分の仕分けは `scripts/audience_reviewed.json`。`refresh_catalog.py` が6時間ごとの更新で反映し、ブログの明記を優先する。
 - 検索中は選択肢をたたむ（`#library.is-searching`）。検索まわりを変えたら、`python scripts/stage_site.py` の後に `python tests/browser_search.py` を通す。
+
+### 2026-12-22　テーマを上へ・京都空覧を小さく・特集の週替わり
+
+- 並び順は、読者別の案内 → テーマから探す → 特集 → 新着 → 動画 → よく読まれている医学記事 → 資料をさがす → …… → 制作こぼれ話 → 京都空覧 → ラボについて。`tests/test_weekly_feature.py` が順番を検査する。パソコン幅の冒頭は CSS の `order` で並べている。
+- 特集は `features.json` の一覧から、`weekly_feature.py` が日本時間の週ごとに1件選ぶ。まだ出していないもの、次に、前回から最も長く空いたものを選ぶ。月曜0時（日本時間）を過ぎて最初の自動更新で切り替わる。
+- 特集を足すときは `features.json` に1件加える。`article`・`video`・`figure` は、同じ記事のまとまりとしてカタログ（`search-index.json`）にあるものだけが候補になる。`title` は1つか2つの文字列で、パソコン幅ではその境目で改行する。`image` を省くと YouTube のサムネイルを使う。
+- 記事か動画の公開を確かめられない候補は飛ばす。候補が1件も残らないときは前回の特集を残す。
+- 京都空覧はトップでは読み込まず、別タブで開く。

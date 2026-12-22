@@ -1,0 +1,75 @@
+[
+  {
+    "id": "anemia-headache",
+    "title": ["頭痛と", "鉄不足・貧血"],
+    "lead": "鉄が足りないと、頭痛やふらつきが起こることがあります。自分で気づくための確認項目と、受診の目安を整理しました。",
+    "article": "https://blog.ichisouzo-lab.com/entry/2026/06/16/125940",
+    "video": "9_Zlkl3eCX0",
+    "duration": "6分27秒",
+    "figure": "https://tools.ichisouzo-lab.com/infographics/anemia-headache/"
+  },
+  {
+    "id": "insomnia-nondrug-therapy",
+    "title": ["眠れない夜と", "CBT-I"],
+    "lead": "世界の治療指針が不眠症の第一選択に挙げているのは、薬ではなくCBT-I（認知行動療法）です。4つの技法と、生活習慣の整え方を解説します。",
+    "article": "https://blog.ichisouzo-lab.com/entry/2026/07/02/033748",
+    "video": "QmtgIBTr7uk",
+    "duration": "5分54秒",
+    "figure": "https://tools.ichisouzo-lab.com/infographics/insomnia-nondrug-therapy/"
+  },
+  {
+    "id": "seizure-rescue-home",
+    "title": ["てんかん発作への", "備え"],
+    "lead": "発作を見たらまず何をするか、救急車を呼ぶ目安、主治医の指導を受けて家庭で使う薬について、ご家族と学校の先生に向けて整理しました。",
+    "article": "https://blog.ichisouzo-lab.com/entry/2026/06/14/013938",
+    "video": "lCVOLYCDwb0",
+    "duration": "9分23秒",
+    "figure": "https://tools.ichisouzo-lab.com/infographics/seizure-rescue-home/"
+  },
+  {
+    "id": "sciatica-leg-pain",
+    "title": ["足のしびれと", "坐骨神経痛"],
+    "lead": "坐骨神経痛は、病名ではなく症状の名前です。今すぐ受診したい危険なサインと、原因の見分け方を整理しました。",
+    "article": "https://blog.ichisouzo-lab.com/entry/2026/06/10/094015",
+    "video": "mPF3Ti2UF_A",
+    "duration": "8分08秒",
+    "figure": "https://tools.ichisouzo-lab.com/infographics/sciatica-leg-pain/"
+  },
+  {
+    "id": "parkinson-non-motor-symptoms",
+    "title": ["パーキンソン病の", "非運動症状"],
+    "lead": "便秘や立ちくらみ、眠りの問題、気分の落ち込みなど、手足の動き以外の症状をまとめました。受診前に使えるチェックリスト付きです。",
+    "article": "https://blog.ichisouzo-lab.com/entry/2026/10/25/003602",
+    "video": "XRyYj1AnBeo",
+    "duration": "8分31秒",
+    "figure": "https://tools.ichisouzo-lab.com/infographics/parkinson-non-motor-symptoms/"
+  },
+  {
+    "id": "dementia-14-risk-factors",
+    "title": ["認知症と", "14の危険因子"],
+    "lead": "ランセット委員会は2024年に、14の危険因子への対処で、認知症のおよそ45％は予防または発症を遅らせられる可能性があると報告しました。数字を読むときの注意点も解説します。",
+    "article": "https://blog.ichisouzo-lab.com/entry/2026/06/17/090019",
+    "video": "wQjlcD1Gz3A",
+    "duration": "6分11秒",
+    "figure": "https://tools.ichisouzo-lab.com/infographics/dementia-14-risk-factors/"
+  },
+  {
+    "id": "essential-tremor-treatment-2026",
+    "title": ["手のふるえの薬が", "効きにくいとき"],
+    "lead": "本態性振戦の薬で十分に改善しないとき、次の診察で何を伝え、どのような治療を相談するかを整理しました。診察に持参できる記入用の資料もあります。",
+    "article": "https://blog.ichisouzo-lab.com/entry/2026/09/06/192436",
+    "video": "zIrU4XmfJyw",
+    "duration": "8分29秒",
+    "figure": "https://tools.ichisouzo-lab.com/infographics/essential-tremor-treatment-2026/"
+  },
+  {
+    "id": "carpal-tunnel-gliding",
+    "title": ["手のしびれと", "手根管症候群"],
+    "lead": "神経と腱をすべらせる手の体操。動きを確かめたいときは動画で、手順と注意点は記事で確認できます。",
+    "article": "https://blog.ichisouzo-lab.com/entry/2026/11/24/184443",
+    "video": "pZIwDQTS9f8",
+    "duration": "3分33秒",
+    "figure": "https://tools.ichisouzo-lab.com/infographics/carpal-tunnel-gliding/",
+    "image": "assets/carpal-tunnel-gliding-feature.webp"
+  }
+]

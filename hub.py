@@ -136,7 +136,7 @@ def topic_page(slug, spec, items, media):
 <meta property="og:type" content="website"><meta property="og:image" content="{SITE}assets/topics/{slug}.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="{name}に関する医知創造ラボの解説記事と関連資料を探せます。">
-<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="assets/hub.css?v=20261222"></head>
+<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="assets/hub.css?v=20261222c"></head>
 <body class="hub-page"><main><a href="./">← 医知創造ラボ</a><h1>{name}</h1>
 {emergency_notice(slug)}
 <a href="./?q={quote(term)}#library">すべての関連資料を探す →</a>
@@ -182,7 +182,7 @@ def build(root, html, feed):
     for slug, spec in TOPICS.items():
         themes[slug] = spec[0]
         (root / (slug+'.html')).write_text(topic_page(slug, spec, items, media), encoding='utf8', newline='\n')
-    menu = ''.join(f'<a href="{slug}.html">{name} →</a>' for slug,name in themes.items())
+    menu = ''.join(f'<a href="{slug}.html">{name}</a>' for slug,name in themes.items())
     rank = feed.get('ranking', {})
     by_url = {x['u']:x for x in items if x['k']=='記事'}
     popular = popular_articles(rank, by_url, set(read('home-config.json')['medical_categories']))

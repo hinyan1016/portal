@@ -160,5 +160,18 @@
       "https://blog.ichisouzo-lab.com/entry/2026/05/07/161948",
       "https://blog.ichisouzo-lab.com/entry/2026/02/17/013750"
     ]
+  },
+  "weekly_feature": {
+    "week": "2026-12-21",
+    "id": "anemia-headache",
+    "title": [
+      "頭痛と",
+      "鉄不足・貧血"
+    ],
+    "lead": "鉄が足りないと、頭痛やふらつきが起こることがあります。自分で気づくための確認項目と、受診の目安を整理しました。",
+    "article": "https://blog.ichisouzo-lab.com/entry/2026/06/16/125940",
+    "video": "9_Zlkl3eCX0",
+    "duration": "6分27秒",
+    "figure": "https://tools.ichisouzo-lab.com/infographics/anemia-headache/"
   }
 }

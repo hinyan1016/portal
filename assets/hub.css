@@ -28,7 +28,7 @@
     .tr-home .tg-landing .tr-trust {flex-direction:column;align-items:flex-start;gap:8px;padding-block:12px}
     .tr-home .tg-landing .tr-trust .tr-trust-who span{display:none}
     .tr-home .tg-landing .tr-trust .tr-trust-who strong {font-size:14px;color:#205348}
-    .tr-home .tg-landing .tr-trust ul{flex-wrap:nowrap;justify-content:space-between;gap:6px;width:100%}
+    .tr-home .tg-landing .tr-trust ul{flex-wrap:wrap;justify-content:space-between;gap:6px;width:100%}
     .tr-home .tg-landing .tr-trust ul li{font-size:12px;white-space:nowrap;gap:3px}
     .tr-home .tg-landing .tr-trust ul li strong{font-size:19px}
     .tr-home .tg-landing .tg-route .reader-heading a{font-size:13px}
@@ -73,9 +73,6 @@
 .hub-page .medical-news-links,.tr-home .medical-news-links {display:flex;flex-wrap:wrap;gap:6px 14px}
 .hub-page .medical-news-links a,.tr-home .medical-news-links a {display:inline-flex;align-items:center;min-height:42px}
 .hub-discovery {display:grid;grid-template-columns:1fr 1fr;gap:4vw;padding:32px 0;border-top:1px solid var(--line)}
-.hub-discovery nav {display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:18px 0}
-.hub-discovery nav a {padding:12px 6px;text-align:center;background:var(--surface);border:1px solid var(--line);border-radius:6px;font-weight:bold;font-size:.96rem;text-decoration:none}
-.hub-discovery nav a:hover {text-decoration:underline}
 .hub-discovery h2,.hub-subscribe h2,.hub-page h2 {font-size:1.4rem;color:var(--accent)}
 .hub-discovery ol {counter-reset:rank}
 .hub-discovery li {display:flex;align-items:baseline;gap:16px;line-height:1.6;counter-increment:rank}
@@ -83,7 +80,7 @@
 .hub-discovery p,.hub-subscribe p,.hub-note {margin:8px 0;line-height:1.7}
 #reading-quiz,.hub-subscribe {background:var(--accent-soft);padding:20px;border-radius:12px}
 #reading-quiz button {border:1px solid var(--accent);color:var(--accent);background:var(--surface);border-radius:7px;min-height:44px;padding:0 14px}
-.hub-subscribe {margin-bottom:32px}
+.hub-side {display:grid;gap:18px;align-content:start}
 .hub-subscribe a {display:inline-block;margin:8px 16px 0 0}
 .hub-video-more {display:inline-block;padding:12px 0;color:var(--accent);text-decoration:underline}
 .hub-page h3 a {text-decoration:none;color:var(--ink)}
@@ -95,7 +92,6 @@
 @media(max-width:360px){.tr-home .tg-topic-links {font-size:.78rem;column-gap:8px}}
 
 @media(max-width:920px){.hub-discovery{grid-template-columns:1fr;gap:28px}}
-@media(max-width:465px){.hub-discovery nav{grid-template-columns:1fr 1fr}.hub-discovery nav a{font-size:.88rem}}
 @media(max-width:365px){.tr-home .tg-landing .tg-hero-text p span {white-space:normal}}
 /* 救急車を呼ぶ症状の案内（テーマページの先頭） */
 .hub-emergency {margin-block:1.3rem;padding:1.1rem 1.25rem 1.2rem;background:#fdf2f0;border:1px solid #ecc6c0;border-left:6px solid #b3261e;border-radius:10px;color:#2b2320}
@@ -107,3 +103,26 @@
 .hub-page .hub-emergency .hub-emergency-note {margin-bottom:0;font-size:.92rem}
 @media(min-width:720px){.hub-page .hub-emergency ul{grid-template-columns:repeat(2,max-content)}}
 .hub-page .hub-foot {margin-top:2.4rem;font-size:.9rem}
+/* テーマから探す（読者別の案内のすぐ下） */
+.tr-themes {margin-bottom:1.5rem}
+.tr-themes h2 {font-size:1.12rem;color:var(--accent);margin-bottom:.55rem}
+.tr-themes nav {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,7.7em),1fr));gap:7px;font-size:.88rem}
+.tr-themes nav a {display:flex;align-items:center;justify-content:center;min-height:44px;padding:4px;text-align:center;line-height:1.35;background:var(--surface);color:var(--accent);border:1px solid var(--line);border-radius:7px;font-weight:700;text-decoration:none}
+.tr-themes nav a:hover {text-decoration:underline;border-color:var(--accent)}
+@media(min-width:600px){.tr-themes nav{grid-template-columns:repeat(5,1fr)}}
+@media(min-width:901px){
+  .tr-home .tg-landing > .tr-themes {order:4;margin-block:-1.1rem .4rem}
+  .tr-home .tg-landing > .tg-feature {order:5;border-top:0}
+}
+@media(min-width:1200px){.tr-themes nav{grid-template-columns:repeat(9,1fr);font-size:.94rem}}
+/* 京都空覧（地図は別タブで開く。ここでは読み込まない） */
+.kyoto-card {display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:26px;align-items:center;padding-block:30px;border-top:1px solid var(--line);scroll-margin-top:100px}
+.kyoto-card img {display:block;width:100%;height:auto;border-radius:10px}
+.kyoto-card h2 {font-size:1.4rem;color:var(--accent);margin:.15rem 0 .4rem}
+.kyoto-card p {line-height:1.7}
+.kyoto-card .kyoto-note {font-size:.8125rem;color:var(--muted)}
+.kyoto-links {display:flex;flex-wrap:wrap;gap:0 22px}
+.kyoto-links a {display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font-weight:700;text-decoration:underline;text-underline-offset:.22em}
+@media(max-width:600px){.kyoto-card{grid-template-columns:1fr;gap:14px;padding-block:24px}.kyoto-card img{aspect-ratio:2/1;object-fit:cover}}
+/* 文字を200%にしても、絞り込みの見出しが画面の外へ出ないようにする */
+@media(max-width:680px){.tr-home #hero-audience-label{white-space:normal}}

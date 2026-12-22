@@ -138,7 +138,9 @@ def test_refresh_main_saves_selection_and_keeps_previous_on_selection_failure(tm
                            ('CONFIG_PATH', 'config.json'), ('CATALOG_PATH', 'catalog.json'),
                            ('UPDATES_PATH', 'updates.json')]:
         monkeypatch.setattr(refresh, name, tmp_path / filename)
-    refresh.write_json(refresh.FEED_PATH, feed())
+    # 特集の候補がこのカタログに無いので、前回の特集がそのまま残ることも同時に確かめる。
+    feature = {'week': '2026-10-26', **refresh.load_features(refresh.FEATURES_PATH)[0]}
+    refresh.write_json(refresh.FEED_PATH, {**feed(), 'weekly_feature': feature})
     refresh.write_json(refresh.CONFIG_PATH, CONFIG)
     refresh.write_json(refresh.CATALOG_PATH, catalog())
     monkeypatch.setattr(refresh, 'today_jst', lambda: TODAY)
@@ -151,6 +153,7 @@ def test_refresh_main_saves_selection_and_keeps_previous_on_selection_failure(tm
     first = refresh.FEED_PATH.read_bytes()
     payload = json.loads(first)
     assert payload['weekly_picks']['week'] == '2026-11-02'
+    assert payload['weekly_feature'] == feature
     assert len(json.loads(refresh.STATE_PATH.read_text(encoding='utf-8'))['weekly_picks_history']) == 1
     refresh.write_json(refresh.CATALOG_PATH, [])
     refresh.main()
