@@ -1,5 +1,15 @@
 [
   {
+    "id": "prescription-days-regional-20261222",
+    "date": "2026-12-22",
+    "updated_at": "2026-12-22T13:13:00+09:00",
+    "title": "処方日数と頓服の回数は地域でどう違う？90日・91日・99日、10回・20回・30回の実例",
+    "summary": "処方日数と頓服の回数の地域差を扱う記事に全面的に書き直しました。医師会報、審査側の回答、病院の院内ルールなどの公開資料から、90日を超える処方と頓服の回数の各地の実例を表とインフォグラフィックにまとめ、全国共通のルールは後半に整理しています。",
+    "url": "https://blog.ichisouzo-lab.com/entry/2025/04/26/092856",
+    "public_verified": true,
+    "evidence": "2026-12-22 先生の公開承認により、先生の端末で simple_tool.py put --apply を2回実行（本文の書き直しと新タイトル、見出しの改行の修正。Entry ID 6802418398380904949）。未ログインの公開URLで新タイトル、本文が revised.html と一致すること、PC幅1200・スマホ幅390で横はみ出しなし、og:image が新インフォであることを確認。拡大ページは medical-ddx-tools commit 2e92d5fb（SW v771）。改訂前後の本文と記録は medical-content/blog/reference-repair/simple/ の該当案件（notes.md・original.html・revised.html）。"
+  },
+  {
     "id": "chilblains-video-20261222",
     "date": "2026-12-22",
     "title": "しもやけ（霜焼け）はどう温める？ 手足の写真で見る症状、凍傷との違いと受診の目安",
