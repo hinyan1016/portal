@@ -1,28 +1,28 @@
 {
   "medical_news": [
     {
+      "title": "てんかんの新着論文8本｜脳波の棘波と発作の頻度・前兆と焦点・腕時計型の発作検知から骨密度まで",
+      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/22/151916",
+      "date": "2026-12-22",
+      "audience_label": "",
+      "summary": "外来の脳波で棘波がたくさん出た人は、発作も多いのでしょうか。",
+      "video": ""
+    },
+    {
+      "title": "しもやけ（霜焼け）はどう温める？ 手足の写真で見る症状、凍傷との違いと受診の目安",
+      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/22/130715",
+      "date": "2026-12-22",
+      "audience_label": "",
+      "summary": "冷たい雨の中を歩いて帰った夜、お風呂に入ると足の指がむずむずする。",
+      "video": "rzVB2JuLqWE"
+    },
+    {
       "title": "MMTから障害部位を推測するツールとBPPV眼振シミュレーター｜神経診察を動かして学ぶ",
       "url": "https://blog.ichisouzo-lab.com/entry/2026/12/22/064620",
       "date": "2026-12-22",
       "audience_label": "医師・医学生向け",
       "summary": "足首と母趾が上がらない患者さんを診察しました。",
       "video": ""
-    },
-    {
-      "title": "下垂指の診かた｜後骨間神経麻痺の見分け方と治療、回復までの経過",
-      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/21/182636",
-      "date": "2026-12-21",
-      "audience_label": "",
-      "summary": "「手首は反らせるのに、指を付け根から伸ばせない」。",
-      "video": ""
-    },
-    {
-      "title": "BPPVの眼振から責任半規管を見分ける｜診察所見と耳石置換法の選び方・眼振シミュレーター付き",
-      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/20/082621",
-      "date": "2026-12-20",
-      "audience_label": "医師向け",
-      "summary": "この記事では、Bárány Societyの診断基準、米国耳鼻咽喉科・頭頸部外科学会（AAO-HNS）の診療ガイドライン、日本めまい平衡医学会の診断基準を原文で確かめながら…",
-      "video": "Lj4oCNd2_rM"
     }
   ],
   "pro_tools": [
@@ -76,7 +76,7 @@
       "text": "193件：ツール86・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
     }
   },
-  "updated": "2026-12-21T22:37:22.205368+00:00",
+  "updated": "2026-12-22T10:07:10.161529+00:00",
   "weekly_picks": {
     "week": "2026-12-21",
     "items": [
@@ -111,6 +111,11 @@
   },
   "latest_videos": [
     {
+      "id": "rzVB2JuLqWE",
+      "title": "しもやけ｜どう温める？ 凍傷との違いと受診の目安",
+      "date": "2026-12-22"
+    },
+    {
       "id": "wmakdow_pqg",
       "title": "下垂指の診かた｜後骨間神経麻痺の見分け方と治療、回復までの経過",
       "date": "2026-12-22"
@@ -119,46 +124,41 @@
       "id": "Lj4oCNd2_rM",
       "title": "BPPVの眼振から責任半規管を見分ける｜診察所見と耳石置換法の選び方【医師向け】",
       "date": "2026-12-21"
-    },
-    {
-      "id": "ctN8q50O6oA",
-      "title": "若年性脳梗塞の総合診療ガイド｜SKYSTER研究・ABCアプローチ・血管壁MRI・RNF213まで",
-      "date": "2026-12-19"
     }
   ],
   "ranking": {
     "date": "2026-12-22",
     "urls": [
-      "https://blog.ichisouzo-lab.com/entry/2026/01/11/004510",
-      "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850",
-      "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547",
-      "https://blog.ichisouzo-lab.com/entry/2025/06/17/142436",
-      "https://blog.ichisouzo-lab.com/entry/2025/03/20/083411",
-      "https://blog.ichisouzo-lab.com/entry/2025/12/22/142408",
+      "https://blog.ichisouzo-lab.com/entry/2025/11/13/112926",
       "https://blog.ichisouzo-lab.com/entry/2025/04/26/092856",
-      "https://blog.ichisouzo-lab.com/entry/2025/04/14/071701",
-      "https://blog.ichisouzo-lab.com/entry/2026/02/24/030954",
-      "https://blog.ichisouzo-lab.com/entry/2026/08/28/131357",
-      "https://blog.ichisouzo-lab.com/entry/2026/05/01/121120",
-      "https://blog.ichisouzo-lab.com/entry/2026/12/21/182636",
-      "https://blog.ichisouzo-lab.com/entry/2025/08/23/150413",
-      "https://blog.ichisouzo-lab.com/entry/2026/01/26/194020",
-      "https://blog.ichisouzo-lab.com/entry/2026/02/06/181222",
-      "https://blog.ichisouzo-lab.com/entry/2026/04/12/200741",
-      "https://blog.ichisouzo-lab.com/entry/2026/04/24/211420",
-      "https://blog.ichisouzo-lab.com/entry/2025/03/31/141108",
-      "https://blog.ichisouzo-lab.com/entry/2025/12/11/040651",
-      "https://blog.ichisouzo-lab.com/entry/2026/01/14/234123",
-      "https://blog.ichisouzo-lab.com/entry/2026/04/16/193734",
-      "https://blog.ichisouzo-lab.com/entry/2026/06/05/161854",
-      "https://blog.ichisouzo-lab.com/entry/2026/04/26/105809",
+      "https://blog.ichisouzo-lab.com/entry/2026/01/11/004510",
       "https://blog.ichisouzo-lab.com/entry/2026/05/24/103920",
-      "https://blog.ichisouzo-lab.com/entry/2026/06/23/111308",
       "https://blog.ichisouzo-lab.com/entry/2025/04/25/194043",
-      "https://blog.ichisouzo-lab.com/entry/2025/10/12/123944",
-      "https://blog.ichisouzo-lab.com/entry/2026/04/22/032144",
+      "https://blog.ichisouzo-lab.com/entry/2026/12/22/151916",
+      "https://blog.ichisouzo-lab.com/entry/2025/05/05/020333",
+      "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547",
+      "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850",
+      "https://blog.ichisouzo-lab.com/entry/2025/12/16/182311",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/09/060709",
+      "https://blog.ichisouzo-lab.com/entry/2026/04/12/200741",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/07/111414",
       "https://blog.ichisouzo-lab.com/entry/2026/05/07/161948",
-      "https://blog.ichisouzo-lab.com/entry/2026/02/17/013750"
+      "https://blog.ichisouzo-lab.com/entry/2025/06/02/050301",
+      "https://blog.ichisouzo-lab.com/entry/2025/07/15/085735",
+      "https://blog.ichisouzo-lab.com/entry/2025/12/22/142408",
+      "https://blog.ichisouzo-lab.com/entry/2025/06/17/142436",
+      "https://blog.ichisouzo-lab.com/entry/2026/06/05/161854",
+      "https://blog.ichisouzo-lab.com/entry/2025/10/12/123944",
+      "https://blog.ichisouzo-lab.com/entry/2026/01/08/181551",
+      "https://blog.ichisouzo-lab.com/entry/2026/02/10/091635",
+      "https://blog.ichisouzo-lab.com/entry/2026/04/16/193734",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/06/204047",
+      "https://blog.ichisouzo-lab.com/entry/2025/04/04/174249",
+      "https://blog.ichisouzo-lab.com/entry/2025/05/29/140015",
+      "https://blog.ichisouzo-lab.com/entry/2025/07/29/073902",
+      "https://blog.ichisouzo-lab.com/entry/2026/02/24/030954",
+      "https://blog.ichisouzo-lab.com/entry/2026/09/12/113840",
+      "https://blog.ichisouzo-lab.com/entry/2026/10/11/081138"
     ]
   },
   "weekly_feature": {
