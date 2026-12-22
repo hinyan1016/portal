@@ -122,7 +122,7 @@ def run(shots):
                 page.locator(f'[data-discovery-route="{purpose}"]').click()
                 expect(page.locator('[data-kind="ツール"]')).to_have_attribute('aria-pressed', 'true')
                 expect(page.locator('#empty-state')).to_be_hidden()
-                assert page.locator('.content-card').count() > 0
+                expect(page.locator('.content-card').first).to_be_visible()  # 検索データの読み込みを待つ
                 report.append({'route': purpose, 'visible_results': page.locator('.content-card').count()})
 
             # 保存と形式別リンクは、コンパクト表示でも元のURLを保持する。

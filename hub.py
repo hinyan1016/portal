@@ -2,10 +2,10 @@
 import json
 import re
 from html import escape
-from urllib.parse import quote, urlsplit
+from urllib.parse import urlsplit
 from home_sections import render_latest_videos
+from topic_pages import Catalog, load_topics, topic_page
 
-SITE = 'https://ichisouzo-lab.com/'
 BLOG = 'https://blog.ichisouzo-lab.com/entry/'
 TOPICS = {
     'epilepsy': ('てんかん', 'てんかん'),
@@ -76,19 +76,6 @@ def news_card(item, media, reader):
             f'<h3>{anchor(item, title)}</h3>{links(item, media, reader)}</article>')
 
 
-def emergency_notice(slug):
-    """救急車を呼ぶ症状の案内。読者を問わず、ページの先頭に置く。"""
-    notice = EMERGENCY.get(slug)
-    if not notice:
-        return ''
-    signs = ''.join(f'<li>{escape(sign)}</li>' for sign in notice['signs'])
-    url, label = notice['link']
-    return ('<aside class="hub-emergency" aria-labelledby="emergency-title"><h2 id="emergency-title">すぐに119番へ</h2>'
-            f'<p>{escape(notice["lead"])}</p><ul>{signs}</ul>'
-            f'<p><a data-track href="{escape(url)}">{escape(label)} →</a></p>'
-            '<p class="hub-emergency-note">ほかの症状で救急車を呼ぶか迷うときは、救急相談窓口（#7119など）に相談できます。</p></aside>')
-
-
 def popular_articles(ranking, by_url, medical):
     """アクセス順のまま、医学記事だけを5件選ぶ。暮らしの話題（「生活」）は載せない。"""
     rows = []
@@ -99,58 +86,15 @@ def popular_articles(ranking, by_url, medical):
     return rows[:5]
 
 
-def topic_page(slug, spec, items, media):
-    name, term = spec
-    pattern = re.compile(r'(?<![a-z])AI(?![a-z])' if term == 'AI' else term, re.I)
-    matches = [x for x in items if pattern.search(x['t'])]
-    if slug == 'medical-ai':
-        matches = [x for x in matches if re.search('医療|診療|医学|検査|紹介状|診断|病院', x['t'])]
-    url = SITE + slug + '.html'
-    title = name + 'の案内｜医知創造ラボ'
-    body = ''
-    for audience, label in READERS.items():
-        rows = [x for x in matches if x['k'] == '記事' and x.get('a') in (audience, 'both')]
-        subset = [x for x in rows if pattern.match(x['t'])] + [x for x in rows if not pattern.match(x['t'])]
-        if audience == 'general':
-            # 入門・受診・運転の記事を先に。題名が別のテーマで始まる記事は後ろへ回す。
-            others = tuple(n for n, _ in TOPICS.values() if not pattern.search(n))
-            subset.sort(key=lambda x: (x['t'].startswith(others), not re.match('(?:' + term + ')[^、｜？]{0,2}とは？', x['t']),
-                                       not any(word in x['t'] for word in ('とは？','基礎知識','発作を見たら','何科','受診の目安','運転')), x.get('a') == 'both'))
-        entries = ''.join('<li><h3>' + anchor(x, x['t']) + '</h3>' + links(x, media, audience) + '</li>' for x in subset[:3])
-        if entries:
-            section = 'family' if audience == 'general' else 'clinical'
-            body += f'<section id="{section}"><h2>{label}</h2><ul>{entries}</ul></section>'
-    if slug == 'medical-ai':
-        more = [x for x in matches if x['k'] == '記事' and x.get('a') == 'unspecified']
-        if more:
-            body += '<section><h2>医療現場での活用例</h2><ul>' + ''.join('<li>'+anchor(x,x['t'])+'</li>' for x in more[:3]) + '</ul></section>'
-    tools = [x for x in matches if x['k'] == 'ツール']
-    if tools:
-        body += '<section><h2>関連ツール</h2><ul>' + ''.join('<li>' + anchor(x,x['t']) + '</li>' for x in tools[:5]) + '</ul></section>'
-    if slug == 'epilepsy':
-        body += '<p><a href="https://tools.ichisouzo-lab.com/handouts/">患者さん向けの配布資料を探す ↗</a></p>'
-    return f"""<!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{title}</title><link rel="canonical" href="{url}">
-<meta property="og:title" content="{title}"><meta property="og:url" content="{url}">
-<meta property="og:type" content="website"><meta property="og:image" content="{SITE}assets/topics/{slug}.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="description" content="{name}に関する医知創造ラボの解説記事と関連資料を探せます。">
-<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="assets/hub.css?v=20261222c"></head>
-<body class="hub-page"><main><a href="./">← 医知創造ラボ</a><h1>{name}</h1>
-{emergency_notice(slug)}
-<a href="./?q={quote(term)}#library">すべての関連資料を探す →</a>
-{body}<p><a href="./#themes">ほかのテーマを見る →</a></p><p class="hub-foot"><a href="guide.html#analytics">アクセス計測について</a></p></main></body></html>
-"""
-
-
 def build(root, html, feed):
     def read(name):
         return json.loads((root / name).read_text(encoding='utf-8'))
 
-    order = read('scripts/home_state.json')['public_videos']
+    state = read('scripts/home_state.json')
+    order = state['public_videos']
     public = set(order)
-    items = [x for x in read('search-index.json') if approved(x, public)]
+    index = read('search-index.json')
+    items = [x for x in index if approved(x, public)]
     items.sort(key=lambda x: x.get('d') or '', reverse=True)
     categories = set(read('home-config.json')['medical_categories']) | {'医療制度'}
     media = {}
@@ -178,10 +122,12 @@ def build(root, html, feed):
         if videos:
             shelf += f'<a class="hub-video-more" href="./?audience={key}&amp;kind=動画#library">{label}向けの動画一覧 →</a>'
         templates += f'<template id="news-{key}">{cards}</template><template id="videos-{key}">{shelf}</template>'
-    themes = {'headache':'頭痛','dementia':'認知症'}
-    for slug, spec in TOPICS.items():
-        themes[slug] = spec[0]
-        (root / (slug+'.html')).write_text(topic_page(slug, spec, items, media), encoding='utf8', newline='\n')
+    themes = {'headache':'頭痛','dementia':'認知症', **{slug: name for slug, (name, _) in TOPICS.items()}}
+    topics = load_topics()
+    catalog = Catalog(index, state.get('hidden_videos', []))
+    for slug, (name, term) in TOPICS.items():
+        page = topic_page(slug, name, term, topics[slug], EMERGENCY.get(slug), items, catalog, themes)
+        (root / (slug+'.html')).write_text(page, encoding='utf8', newline='\n')
     menu = ''.join(f'<a href="{slug}.html">{name}</a>' for slug,name in themes.items())
     rank = feed.get('ranking', {})
     by_url = {x['u']:x for x in items if x['k']=='記事'}

@@ -7,6 +7,7 @@
   lastmod だけでは登録しない（カテゴリー変更や再保存を改訂として扱わない）。
 - 実用ツールの近道: ツール一覧と配布資料マニフェストで初めて見た日を記録し、新しい順に出す。
 - オフライン版: GitHub の最新リリース（offline-v*）の版・日付・ZIP・収録件数。
+- テーマページの動画: 削除・非公開になったものを記録し、テーマページから外す。
 - おすすめ3件: 公開カタログから記事・図解・ツールを1件ずつ。日本時間の週内は固定する。
 
 枠ごとに取得・検証し、失敗した枠は前回のデータを残す。書き込みは全枠の処理後に1回だけ行う。
@@ -32,6 +33,7 @@ if str(ROOT) not in sys.path:
 from article_updates import validate as validate_updates  # noqa: E402
 from home_sections import LATEST_VIDEOS_MARKER, MARKERS, WEEKLY_FEATURE_MARKER, WEEKLY_PICKS_MARKER, apply as apply_sections, render_weekly_picks  # noqa: E402
 from scripts.refresh_catalog import ToolParser, clean_text  # noqa: E402
+from topic_pages import load_topics, topic_video_ids  # noqa: E402
 from weekly_feature import load_features, render_feature, select_feature, update_feature_history  # noqa: E402
 from weekly_picks import select_weekly, update_history  # noqa: E402
 
@@ -80,6 +82,34 @@ def public_link_available(url):
             return response.status == 200 and urlsplit(response.url).netloc == urlsplit(url).netloc
     except (HTTPError, URLError, TimeoutError, OSError):
         return False
+
+
+def video_unavailable(video_id):
+    """削除・非公開なら True。通信の失敗や混雑は判断せず、例外のまま返す（限定公開は区別できない）。"""
+    url = 'https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v=' + video_id
+    try:
+        fetch(url)
+    except HTTPError as exc:
+        if exc.code in (400, 401, 403, 404):
+            return True
+        raise
+    return False
+
+
+def hidden_videos(ids, known, unavailable=video_unavailable):
+    """確かめられた動画だけ状態を更新し、確かめられなかった動画は前回のままにする。"""
+    hidden, unknown = [], 0
+    for video_id in ids:
+        try:
+            gone = unavailable(video_id)
+        except (HTTPError, URLError, TimeoutError, OSError):
+            unknown += 1
+            gone = video_id in known
+        if gone:
+            hidden.append(video_id)
+    if ids and unknown == len(ids):
+        raise RuntimeError('動画の状態を1本も確かめられませんでした')
+    return hidden
 
 
 class BlockText(HTMLParser):
@@ -496,6 +526,12 @@ def main():
         state['weekly_feature_history'] = update_feature_history(state.get('weekly_feature_history', []), selection)
         feed['weekly_feature'] = selection
 
+    def topic_videos():
+        ids = topic_video_ids(load_topics(), load_json(CATALOG_PATH, []))
+        state['hidden_videos'] = hidden_videos(ids, state.get('hidden_videos', []))
+        if state['hidden_videos']:
+            print('  見られない動画: ' + ', '.join(state['hidden_videos']))
+
     updates = load_json(UPDATES_PATH, [])
     added = []
 
@@ -523,6 +559,7 @@ def main():
     section('最近更新した記事', revisions)
     section('今週のおすすめ', weekly)
     section('今週の特集', feature)
+    section('テーマページの動画', topic_videos)
     for row in added:
         print(f'  + {row["date"]} {row["title"]} — {row["summary"]}')
     # 書き込む前に、トップへ埋め込めるかを確かめる（不正な値で index.html を壊さない）。

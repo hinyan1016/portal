@@ -64,16 +64,13 @@
 
 .tr-home .tg-landing .tr-trust .tr-trust-who strong {color:var(--accent)}
 .tr-home .tg-landing .tg-route .reader-heading a {text-decoration:underline;text-underline-offset:4px}
-.hub-page main {max-width:1040px;margin:auto;padding:32px 5vw;overflow-wrap:anywhere}
-.hub-page h1,.hub-page section,.hub-page p {margin-block:1.3rem}
-.hub-page ul,.hub-discovery ol {padding:0;list-style:none}
-.hub-page li,.hub-discovery li {padding:12px 0;border-bottom:1px solid var(--line)}
-.hub-page h3 {font-size:1.08rem;margin-bottom:12px}
-.hub-page a,.hub-discovery a,.hub-subscribe a,.hub-note a {color:var(--accent);text-underline-offset:.22em;text-decoration:underline}
-.hub-page .medical-news-links,.tr-home .medical-news-links {display:flex;flex-wrap:wrap;gap:6px 14px}
-.hub-page .medical-news-links a,.tr-home .medical-news-links a {display:inline-flex;align-items:center;min-height:42px}
+.hub-discovery ol {padding:0;list-style:none}
+.hub-discovery li {padding:12px 0;border-bottom:1px solid var(--line)}
+.hub-discovery a,.hub-subscribe a,.hub-note a {color:var(--accent);text-underline-offset:.22em;text-decoration:underline}
+.tr-home .medical-news-links {display:flex;flex-wrap:wrap;gap:6px 14px}
+.tr-home .medical-news-links a {display:inline-flex;align-items:center;min-height:42px}
 .hub-discovery {display:grid;grid-template-columns:1fr 1fr;gap:4vw;padding:32px 0;border-top:1px solid var(--line)}
-.hub-discovery h2,.hub-subscribe h2,.hub-page h2 {font-size:1.4rem;color:var(--accent)}
+.hub-discovery h2,.hub-subscribe h2 {font-size:1.4rem;color:var(--accent)}
 .hub-discovery ol {counter-reset:rank}
 .hub-discovery li {display:flex;align-items:baseline;gap:16px;line-height:1.6;counter-increment:rank}
 .hub-discovery li::before {content:counter(rank,decimal-leading-zero);white-space:nowrap;flex:0 0 1.5em;font:bold 1.32rem Georgia;color:var(--accent)}
@@ -83,26 +80,12 @@
 .hub-side {display:grid;gap:18px;align-content:start}
 .hub-subscribe a {display:inline-block;margin:8px 16px 0 0}
 .hub-video-more {display:inline-block;padding:12px 0;color:var(--accent);text-decoration:underline}
-.hub-page h3 a {text-decoration:none;color:var(--ink)}
-.hub-page h3 a:hover {text-decoration:underline}
-.hub-page section {padding:1.25rem;background:var(--surface);border-radius:14px}
-.hub-page li:last-child {border-bottom:none}
-.hub-page .medical-news-links {margin-top:8px}
-@media(min-width:920px){.hub-page section ul{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.hub-page li{border:0}}
 @media(max-width:360px){.tr-home .tg-topic-links {font-size:.78rem;column-gap:8px}}
 
 @media(max-width:920px){.hub-discovery{grid-template-columns:1fr;gap:28px}}
 @media(max-width:365px){.tr-home .tg-landing .tg-hero-text p span {white-space:normal}}
-/* 救急車を呼ぶ症状の案内（テーマページの先頭） */
+/* 救急車を呼ぶ症状の案内（トップの検索で使う。テーマページは topic-page.css） */
 .hub-emergency {margin-block:1.3rem;padding:1.1rem 1.25rem 1.2rem;background:#fdf2f0;border:1px solid #ecc6c0;border-left:6px solid #b3261e;border-radius:10px;color:#2b2320}
-.hub-page .hub-emergency h2 {margin:0 0 .5rem;color:#9b1c15;font-size:1.35rem}
-.hub-page .hub-emergency p {margin:.5rem 0;line-height:1.75}
-.hub-page .hub-emergency ul {margin:.6rem 0;padding-left:1.3em;list-style:disc;display:grid;gap:.35rem 2.2rem}
-.hub-page .hub-emergency li {padding:0;border:0;font-weight:700;line-height:1.6}
-.hub-page .hub-emergency a {display:inline-block;padding-block:.55rem;color:#7d1610;font-weight:700}
-.hub-page .hub-emergency .hub-emergency-note {margin-bottom:0;font-size:.92rem}
-@media(min-width:720px){.hub-page .hub-emergency ul{grid-template-columns:repeat(2,max-content)}}
-.hub-page .hub-foot {margin-top:2.4rem;font-size:.9rem}
 /* テーマから探す（読者別の案内のすぐ下） */
 .tr-themes {margin-bottom:1.5rem}
 .tr-themes h2 {font-size:1.12rem;color:var(--accent);margin-bottom:.55rem}
