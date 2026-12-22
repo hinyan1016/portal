@@ -218,6 +218,39 @@
     });
   }
 
+  /* ── 画面の外の欄は、開いた直後の割り付けを後回しにし（assets/hub.css の .tr-late）、手が空いたときに上から1つずつ済ませる。
+     欄の高さが決まる前にページ内を移動すると位置がずれるので、何か操作があれば残りを先に全部済ませる ── */
+  var root = doc.documentElement;
+  var late = root.classList.contains('tr-late') ? Array.prototype.slice.call(doc.querySelectorAll('.tg-feature, main > section, main > aside, .site-footer')) : [];
+  function settleAll() {
+    late = [];
+    root.classList.remove('tr-late');
+    ['click', 'submit', 'keydown'].forEach(function (name) { doc.removeEventListener(name, settleAll, true); });
+  }
+  function settleNext() {
+    if (!late.length) { settleAll(); return; }
+    late.shift().classList.add('tr-ready');
+    whenIdle(settleNext);
+  }
+  function whenIdle(next) {
+    if (window.requestIdleCallback) { window.requestIdleCallback(next, { timeout: 500 }); } else { setTimeout(next, 50); }
+  }
+  /* 最初の内容が画面に出てから始める（app.js の afterPaint と同じ考え方） */
+  function afterPaint() {
+    var done = false;
+    function go() { if (!done) { done = true; whenIdle(settleNext); } }
+    try {
+      new PerformanceObserver(function (entries, observer) {
+        if (entries.getEntriesByName('first-contentful-paint').length) { observer.disconnect(); go(); }
+      }).observe({ type: 'paint', buffered: true });
+    } catch (e) {}
+    setTimeout(go, 3000);
+  }
+  if (late.length) {
+    ['click', 'submit', 'keydown'].forEach(function (name) { doc.addEventListener(name, settleAll, true); });
+    if (doc.readyState === 'complete') { afterPaint(); } else { window.addEventListener('load', afterPaint); }
+  }
+
   /* ── Ctrl+K（Mac は ⌘K）で検索欄へ ── */
   var kbd = doc.querySelector('.tr-kbd');
   if (kbd && /Mac|iPhone|iPad/.test(navigator.platform || '')) { kbd.textContent = '⌘ K'; }

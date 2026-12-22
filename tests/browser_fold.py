@@ -55,6 +55,8 @@ def main():
                 ctx, pg = open_page(browser, base, width, errors)
                 pg.goto(base, wait_until='networkidle')
                 pg.wait_for_selector('.content-card')
+                # 画面の外の欄は割り付けを後回しにしている（assets/hub.css の .tr-late）。済んでから高さを測る。
+                pg.wait_for_function("!document.documentElement.classList.contains('tr-late')")
                 closed = heights(pg)
                 for name in SECTIONS:
                     button = pg.locator('#' + name + ' .fold-toggle')

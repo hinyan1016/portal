@@ -10,7 +10,7 @@ FILES = ['article-updates.html', 'article-updates.css', 'article-updates-widget.
          'robots.txt', 'sitemap.xml', 'favicon.ico', 'blog-topic-search.js']
 
 # アクセス計測の読み込みタグ。公開用の _site/ にだけ入れ、手元のHTMLには書き込まない。
-ANALYTICS_TAG = '<script defer src="/assets/analytics.js?v=20261222"></script>'
+ANALYTICS_TAG = '<script defer src="/assets/analytics.js?v=20261222b"></script>'
 
 def add_analytics(html):
     """ページの題名の直後に計測タグを1回だけ入れる（更新履歴のページは </head> を省いている）。"""

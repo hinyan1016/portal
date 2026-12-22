@@ -78,6 +78,13 @@ python scripts/stage_site.py
 新ガイドの各画面幅・テーマ切替、実カタログの検索とシリーズ順も検証する。`browser_runtime.py` は制御したカタログとRSSで、検索別名・テーマの結合境界・形式ごとの保存・シリーズ・更新時のメタデータ保持を検証する。
 `browser_home.py` と `browser_image_fallback.py` は旧トップのテスト（履歴用）。新版の検収には使わない。
 
+## 表示速度（2026-12-22）
+
+- 検索データと計測は、最初の内容が画面に出てから読む（`app.js`・`assets/analytics.js` の `afterPaint`）。最初の画面に要らないものを足すときも、この後に読む。
+- 画面の外の欄は `.tr-late` の間だけ割り付けを後回しにする。続きは `assets/top-enhance.js`。画面テストで欄の高さを測るときは、`tr-late` が外れるのを待つ。
+- 資料一覧の最初の件数やカードの高さを変えたら、`assets/hub.css` の `min-height`（1680px・スマホ1730px）も合わせる。
+- 直したら `python -X utf8 tests/browser_speed.py` を通す。測り方と結果は `docs/home-stage5-20261222/DELIVERY.md`。
+
 ## 公開（最終工程・要承認）
 
 `main` へのpushで `.github/workflows/pages.yml` が公開するため、完成版の確認と先生の最終承認後に行う。

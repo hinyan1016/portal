@@ -25,7 +25,19 @@
   });
   frame.src = '/assets/measure.html';
   function start() { document.body.appendChild(frame); }
-  if (document.readyState === 'complete') start(); else window.addEventListener('load', start);
+  // 画面の表示と取り合わないよう、最初の内容が画面に出てから呼ぶ。「手が空いた」や「次の描画」の合図は、実際に画面へ出る前に来ることがある。裏で開いたタブと古いブラウザでは3秒で始める。
+  function afterPaint(next) {
+    var done = false;
+    function go() { if (!done) { done = true; next(); } }
+    try {
+      new PerformanceObserver(function (list, observer) {
+        if (list.getEntriesByName('first-contentful-paint').length) { observer.disconnect(); go(); }
+      }).observe({ type: 'paint', buffered: true });
+    } catch (e) {}
+    setTimeout(go, 3000);
+  }
+  function startAfterPaint() { afterPaint(start); }
+  if (document.readyState === 'complete') startAfterPaint(); else window.addEventListener('load', startAfterPaint);
   /* どの欄のリンクが押されたか。欄ごとにイベント名を分け、管理画面の追加設定なしで件数を見られるようにする。 */
   document.addEventListener('click', function (event) {
     var link = event.target.closest && event.target.closest('a[href]');

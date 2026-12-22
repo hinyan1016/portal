@@ -20,6 +20,16 @@
     ['ppi', ['PPI', 'PPIs', 'プロトンポンプ阻害薬']],
     ['レベチラセタム', ['LEV', 'レベチラセタム']], ['ブリーバラセタム', ['BRV', 'ブリーバラセタム']]
   ];
+  // 置き換えの規則は最初に1回だけ作る。約2,400件ごとに作り直すと、スマホで1秒以上固まる（2026-12-22）。
+  var aliasRules = [];
+  searchAliases.forEach(function (rule) {
+    rule[1].forEach(function (alias) {
+      var word = alias.normalize('NFKC').toLowerCase(), escaped = word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      // 略語は英数字の一部に一致させない（例: LEVとlevodopa）。
+      var bounded = /^[a-z0-9-]+$/.test(word);
+      aliasRules.push({ word: word, to: rule[0], bounded: bounded, pattern: bounded ? new RegExp('(^|[^a-z0-9])' + escaped + '(?=$|[^a-z0-9])', 'g') : new RegExp(escaped, 'g') });
+    });
+  });
   // 英字の略語は単語の一部に一致させない（例: NSAIDsやBRAINのai、RCTやinteractのct）。
   var topicRules = {
     '脳・神経': /脳|神経|てんかん|頭痛|認知症|パーキンソン|めまい|しびれ|振戦/,
@@ -34,6 +44,8 @@
   var compact = false;
   var segmenter = typeof Intl !== 'undefined' && typeof Intl.Segmenter === 'function' ? new Intl.Segmenter('ja', { granularity: 'word' }) : null;
   var relatedLimit = 6;
+  // 題名の並び順の規則は1つを使い回す（比べるたびに作ると、一覧の並べ替えが遅い）。
+  var byTitle = new Intl.Collator('ja').compare;
   var storageOK = true;
   var saved = readStore('ichisouzo-saved'), recent = readStore('ichisouzo-recent'), collectionView = 'saved';
   var bookmark = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4Z"/></svg>';
@@ -53,7 +65,9 @@
     return /^thumbs\/(?:articles\/)?[A-Za-z0-9_-]+\.webp$/.test(String(value || '')) ? value : safeURL(value, imageHosts);
   }
   function decodeTitle(value) {
-    var text = String(value || ''), named = { amp: '&', quot: '"', apos: "'", lt: '<', gt: '>', nbsp: ' ' };
+    var text = String(value || ''), named;
+    if (text.indexOf('&') < 0) return text;
+    named = { amp: '&', quot: '"', apos: "'", lt: '<', gt: '>', nbsp: ' ' };
     // 文字参照だけを復号し、HTMLとして解釈しない。二重エスケープにも対応する。
     for (var pass = 0; pass < 3; pass += 1) {
       var decoded = text.replace(/&(#\d{1,7}|#x[0-9a-f]{1,6}|amp|quot|apos|lt|gt|nbsp);/gi, function (entity, code) {
@@ -66,25 +80,22 @@
     }
     return text;
   }
-  function normalized(value) {
-    var text = decodeTitle(value).normalize('NFKC').toLowerCase().replace(/\s+/g, ' ').trim();
-    searchAliases.forEach(function (rule) {
-      rule[1].forEach(function (alias) {
-        var word = alias.normalize('NFKC').toLowerCase(), escaped = word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-        // 略語は英数字の一部に一致させない（例: LEVとlevodopa）。
-        var bounded = /^[a-z0-9-]+$/.test(word);
-        var pattern = bounded ? new RegExp('(^|[^a-z0-9])' + escaped + '(?=$|[^a-z0-9])', 'g') : new RegExp(escaped, 'g');
-        text = text.replace(pattern, function (match, prefix) { return (bounded ? prefix || '' : '') + rule[0]; });
-      });
+  function plain(value) { return decodeTitle(value).normalize('NFKC').toLowerCase().replace(/\s+/g, ' ').trim(); }
+  function unify(text) {
+    aliasRules.forEach(function (rule) {
+      if (text.indexOf(rule.word) < 0) return;
+      text = text.replace(rule.pattern, function (match, prefix) { return (rule.bounded ? prefix || '' : '') + rule.to; });
     });
     return text;
   }
+  function normalized(value) { return unify(plain(value)); }
   function matchesTerm(text, term) {
     return /^(ssri|snri|nsaids|ppi)$/.test(term) ? new RegExp('(^|[^a-z0-9])' + term + '(?=$|[^a-z0-9])').test(text) : text.indexOf(term) >= 0;
   }
   function searchable(value) {
     // 略語へ置き換えた後も元の「薬」等の語を残し、テーマ絞り込みを保つ。
-    return normalized(value) + ' ' + decodeTitle(value).normalize('NFKC').toLowerCase().replace(/\s+/g, ' ').trim();
+    var text = plain(value);
+    return unify(text) + ' ' + text;
   }
   function clean(item) {
     if (!item || typeof item.t !== 'string' || !item.t.trim() || !safeURL(item.u, hosts) || kinds.indexOf(item.k) < 0) return null;
@@ -100,10 +111,26 @@
   function readStore(key) { try { var data = JSON.parse(localStorage.getItem(key) || '[]'); return Array.isArray(data) ? data.map(clean).filter(Boolean).slice(0, 200) : []; } catch (e) { return []; } }
   function writeStore(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); return true; } catch (e) { storageOK = false; return false; } }
   function toast(message) { $('toast').textContent = message; $('toast').classList.add('visible'); clearTimeout(toastTimer); toastTimer = setTimeout(function () { $('toast').classList.remove('visible'); }, 3200); }
-  function merge(items) {
-    if (!Array.isArray(items)) return;
-    items.forEach(function (raw) {
-      var item = clean(raw); if (!item) return;
+  // 件数の多いカタログの下ごしらえを小分けにして、合間に画面の操作を受け付ける。
+  // 裏で開いたタブでも遅くならないよう、setTimeout ではなく MessageChannel で続きを呼ぶ。
+  function cleanInSlices(items) {
+    return new Promise(function (resolve, reject) {
+      var records = [], index = 0, channel = new MessageChannel();
+      channel.port1.onmessage = function () {
+        try {
+          var until = performance.now() + 8;
+          while (index < items.length && performance.now() < until) { records.push(clean(items[index])); index += 1; }
+        } catch (error) { channel.port1.close(); reject(error); return; }
+        if (index < items.length) channel.port2.postMessage(null);
+        else { channel.port1.close(); resolve(records); }
+      };
+      channel.port2.postMessage(null);
+    });
+  }
+  function merge(items) { if (Array.isArray(items)) mergeRecords(items.map(clean)); }
+  function mergeRecords(records) {
+    records.forEach(function (item) {
+      if (!item) return;
       var prev = byURL[item.u];
       if (prev) {
         if (!item.img) item.img = prev.img;
@@ -246,7 +273,7 @@
     return entries.map(function (entry) {
       return { entry: entry, rank: seen[entry.key || entry.u] || state.topic && !topicRules[state.topic].test(entry.text) ? -1 : terms.findIndex(function (term) { return titleHas(entry, term); }) };
     }).filter(function (row) { return row.rank >= 0; }).sort(function (a, b) {
-      return order[readerOf(a.entry)] - order[readerOf(b.entry)] || a.rank - b.rank || b.entry.d.localeCompare(a.entry.d) || a.entry.t.localeCompare(b.entry.t, 'ja');
+      return order[readerOf(a.entry)] - order[readerOf(b.entry)] || a.rank - b.rank || b.entry.d.localeCompare(a.entry.d) || byTitle(a.entry.t, b.entry.t);
     }).map(function (row) { return row.entry; });
   }
   function results(terms) {
@@ -268,15 +295,15 @@
       }) ? 1 : 0;
     }
     list.sort(function (a, b) {
-      if (state.sort === 'title') return a.t.localeCompare(b.t, 'ja');
+      if (state.sort === 'title') return byTitle(a.t, b.t);
       if (state.sort === 'recommended') {
-        if (state.series) return seriesFor(a.primary || a).number - seriesFor(b.primary || b).number || a.t.localeCompare(b.t, 'ja');
+        if (state.series) return seriesFor(a.primary || a).number - seriesFor(b.primary || b).number || byTitle(a.t, b.t);
         if (terms.length) {
           var scoreDifference = titleScore(b) - titleScore(a);
           if (scoreDifference) return scoreDifference;
         }
       }
-      return b.d.localeCompare(a.d) || a.t.localeCompare(b.t, 'ja');
+      return b.d.localeCompare(a.d) || byTitle(a.t, b.t);
     });
     if (state.sort === 'recommended' && state.kind === 'all' && !state.series && !state.q && !state.topic && state.audience === 'all') {
       // 最初の一段に両方の読者と診断支援ツールへの入口を置く。重複は記事URLでのみまとめる。
@@ -671,15 +698,52 @@
   // カタログは6時間ごとに更新する（GitHubの定期実行は数時間遅れることがある）。
   // 更新から12時間以内は、ブログRSS（約1.6MB）などを表示のたびに取得しない。
   var freshFor = 12 * 60 * 60 * 1000;
-  var catalogUpdated = fetchText('catalog-meta.json').then(function (s) { return Date.parse(JSON.parse(s).updated) || 0; }).catch(function () { return 0; });
+  var catalogUpdated;
   function scheduleRefresh(updated) {
     var age = Date.now() - updated;
     if (!loaded) { refreshPublic(); return; }
     if (age >= 0 && age < freshFor) {
       $('catalog-status').textContent = '公開ブログ・資料一覧を' + new Date(updated).toLocaleString('ja-JP', { timeZone: 'Asia/Tokyo', month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit' }) + 'に反映したカタログです。読者の絞り込みは対象が明記された情報のみ。';
+      keepPlace();
       return;
     }
     (window.requestIdleCallback || function (callback) { return setTimeout(callback, 1200); })(function () { refreshPublic(); }, { timeout: 3000 });
   }
-  fetchText('search-index.json').then(function (s) { var data = JSON.parse(s); if (!Array.isArray(data)) throw new Error('catalog'); merge(data); loaded = true; render(); }).catch(function () { $('catalog-status').textContent = '公開サイトから検索情報を取得しています…'; }).finally(function () { catalogUpdated.then(scheduleRefresh); });
+  // 最初の内容が画面に出てから呼ぶ。「手が空いた」や「次の描画」の合図は、実際に画面へ出る前に来ることがある。裏で開いたタブと古いブラウザでは3秒で始める。
+  function afterPaint(next) {
+    var done = false;
+    function go() { if (!done) { done = true; next(); } }
+    try {
+      new PerformanceObserver(function (list, observer) {
+        if (list.getEntriesByName('first-contentful-paint').length) { observer.disconnect(); go(); }
+      }).observe({ type: 'paint', buffered: true });
+    } catch (e) {}
+    setTimeout(go, 3000);
+  }
+  // 検索データ（圧縮後で約165KB）は最初の画面に要らないので、画面が出てから読む。
+  // 検索や絞り込みのURL・ページ内リンクで来たときと、何か操作したときは待たずに読む。
+  var starters = ['click', 'focusin', 'keydown', 'touchstart', 'wheel'], catalogStarted = false;
+  // 一覧のカードは後から差し込むので、下の欄へページ内リンクで来ていると位置がずれる。自分で動かしていなければ飛び先へ合わせ直す。
+  var movedByHand = false;
+  ['wheel', 'touchmove'].forEach(function (name) { document.addEventListener(name, function () { movedByHand = true; }, { passive: true }); });
+  document.addEventListener('keydown', function (event) { if (/^(Arrow|Page|Home|End| )/.test(event.key)) movedByHand = true; });
+  window.addEventListener('hashchange', function () { movedByHand = false; });
+  function keepPlace() {
+    var id = location.hash.slice(1), target;
+    try { target = id && !movedByHand ? $(decodeURIComponent(id)) : null; } catch (error) { target = null; }
+    if (target && $('content-grid').compareDocumentPosition(target) & Node.DOCUMENT_POSITION_FOLLOWING) target.scrollIntoView();
+  }
+  function showCatalog() { loaded = true; render(); keepPlace(); }
+  function startCatalog() {
+    if (catalogStarted) return;
+    catalogStarted = true;
+    starters.forEach(function (name) { document.removeEventListener(name, startCatalog, true); });
+    catalogUpdated = fetchText('catalog-meta.json').then(function (s) { return Date.parse(JSON.parse(s).updated) || 0; }).catch(function () { return 0; });
+    fetchText('search-index.json').then(function (s) { var data = JSON.parse(s); if (!Array.isArray(data)) throw new Error('catalog'); return cleanInSlices(data); }).then(function (records) { mergeRecords(records); return cleanInSlices([]); }).then(showCatalog).catch(function () { $('catalog-status').textContent = '公開サイトから検索情報を取得しています…'; }).finally(function () { catalogUpdated.then(scheduleRefresh); });
+  }
+  if (location.search || location.hash || document.readyState === 'complete') startCatalog();
+  else {
+    starters.forEach(function (name) { document.addEventListener(name, startCatalog, { capture: true, passive: true }); });
+    window.addEventListener('load', function () { afterPaint(startCatalog); });
+  }
 })();

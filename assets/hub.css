@@ -109,3 +109,10 @@
 @media(max-width:600px){.kyoto-card{grid-template-columns:1fr;gap:14px;padding-block:24px}.kyoto-card img{aspect-ratio:2/1;object-fit:cover}}
 /* 文字を200%にしても、絞り込みの見出しが画面の外へ出ないようにする */
 @media(max-width:680px){.tr-home #hero-audience-label{white-space:normal}}
+
+/* 開いた直後は、画面の外の欄の割り付けを後回しにする。済んだ欄は assets/top-enhance.js が tr-ready を付ける。 */
+.tr-late.tr-late :is(.tg-feature,main > section,main > aside,.site-footer):not(.tr-ready) { content-visibility: auto; contain-intrinsic-block-size: auto 900px; }
+
+/* 資料一覧のカードは後から差し込む。下の欄が動かないよう、最初の件数分の高さを空けておく（検索結果の表示では空けない）。 */
+.home-enhanced .library-section:not(.is-searching) .content-grid[aria-busy="true"] { min-height: 1680px; }
+@media (max-width: 680px) { .home-enhanced .library-section:not(.is-searching) .content-grid[aria-busy="true"] { min-height: 1730px; } }
