@@ -97,6 +97,7 @@ def run():
                 expect(page.locator('.content-card')).to_have_count(1)
                 assert page.locator('.card-link').get_attribute('href').endswith(expected)
                 if query == 'SSRI':
+                    page.locator('#show-routes').click()  # 検索中はテーマの選択肢をたたんでいる
                     page.locator('[data-topic="薬・治療"]').click()
                     expect(page.locator('.content-card')).to_have_count(1)
             search('levodopa')

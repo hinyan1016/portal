@@ -1,5 +1,11 @@
 """カタログに公開用メタデータだけが入ることを検証する。"""
-from scripts.refresh_catalog import audience, rss_records, ToolParser, manifest_records, corpus_records, merge_record, inherit_audiences, ArticleMetadataParser, complete_audiences, infer_media_groups, validated_series, apply_series_metadata
+import json
+from pathlib import Path
+
+from scripts.refresh_catalog import audience, rss_records, ToolParser, manifest_records, corpus_records, merge_record, inherit_audiences, apply_reviewed_audiences, ArticleMetadataParser, complete_audiences, infer_media_groups, validated_series, apply_series_metadata
+
+ROOT = Path(__file__).resolve().parents[1]
+
 
 def test_audience_does_not_guess_unclassified():
     assert audience('健康のお話', ['医学情報']) == 'unspecified'
@@ -174,3 +180,29 @@ def test_infographic_cards_use_light_thumbnail_and_never_the_full_png(tmp_path, 
         catalog.replace_legacy_image(record)
     assert legacy['img'] == 'thumbs/made.webp' and 'img' not in missing
     assert video['img'] == 'https://i.ytimg.com/vi/abcdefghijk/hqdefault.jpg'
+
+
+def test_reviewed_list_fills_only_unclassified_and_follows_edits():
+    records = {u: {'k': '記事', 't': u, 'a': a, 'tags': []} for u, a in
+               {'title': 'unspecified', 'known': 'general', 'blog': 'professional', 'other': 'unspecified'}.items()}
+    records['video'] = {'k': '動画', 'a': 'unspecified'}
+    reviewed = {'title': {'a': 'general', 'basis': '題名と内容'}, 'known': {'a': 'professional', 'basis': '題名と内容'},
+                'blog': {'a': 'both', 'basis': 'ブログのカテゴリー'}, 'video': {'a': 'general', 'basis': '題名と内容'}}
+    assert apply_reviewed_audiences(records, reviewed) == 2
+    assert [records[u]['a'] for u in ('title', 'known', 'blog', 'other', 'video')] == ['general', 'general', 'both', 'unspecified', 'unspecified']
+    # 一覧を直せば変わり、一覧から外せば区分なしへ戻る。
+    reviewed['title']['a'] = 'professional'
+    apply_reviewed_audiences(records, reviewed)
+    assert records['title']['a'] == 'professional'
+    del reviewed['title']
+    apply_reviewed_audiences(records, reviewed)
+    assert records['title'] == {'k': '記事', 't': 'title', 'a': 'unspecified', 'tags': []}
+    # ブログに明記があれば、そちらを優先する。
+    assert merge_record(records['blog'], {'t': 'blog', 'a': 'general', 'd': '', 'tags': []})['a'] == 'general'
+
+
+def test_reviewed_list_is_valid():
+    articles = json.loads((ROOT / 'scripts' / 'audience_reviewed.json').read_text(encoding='utf-8'))['articles']
+    assert articles and all(url.startswith('https://blog.ichisouzo-lab.com/entry/') for url in articles)
+    assert {x['a'] for x in articles.values()} <= {'professional', 'general', 'both'}
+    assert {x['basis'] for x in articles.values()} <= {'ブログのカテゴリー', 'シリーズの対象', '本文の記述', '題名と内容'}

@@ -1,0 +1,2510 @@
+{
+ "note": "読者区分が目録に入っていない記事の一覧。basis が「ブログのカテゴリー」のものはブログ側の表示（2026-11-15時点）に合わせ、ほかは未分類のときだけ使う。a を直すと次の更新で反映される。",
+ "articles": {
+  "https://blog.ichisouzo-lab.com/entry/2026/12/02/101735": {
+   "t": "医師・医療者の普段使いに向くAIエージェントは？ Grok Bot・Muse・dots・Claude Duetを比較",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/10/25/003602": {
+   "t": "パーキンソン病の非運動症状とは？便秘・睡眠障害・立ちくらみ・うつ・幻視の原因と対策【受診前チェックリスト付き】",
+   "a": "general",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/10/02/011916": {
+   "t": "カスタマーハラスメント対策｜苦情との線引き・初動対応【2026年10月義務化】",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/09/30/174237": {
+   "t": "ビタミンB6を総合解説｜食品・不足・過剰とサプリの注意点",
+   "a": "both",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/09/23/120000": {
+   "t": "体外離脱体験（幽体離脱）のさまざまな原因と受診の目安：診察室で医師にどう伝えるか【幽体離脱の科学 第5回・完結】",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/09/23/000000": {
+   "t": "体外離脱体験とてんかんの関係：体験があればてんかんなのか？【幽体離脱の科学 第4回】",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/09/22/120000": {
+   "t": "金縛りで体が浮くのはなぜ？ 夢・明晰夢との違い【幽体離脱の科学 第3回】",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/09/22/000000": {
+   "t": "「自分はここにいる」は脳が作っている？【幽体離脱の科学 第2回】",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/09/21/211927": {
+   "t": "救急車のサイレンは昔より聞こえにくい？ 車内で気づきにくい理由を一次資料で確認",
+   "a": "general",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/09/21/052814": {
+   "t": "セノバメート（エキスコプリ）日本承認：効果の読み方と安全な導入",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/09/20/100242": {
+   "t": "認知症と運動｜予防にどこまで役立つ？研究と暮らしから考える続け方",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/09/18/083424": {
+   "t": "天井から自分が見える？ 幽体離脱を医学で考える【幽体離脱の科学 第1回】",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/09/10/032151": {
+   "t": "ビタミンB1欠乏の治療：量・経路・順番と、研究でまだ言えないこと",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/09/09/034525": {
+   "t": "ウェルニッケ脳症のMRI：典型的な4部位と、陰性でも見逃さないための臨床判断",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/09/08/090114": {
+   "t": "【エビデンスで紐解く神経診察】主要身体所見の感度・特異度・尤度比と臨床推論の最適化",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/09/06/124736": {
+   "t": "いつもの薬が高くなった？ 先発薬の追加負担と、対象外になるケース【2026年版】",
+   "a": "both",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/09/05/090344": {
+   "t": "GPT-6 Astra・Claude Fable 5.1・Gemini 3.8 Flash Highを比較する ―― 性能の違いと、調査・記事作成・動画制作での使い分け",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/09/03/194357": {
+   "t": "神経内科医が見ている血圧の真実｜脳を守る血圧と、脳が乱す血圧【JSH2025・エビデンス徹底解説】",
+   "a": "both",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/09/02/194605": {
+   "t": "烏龍茶は本当に体に良い？―脂肪燃焼、血糖、心血管病から認知症まで科学的に検証【医師解説】",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/09/01/092805": {
+   "t": "【2026年8月】脳神経内科の注目論文レビュー｜NMOSD新薬第3相・BAD脳梗塞RCT・てんかんDOAC併用・原因不明脊髄症の新自己抗体まで専門医が徹底解説",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/08/31/065113": {
+   "t": "「着るだけで血流改善・疲労回復」は本当か？ ―― リカバリーウェアの「一般医療機器」表示と科学的エビデンスのギャップを医師が徹底検証",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/08/29/223604": {
+   "t": "AA 2024アルツハイマー病バイオマーカー分類｜AT₁T₂NISVとCore 1・Core 2を解説",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/08/28/131356": {
+   "t": "「うすくち醤油のほうが塩分が高い」—見た目に反する\"合理的な設計\"を深掘りする",
+   "a": "general",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/08/28/131354": {
+   "t": "医療現場における生成AIの実装最前線：事例から学ぶ臨床応用と将来展望",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/08/28/022830": {
+   "t": "脳静脈血栓症（CVT）の診断と治療マネジメント完全解説",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/08/26/110442": {
+   "t": "周術期抗血栓薬のコンサルト返書ツールを作りました｜ガイドライン8文書を原文から読んで分かった7つのこと",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/08/26/092711": {
+   "t": "【建築探訪】お城の中、重要文化財、日本一の超高層まで！全国の個性的すぎる都道府県庁舎6選",
+   "a": "general",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/08/24/193319": {
+   "t": "日本で使える抗パーキンソン病薬のLEDD換算ツールを作りました｜学会表優先とハルロピテープ補正の記録",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/08/24/163211": {
+   "t": "事故を起こしたら、まず何をする？初心者ドライバーのための「6つの順番」",
+   "a": "general",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/08/23/183804": {
+   "t": "40年前、宇宙少年だった私が2026年の宇宙論を見たら――1990年から何が変わったのか",
+   "a": "general",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/08/21/182500": {
+   "t": "認知症と脳梗塞｜予防できる危険因子はどこまで重なる？ PAFで比べるLancet Commissionと日本のJPHC研究",
+   "a": "both",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/08/20/191132": {
+   "t": "「運動も食事も脳トレも」は認知症に効くのか｜日本のJ-MINT研究が示した正直な結果",
+   "a": "both",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/08/20/173016": {
+   "t": "【MNI152脳血管支配領域3Dアトラス】脳梗塞診療・神経局在診断を革新するWebツールの制作過程と臨床活用法",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/08/20/145545": {
+   "t": "危険因子はなぜ重なるのか｜生活習慣病の「同時多発」と認知症リスク——1＋1が2以上になる理由と、連鎖を断つ最初の一歩",
+   "a": "both",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/08/20/140205": {
+   "t": "腎機能低下と認知症｜健診のeGFR・蛋白尿で何がわかるか——「腎臓と脳のひずみ血管」と、予防の現在地",
+   "a": "both",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/08/20/130526": {
+   "t": "睡眠時無呼吸と認知症｜「CPAPでボケを防げる」は本当か——リスク上昇の理由と、予防効果の「現在地」",
+   "a": "both",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/08/20/085513": {
+   "t": "心房細動と認知症｜脳梗塞を起こさなくてもリスクは上がるのか——「薬で下げられる」はどこまで確かめられているか",
+   "a": "both",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/08/17/183503": {
+   "t": "「アルツハイマー型」と「血管性」は分けられない｜剖検でわかった認知症の脳の実際と、血管を守る意味",
+   "a": "both",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/08/16/221316": {
+   "t": "「少量なら脳に良い」は本当か｜飲酒と認知症、観察研究と脳画像で答えが変わる理由",
+   "a": "both",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/08/16/120805": {
+   "t": "肥満と認知症の本当の関係｜40代の肥満と70代のやせは、同じ数字でも意味が違う",
+   "a": "both",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/08/15/090619": {
+   "t": "喫煙と認知症｜「いまさらやめても遅い」は違う——やめた人ではリスクの上昇が見えなくなる・ただし減煙では足りない",
+   "a": "both",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/08/14/154829": {
+   "t": "糖尿病と認知症｜「血糖を下げれば防げる」は、まだ証明されていない——2026年の決着と、それでも打てる手",
+   "a": "both",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/08/13/120424": {
+   "t": "難聴と認知症｜「補聴器で防げる」の根拠は撤回されている——それでも補聴器を勧める理由",
+   "a": "both",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/08/13/040614": {
+   "t": "研修医がAIの鑑別を持ってきたとき、指導医は何を聞くか ― DEFT-AIアプローチの5ステップ",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/08/12/110048": {
+   "t": "コレステロールと認知症｜効くのは中年期のLDL・高齢で下がるのは原因ではなく結果かもしれない・「スタチンで認知症になる」は一次資料でどうなっているか",
+   "a": "both",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/08/11/225112": {
+   "t": "高血圧と認知症｜厳格に下げて減ったのは「認知症」ではなく「MCI」だった・効くのは中年期の血圧・増えるのは血管性認知症",
+   "a": "both",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/07/18/051343": {
+   "t": "離床センサーは転倒を減らすのか｜離床CATCH・眠りSCANの進化とエビデンスの現在地",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/07/14/065654": {
+   "t": "AGA治療は個人輸入でよい？5％ミノキシジル・フィナステリド・デュタステリドのエビデンスと費用、安全性を整理",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/07/07/203245": {
+   "t": "経鼻胃管のX線確認は「スタイレットを入れたまま」か「抜いてから」か｜エビデンスと添付文書の考察",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/07/06/211001": {
+   "t": "認知症の「困った行動」への家族指導テンプレート｜BPSD非薬物ケア・外来トーク例・家族向けハンドアウト【脳神経内科医向け】",
+   "a": "both",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/07/01/143246": {
+   "t": "立ちくらみ、ただの疲れと決めつけていませんか？脱水・薬・自律神経—起立性低血圧を脳神経内科医が解説",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/07/01/113520": {
+   "t": "熱中症の見分け方｜「様子がおかしい」は脳卒中・てんかんとどう違う？重症度IV度と救急要請の基準を脳神経内科医が解説",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/06/28/233006": {
+   "t": "医療費控除とは？ 1年の医療費が10万円を超えたら確定申告で税金が戻る｜計算・対象・セルフメディケーション税制を医師が解説",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/06/28/115516": {
+   "t": "傷病手当金とは？ 病気で働けず収入ゼロでも給料の約3分の2が最長1年6か月｜条件・金額・申請を医師が解説",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/06/28/100705": {
+   "t": "高額療養費とは？ 医療費が100万円でも自己負担は約9万円｜限度額・受け取り方・2026年改正を医師が解説",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/06/27/035308": {
+   "t": "抗血小板薬にPPIは本当に必要か｜予防投与の適応と「保険病名・症状詳記」の誠実な対応",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/06/27/035256": {
+   "t": "その検体、本当に本人のものですか？──病理検体の取り違えを防ぐ10の鉄則【日本病理学会マニュアル解説】",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/06/25/140858": {
+   "t": "てんかん外科×AIと薬剤反応予測｜手術成績・薬の効きをAIはどこまで予測できるか【2026年版】",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/06/25/004407": {
+   "t": "てんかん診療における生成AI・LLMの光と影｜ChatGPTは診断・患者教育・文献にどこまで使えるか【2026年版】",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/06/23/152738": {
+   "t": "MRIで見えないFCDをAIが見つける｜MELD・画像後処理でてんかん焦点を可視化する【2026年版】",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/06/22/202644": {
+   "t": "てんかんの発作検出ウェアラブルと発作予測の最前線｜検知できる発作・SUDEP・多日周期まで【2026年版】",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/06/21/191615": {
+   "t": "不定愁訴・頻回受診にもう困らない｜「異常なし」患者への診療7ステップ【safety netting・紹介文例つき】",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/06/21/064649": {
+   "t": "AIによる脳波自動判読の実力と限界｜Persyst・SCORE-AIから持続脳波・基盤モデルまで【2026年版】",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/06/20/084254": {
+   "t": "てんかん診療×AIの全体像｜脳波自動判読から発作予知・生成AIまで【2026年版】",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/06/17/022917": {
+   "t": "パーキンソン病は脳からか体からか｜脳先行型・体先行型と左右差、その反論を脳神経内科医が解説",
+   "a": "professional",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/06/16/125940": {
+   "t": "その頭痛、貧血のサインかもしれません｜鉄不足と頭痛の関係・受診の目安をやさしく解説",
+   "a": "general",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/06/15/130029": {
+   "t": "介護拒否・ケア拒否にどう対応するか — 「防御反応」として読み解くエビデンス総整理",
+   "a": "professional",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/06/15/023556": {
+   "t": "GLIM基準とは｜低栄養診断の表現型・病因・重症度カットオフを図解【管理栄養士・NST向け】",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/06/13/194741": {
+   "t": "内側縦束症候群（MLF症候群）とは｜核間性眼筋麻痺（INO）の症状・原因・鑑別を神経内科医が解説",
+   "a": "professional",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/06/09/123719": {
+   "t": "ネマリンミオパチーを脳神経内科医のために整理する｜先天型からSLONMまで 分類・診断・治療",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/06/03/162445": {
+   "t": "入院患者の転倒・転落を防ぐ：エビデンスで整理する多職種の実践ポイント",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/05/31/100821": {
+   "t": "医療AIは世界と日本でどこまで来たか【2026年最新】｜カルテ・画像診断・問診の最前線と限界",
+   "a": "both",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/05/29/013635": {
+   "t": "顔がゆがむ…脳卒中？おでこで見分ける｜その症状、大丈夫？ #22",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/05/25/190935": {
+   "t": "セロトニン症候群 ― 一般医が見落とさないための診断・鑑別・治療の実践ガイド【2026最新版】",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/05/24/103920": {
+   "t": "パーキンソン病で内服できなくなったら — レボドパ点滴・経管・貼付薬の使い分けと「エビデンスの限界」",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/05/22/180553": {
+   "t": "多系統萎縮症にコエンザイムQ10は効くのか？2026年最新情報と注意点",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/05/21/075558": {
+   "t": "脳ドックは受けるべき？ ― 検査の意味と結果の活かし方｜その症状、大丈夫？ #20",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/05/20/082251": {
+   "t": "認知症と運転免許 ― 家族が知っておくべき制度と説得のコツ｜その症状、大丈夫？ #19",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/05/17/230020": {
+   "t": "子どもが「頭が痛い」と言ったら ― 親が知るべき判断基準｜その症状、大丈夫？ #18",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/05/14/141805": {
+   "t": "その首の痛み、実は神経が原因？ ― 整形外科と脳神経内科の境界線｜その症状、大丈夫？ #17",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/05/11/130714": {
+   "t": "スマホの使いすぎで手がしびれる？ ― デジタル時代の神経トラブル｜その症状、大丈夫？ #16",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/05/10/124239": {
+   "t": "眠れないのは脳のせい？ ― 不眠のメカニズムと正しい対処法｜その症状、大丈夫？ #15",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/05/09/070013": {
+   "t": "味がしない・味が変わった ― コロナだけじゃない味覚障害の原因と受診の目安｜その症状、大丈夫？ #14",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/05/07/164909": {
+   "t": "診療支援AIの国際的な活用状況",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/05/07/164550": {
+   "t": "薬剤性無菌性髄膜炎（DIAM）総説",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/05/07/093954": {
+   "t": "雨の日に頭が痛くなる科学的理由 ― 気象病・片頭痛のメカニズムと最新治療｜その症状、大丈夫？ #13",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/05/06/204047": {
+   "t": "頭をぶつけた後、病院に行くべき？ ― 48時間ルールと危険なサイン｜その症状、大丈夫？ #12",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/05/06/153613": {
+   "t": "糖尿病性神経障害 2026年最新治療ガイド ─ プレガバリン・ミロガバリン・デュロキセチンの使い分けとADA 2026推奨",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/05/05/071044": {
+   "t": "ビッカースタッフ脳幹脳炎(BBE) 2026年最新治療ガイド ─ IVIg・血漿交換・ステロイド使い分けと抗GQ1b抗体の意義",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/05/04/033758": {
+   "t": "片頭痛診療アップデート2026 — トリプタン・ジタン・ゲパント・抗CGRP抗体の使い分け完全ガイド",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/05/03/215157": {
+   "t": "歩き方がおかしい ― 歩行パターンでわかる隠れた病気｜その症状、大丈夫？ #11",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/05/02/082220": {
+   "t": "手足がしびれる ― 受診すべき科と原因の見分け方",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/05/01/121120": {
+   "t": "首が痛い ― 原因疾患・セルフチェック・受診すべき科を脳神経内科医が解説",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/30/145740": {
+   "t": "「むせやすくなった」は老化のせい？ ― 嚥下障害の早期サインと受診の目安",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/28/114130": {
+   "t": "物が二重に見えたら要注意 ― 複視の原因と受診すべき科",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/27/212110": {
+   "t": "「自律神経失調症」と言われたら ― 本当の原因と正しい受診先",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/26/105809": {
+   "t": "寝ている時に足がつる ― 脳神経内科医が教える危険なサインと予防法",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/24/211420": {
+   "t": "顔がピクピク動く ― 片側顔面けいれんと放置していいタイプの違い",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/23/133800": {
+   "t": "突然手に力が入らない ― 脳？ 神経？ 筋肉？ 原因の見分け方",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/22/165659": {
+   "t": "VZVによるウイルス性脊髄炎とは｜症状・診断・治療・予防をわかりやすく解説",
+   "a": "both",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/21/113203": {
+   "t": "2026年上半期 内科Practice-Changing論文14選 — Less is More / 上流介入 / 予防医療進化の3潮流",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/20/180033": {
+   "t": "「手が震える…これってパーキンソン病？」― 脳神経内科医が教える振戦の見分け方と受診の目安",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/18/085038": {
+   "t": "認知症の親を病院に連れて行くには ― 受診を嫌がる場合の対処法【からだの不思議 #17】",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/17/182021": {
+   "t": "けいれんを目撃したときの正しい対応 ― やってはいけないことと救急車を呼ぶ判断【からだの不思議 #16】",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/17/063136": {
+   "t": "高血圧の新基準（2025年）と減塩対策｜130/80mmHg時代の診療と日本人の3人に1人",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/16/193734": {
+   "t": "ミネブロ（エサキセレノン）徹底解説｜MRA4剤比較と臨床での使い分け",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/15/104135": {
+   "t": "「最近つまずきやすい」は脳の問題？ ― 歩行とつまずきの原因を解剖学レベルで解説【からだの不思議 #15】",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/14/063202": {
+   "t": "お風呂で決まって意識を失う — 入浴てんかんの正体と安全対策を脳神経内科医が解説",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/13/182624": {
+   "t": "この頭痛、病院に行くべき？ ― 危険な頭痛の見分け方",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/12/200741": {
+   "t": "お酒で記憶が飛ぶ「ブラックアウト」の正体｜脳のどこで何が起きるか・予防法を脳神経内科医が解説",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/11/083220": {
+   "t": "利き手はなぜ決まるのか？ ― 脳の左右非対称と遺伝のしくみ",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/10/163620": {
+   "t": "OCEANIC-STROKE試験の衝撃 ― XIa因子阻害薬asundexianが脳梗塞二次予防を変える",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/10/162330": {
+   "t": "脳は「痛い」と感じない？ ― 脳神経内科医が解説する痛みの仕組みと頭痛の正体",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/10/141419": {
+   "t": "令和8年度診療報酬改定の全体像 ― +3.09%改定の内訳と医科の主要変更点を徹底解説",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/09/161517": {
+   "t": "低活動性せん妄 ― 「静かなせん妄」を見逃さないための実践ガイド",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/09/135347": {
+   "t": "デジャヴの正体を神経科学で解説 ― \"既視感\"はなぜ起きるのか",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/08/095048": {
+   "t": "rt-PA静注療法の適応・禁忌の覚え方｜「時・血・画・出・偽」で整理する語呂【脳梗塞2025】",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/07/153858": {
+   "t": "レベチラセタムの易刺激性・精神症状にビタミンB6は有効か？ エビデンス、使い方、ブリバラセタムとの選び分け",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/07/104819": {
+   "t": "目がピクピクする ― 放置していいのか？ まぶたの痙攣を脳神経内科医が解説",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/06/071409": {
+   "t": "なぜあくびはうつるのか？ ― ミラーニューロンと共感の脳科学",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/05/131547": {
+   "t": "片側性舞踏病（hemichorea）の鑑別・画像所見・治療を整理する",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/05/081707": {
+   "t": "ストレスで本当に体は動かなくなるのか ― 「機能性神経障害」の真実",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/05/045104": {
+   "t": "めまいの種類を脳神経内科医が解説 ― 回転性・浮動性・立ちくらみの見分け方",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/04/073246": {
+   "t": "アリドネパッチで食欲は改善するのか？ドネペジル貼付剤と食欲・体重の実際",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/03/214301": {
+   "t": "「手がしびれて目が覚めた」の正体 ― 朝のしびれの原因と受診のタイミング",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/04/02/192008": {
+   "t": "片頭痛持ちが知っておくべき5つのこと ― 「我慢しない」ための知識",
+   "a": "general",
+   "basis": "シリーズの対象"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/03/31/171828": {
+   "t": "小脳梗塞後のリハビリテーション：エビデンスに基づく回復戦略と最新治療【KOSCO・NIBS・DBS・VR】",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/03/30/185614": {
+   "t": "若年ミオクロニーてんかん（JME）― 見逃されやすい思春期てんかんの診断と最新治療戦略",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/03/30/185536": {
+   "t": "三叉神経痛 ― 神経内科医視点の鑑別診断と治療戦略",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/03/29/063210": {
+   "t": "「とりあえず生食」はもう古い？ 細胞外液補充液の使い分け完全ガイド｜生食・リンゲル液をエビデンスで徹底比較",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/03/26/143053": {
+   "t": "高血圧の食事指導｜減塩だけでは終わらない外来の基本",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/03/24/205734": {
+   "t": "低栄養患者に「どんどん栄養を入れる」のは正しいか ― 再栄養症候群と急性期栄養管理の考え方",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/03/24/184115": {
+   "t": "前庭神経炎 ― 脳卒中を除外しながら考える急性めまいの臨床診断",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/03/22/220206": {
+   "t": "意識消失発作（TLOC）の鑑別診断 — 失神・てんかん・PNESを見極める系統的アプローチ",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/03/21/205109": {
+   "t": "「見えなかった病気のタネ」がついに見えた――TDP-43 PETトレーサーの衝撃",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/03/20/233400": {
+   "t": "MMTから神経障害部位を推測する ― 脊髄レベル・末梢神経・腕神経叢の局在診断",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/03/20/125143": {
+   "t": "高カルシウム血症の鑑別診断：PTHを軸にした実践的アプローチ",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/03/19/210503": {
+   "t": "片麻痺患者の胃管留置で「咽頭交差」を意識する",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/03/19/113452": {
+   "t": "パーキンソン病における誤嚥性肺炎：早期から予測し、予防する合併症",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/03/19/110951": {
+   "t": "歩行障害・協調運動障害の鑑別診断｜神経診察で局在を絞る実践的アプローチ",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/03/18/100922": {
+   "t": "三相波の鑑別｜てんかん重積（NCSE）vs 代謝性脳症の脳波の見分け方",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/03/16/153125": {
+   "t": "ジストニア振戦とは何か――本態性振戦・パーキンソン病とどう見分けるか",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/03/11/143022": {
+   "t": "全身浮腫の鑑別診断 — 系統的アプローチ",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/03/11/060732": {
+   "t": "EAN 2024ガイドライン（発表は2026年）：無症候性・乏症候性高CK血症の診断アプローチ",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/03/04/165413": {
+   "t": "【脳神経内科医必見】体幹機能障害の診断書にROM・MMTの記載は不要 ― 知っておくべき等級判定の仕組み",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/03/03/114423": {
+   "t": "【やさしく解説】個人情報保護法の「3年ごと見直し」で何が変わる？ ― 2026年1月の制度改正方針を徹底解説",
+   "a": "general",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/03/02/055927": {
+   "t": "受精卵への遺伝子編集――医療の福音か、人類への問いかけか",
+   "a": "general",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/03/01/190853": {
+   "t": "AIが医師の診断を支援する時代──医師の役割はどう変わるのか",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/03/01/164259": {
+   "t": "医療費48兆円時代の資源配分論｜「誰を助けるか」高齢者・終末期医療の費用対効果",
+   "a": "general",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/03/01/051721": {
+   "t": "【徹底解説】救急・集中治療における生命維持治療の終了／差し控えに関する4学会合同ガイドライン（2026年9月確定版）",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/02/28/053338": {
+   "t": "ブリーバラセタム（ブリィビアクト）臨床使いどころ実務ガイド ─ LEVとの関係・スイッチ・周術期運用まで",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/02/28/033415": {
+   "t": "ブリーバラセタム静注製剤（ブリィビアクト静注25mg）徹底解説 ── 臨床・薬学的視点から",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/02/26/151006": {
+   "t": "脳のミクログリアって何？ ─ 少し深掘り",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/02/26/150249": {
+   "t": "アドレノメデュリン（AM）と脳神経領域への応用 ― 血管を守るペプチドの可能性",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/02/25/121915": {
+   "t": "宇宙医学の最前線",
+   "a": "general",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/02/23/062056": {
+   "t": "ザズベイ（ズラノロン）は本当に効くのか？──3日で効く「14日間で完結」抗うつ薬を医師が検証【2026最新】",
+   "a": "professional",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/02/23/043315": {
+   "t": "治らない神経疾患の告知戦略：絶望を希望へと昇華させる対話の極意",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/01/30/180102": {
+   "t": "顔面肩甲上腕型筋ジストロフィー（FSHD）総説",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/01/30/030419": {
+   "t": "てんかん発作との鑑別診断",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/01/29/104848": {
+   "t": "左側頭葉底面言語野（BTLA）とは？",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/01/22/183958": {
+   "t": "多発性骨髄腫の最新治療と予後改善 ～20年間の進歩を振り返る～",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/01/21/111058": {
+   "t": "良性成人型家族性ミオクローヌスてんかん（BAFME）総説",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/01/19/200740": {
+   "t": "後頭神経痛の生活指導：再発を減らすための「姿勢・首肩の負荷・睡眠」マネジメント",
+   "a": "general",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/01/17/093117": {
+   "t": "妊娠でだけ発作が出るLTG症例：血中濃度が\"1/3\"になる人をどう守るか",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/01/17/085422": {
+   "t": "カルバマゼピンの薬物相互作用：機序・臨床意義と対策",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/01/16/083556": {
+   "t": "VO₂max（最大酸素摂取量）の医学的意義と測定・改善ガイド",
+   "a": "both",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/01/15/150535": {
+   "t": "てんかんの移行期医療の重要性と現状",
+   "a": "general",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/01/15/111943": {
+   "t": "ゾシン（ピペラシリン・タゾバクタム）解説",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/01/15/104221": {
+   "t": "セフォタキシム：基礎から臨床までの総合解説",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/01/14/120808": {
+   "t": "セフトリアキソン：基礎から実臨床までの詳細ガイド",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/01/13/234631": {
+   "t": "自己免疫性脳炎後てんかんにおける治療終了戦略",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/01/13/234528": {
+   "t": "肝硬変による胸水（肝性胸水）の特徴と治療",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/01/08/181551": {
+   "t": "2026年最新・てんかん診療アップデート ～非専門医が知っておくべきポイント～",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/01/06/023400": {
+   "t": "腓骨神経麻痺と日常生活：転倒予防と生活の工夫",
+   "a": "general",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/01/02/180628": {
+   "t": "ボディイメージ（外見自己評価）の歪みと精神疾患｜醜形恐怖・摂食障害・うつとの関連",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/12/28/085237": {
+   "t": "2025年版：アトピー性皮膚炎の外用治療ガイド ～20年でここまで進歩しました！～",
+   "a": "both",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/12/27/072816": {
+   "t": "サウナで「整う」のは本当？温冷交代浴の科学的メカニズムと健康効果・リスクを医師解説",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/12/21/213447": {
+   "t": "自己免疫疾患における分子相同性（Molecular Mimicry）――制御性T細胞（Treg）まで含めた臨床的整理",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/12/19/184556": {
+   "t": "Kesimpta（オファツムマブ）EMA製品情報更新（2025年12月16日）― 感染症リスク管理の強化と安全対策",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/12/19/072040": {
+   "t": "「罰」から「賞賛」へ？ 医療現場の常識を覆す、安全性を劇的に高める5つの逆説的アプローチ",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/12/17/112025": {
+   "t": "保険診療における病名入力と検査の実務ガイド",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/12/16/220050": {
+   "t": "日本で使えるAI問診ツール最新比較",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/12/16/182311": {
+   "t": "イノソリッド®とは？半固形栄養剤の特徴・ラコールNFからの切替・アダプタ交換頻度を医師解説",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/12/12/234343": {
+   "t": "胃全摘術後患者における抗血小板療法中の消化管粘膜保護戦略：PPI・P-CABの薬理学的妥当性と臨床的意義",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/12/12/170644": {
+   "t": "機能性発作（Functional Seizures）管理ガイドライン2025：AAN実践指針の要点",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/12/11/094456": {
+   "t": "歴史は身体に刻まれる：幼少期の飢餓と将来の糖尿病リスクの意外な関係",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/12/09/102429": {
+   "t": "GABAサプリメントのエビデンス：ストレス・睡眠・血圧への効果を科学的に検証",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/12/09/064901": {
+   "t": "しゃっくりが止まらない原因と治療｜神経反射のメカニズムと止め方の医学的根拠",
+   "a": "general",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/12/08/044637": {
+   "t": "重症筋無力症（MG）の補体阻害薬｜エクリズマブ・ラブリズマブ・ジルコプランの使い分け",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/12/07/112059": {
+   "t": "高額抗体医薬は病院経営の「救世主」か「金食い虫」か？",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/12/07/000350": {
+   "t": "生活習慣病と新しい治療法",
+   "a": "professional",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/12/06/014534": {
+   "t": "重症筋無力症の免疫療法：従来治療から分子標的薬まで",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/12/05/144847": {
+   "t": "【実践】パーキンソン病患者のせん妄：評価から治療まで ─ 経口摂取不可時の対応を含めて",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/12/04/185834": {
+   "t": "『心因性』から『機能性神経障害』へ――転換性障害／PNES（機能性発作）の現在地",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/12/04/185807": {
+   "t": "機能性神経障害（FND）vs. 器質疾患：診察手技の完全ガイド【2025年最新版】",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/12/04/174150": {
+   "t": "リメゲパント（ナルティーク®）｜片頭痛の急性期＋予防の両適応 国内初の経口CGRP拮抗薬",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/12/04/093814": {
+   "t": "多発性硬化症：2024年改訂マクドナルド診断基準の要点",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/12/03/144424": {
+   "t": "皮質下フレイル（Subcortical Frailty）とは",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/12/03/094320": {
+   "t": "ビタミンB12欠乏症：診断と治療の体系的アプローチ",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/12/03/061931": {
+   "t": "ドパミンアゴニスト離脱症候群（DAWS）：パーキンソン病治療における「諸刃の剣」",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/12/02/195649": {
+   "t": "タダラフィルはアンチエイジングに効くのか？科学的根拠に基づく検証",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/12/01/201733": {
+   "t": "意識消失発作と「いびき」― 失神とてんかんをどう見分けるか",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/11/30/082846": {
+   "t": "レケンビ皮下注オートインジェクター申請が意味するもの",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/11/28/202940": {
+   "t": "脊髄小脳変性症のリハビリテーション：ガイドラインと最新エビデンスに基づく初期指導",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/11/20/085409": {
+   "t": "生物学的年齢は信頼できるか？エピゲノム解析とDNAメチル化の科学的根拠【2025年最新】",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/11/18/062815": {
+   "t": "ERAS時代の周術期栄養管理：NSTの実務ガイド",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/11/14/200113": {
+   "t": "てんかんと奨学金返還免除制度",
+   "a": "general",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/11/14/155130": {
+   "t": "脳卒中後の「隠れ心房細動」を見つける新しい方法 ― BNP検査の可能性",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/11/12/074125": {
+   "t": "救急外来でのてんかん発作対応",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/11/11/093250": {
+   "t": "ボルノレキサント（ボルズィ）の概要と作用機序",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/11/11/085829": {
+   "t": "障害者手帳を活用して安心して働くために",
+   "a": "general",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/11/11/084454": {
+   "t": "11月11日の主な記念日一覧",
+   "a": "general",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/11/10/083512": {
+   "t": "和歌山県北山村はなぜ「飛び地」になったのか？歴史的経緯と現代の行政システム",
+   "a": "general",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/11/08/070832": {
+   "t": "神経障害性疼痛:診断から最新治療まで",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/11/05/120220": {
+   "t": "YahrⅡ度・自立ADL＋うつ合併パーキンソン病：再就労では身体障害と精神障害のどちらを優先するか",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/11/05/115554": {
+   "t": "多発脳神経障害の鑑別と診断アプローチ",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/11/04/195951": {
+   "t": "腎不全患者における酸化マグネシウム投与と高マグネシウム血症",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/11/02/184932": {
+   "t": "沼・池・湖・潟の違いとは？面積・水深・植生で見分ける定義と日本の代表例",
+   "a": "general",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/11/02/122708": {
+   "t": "脊髄梗塞の総説：疫学から予防まで",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/10/31/073402": {
+   "t": "レベチラセタム使用による精神症状とブリバラセタムへの切替効果",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/10/30/180417": {
+   "t": "🧠 運動分解（decomposition）と測定障害（dysmetria）の違い",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/10/30/095502": {
+   "t": "MINDダイエットは本当に認知症を25％減らすのか？──2025年最新エビデンスの検証",
+   "a": "both",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/10/28/184214": {
+   "t": "訪問看護指示書の「開始日をさかのぼる」依頼はルール違反？現場と法的な取り扱いを整理する",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/10/27/200751": {
+   "t": "頸椎症によるしびれ：疫学から治療まで",
+   "a": "both",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/10/27/195515": {
+   "t": "V180I変異による遺伝性クロイツフェルト・ヤコブ病（gCJD）の概要と最新知見",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/10/27/194453": {
+   "t": "心因性非てんかん発作（PNES）の神経ネットワークモデル：最新の知見",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/10/27/045612": {
+   "t": "心因性非てんかん発作（PNES）総説",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/10/24/061916": {
+   "t": "成人気管支喘息の標準治療",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/10/22/001349": {
+   "t": "誤嚥性肺炎を繰り返す重度認知症患者の栄養管理の選択肢",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/10/21/104745": {
+   "t": "出血管理におけるアドナ（カルバゾクロム）とトランサミン（トラネキサム酸）：作用・適応・エビデンス・実装",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/10/20/214727": {
+   "t": "免疫チェックポイント阻害薬による意識障害：頻度・機序・臨床像・診断・治療・予後",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/10/20/214447": {
+   "t": "動眼神経単麻痺：包括的レビュー",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/10/19/224322": {
+   "t": "【2025年最新】日本のクマ被害は何が変わった？｜死傷者数・地域分布・出没原因まとめ",
+   "a": "general",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/10/16/110924": {
+   "t": "日本における自転車利用の交通規制強化",
+   "a": "general",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/10/15/104708": {
+   "t": "両側性視神経炎を起こす疾患：鑑別と臨床のポイント",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/10/14/184237": {
+   "t": "神経伝導検査が困難な場合のギラン・バレー症候群への対処",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/10/11/063144": {
+   "t": "クロナゼパム：多彩な適応とエビデンス・安全性の深掘り",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/10/10/224630": {
+   "t": "MAO阻害薬とは？種類・一覧と使い分け｜パーキンソン病のMAO-B阻害薬3剤（セレギリン・アジレクト・エクフィナ）",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/10/09/101848": {
+   "t": "男性85cm・女性90cm｜日本のメタボ腹囲基準が女性で甘めの理由と国際基準との違い",
+   "a": "general",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/10/08/160652": {
+   "t": "神経変性疾患における慢性期栄養管理ガイド（PD, ALSを中心に）",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/10/08/142332": {
+   "t": "NIHSSスコア5点以下の軽症脳梗塞における急性期抗血栓療法の選択",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/10/08/100843": {
+   "t": "米国精神医学会・2025年改訂せん妄実践ガイドラインの概要と臨床への影響",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/10/08/083506": {
+   "t": "世界神経学連合『グローバル神経学白書』発表：世界の神経医療格差を包括的に分析",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/10/08/021153": {
+   "t": "主治医意見書で迷わない！障害高齢者・認知症高齢者の日常生活自立度を覚えるコツ",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/10/05/201316": {
+   "t": "筋萎縮性側索硬化症（ALS）における高エネルギー栄養療法と胃ろう早期導入のエビデンスレビュー",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/10/04/063717": {
+   "t": "てんかん発作と乳酸アシドーシスの関連",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/10/01/114329": {
+   "t": "2025年10月現在の脳神経内科領域における出荷制限薬剤まとめ",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/09/28/065959": {
+   "t": "医療脱毛の効果と仕組み｜レーザー機種・部位別効果・副作用の医学的解説",
+   "a": "general",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/09/27/224555": {
+   "t": "ポリフル®（ポリカルボフィルCa）供給不足の代替薬｜過敏性腸症候群（IBS）処方の選び方と切替判断",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/09/27/212724": {
+   "t": "過敏性腸症候群（IBS）の診断と治療の実践ポイント",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/09/25/053256": {
+   "t": "GLP-1受容体作動薬はがんリスクを低下させるのか？最新エビデンスの解説",
+   "a": "both",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/09/22/132133": {
+   "t": "アルコールは少量でも危険？「安全な飲酒量は存在しない」という警鐘",
+   "a": "both",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/09/22/082729": {
+   "t": "2型糖尿病予防と生活習慣：最新エビデンスに基づく総説",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/09/18/141804": {
+   "t": "一過性脳虚血発作（TIA）の定義・疫学・脳卒中リスク",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/09/17/102733": {
+   "t": "閉塞性睡眠時無呼吸症候群（OSA）の総説：日本の疫学・診断・治療と最新動向",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/09/17/051804": {
+   "t": "多血症と脳梗塞の関連：最新知見と臨床応用",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/09/16/191231": {
+   "t": "成人てんかんと睡眠：最新の知見",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/09/14/070616": {
+   "t": "新規発症難治性てんかん重積状態（NORSE）包括レビュー",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/09/10/084514": {
+   "t": "栄養サポートチーム（NST）における血液検査の重要性",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/09/06/052655": {
+   "t": "スピーチバルブ（音声弁）に関する総説",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/09/02/152942": {
+   "t": "妊娠中の抗てんかん薬と催奇形性リスク：最新エビデンスとガイドライン比較",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/09/02/111004": {
+   "t": "脳卒中後の嚥下障害リハビリ｜直接訓練・間接訓練の選び方とFOIS等評価指標",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/08/30/061233": {
+   "t": "成人における腹痛の鑑別診断総説",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/08/29/052413": {
+   "t": "甲状腺眼症の診断（総説）",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/08/26/065232": {
+   "t": "重度心身障害者医療費助成制度（マル福制度）とは",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/08/26/043125": {
+   "t": "てんかんの「1級・2級・3級」—手帳と障害年金を一気に理解する（実務向け）",
+   "a": "professional",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/08/26/035806": {
+   "t": "群発頭痛に対する在宅酸素療法（HOT）の解説",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/08/22/210542": {
+   "t": "ニキビ（尋常性ざ瘡）の治療",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/08/19/085118": {
+   "t": "ANCA陽性血管炎に伴うニューロパチー：診断のコツを最優先にまとめる実践総説",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/08/17/101108": {
+   "t": "遅発性ジスキネジア（Tardive Dyskinesia; TD）- 包括的診療ガイド",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/08/10/052804": {
+   "t": "首下がり症候群（Dropped Head Syndrome）の概要と臨床管理",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/08/08/083519": {
+   "t": "てんかん患者における傷病手当金診断書作成の包括的ガイド：医学的・倫理的・実践的フレームワーク",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/08/07/212126": {
+   "t": "肝性脳症の画像所見 – 脳内で起こる変化を捉える",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/08/05/222102": {
+   "t": "GLP-1ダイエット：痩せる注射の科学的根拠と安全性",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/08/05/143916": {
+   "t": "メンタルのコンディションをベストにする方法",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/08/04/011512": {
+   "t": "2025年7月に発表された注目の神経学論文",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/08/03/234130": {
+   "t": "2025年夏〜2026年の神経内科トレンド総予測：日本と世界の最新動向",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/07/31/082212": {
+   "t": "脳神経領域における診療報酬改定の概要",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/07/26/093726": {
+   "t": "自動脳波判読の現状と展望（2025年7月時点）",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/07/24/153338": {
+   "t": "ブリバラセタム静注製剤のてんかん重積への応用：海外データのまとめ",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/07/22/223543": {
+   "t": "一過性全健忘（TGA）における海馬 DWI 高信号の理解ポイント",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/07/22/220116": {
+   "t": "偽痛風（CPPD）とCrowned Dens Syndrome（CDS）に関するDeep Researchメモ：最新エビデンスに基づく臨床実践ガイド",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/07/20/095833": {
+   "t": "ブリバラセタムとは？効果・副作用・用量を専門医が解説",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/07/13/103037": {
+   "t": "パーキンソン病に対するiPS細胞治療：最新の臨床試験データと実用化への道筋",
+   "a": "both",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/07/05/072731": {
+   "t": "脳波所見BIRDs (Brief Potentially Ictal Rhythmic Discharges) の臨床的意義と実践的アプローチ：ACNS 2021ガイドラインに基づく総説",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/07/02/091738": {
+   "t": "てんかん診療の過去20年における進歩と今後の展望：診断、治療、病態解明から社会的課題まで",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/27/082841": {
+   "t": "脳神経内科学の進歩と展望：激動の20年を読み解き、未来の課題に挑む",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/26/115618": {
+   "t": "経腸栄養剤の種類と選択：医薬品栄養剤と食品栄養剤の違いと病態別の使い分け",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/24/071852": {
+   "t": "中脳背側部脳梗塞：臨床医のための徹底解説",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/22/204136": {
+   "t": "2型糖尿病診断と治療の20年の進歩（2005〜2025年） – 公的医療保険制度の視点から",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/22/053249": {
+   "t": "【2025年最新版】ついに始まった\"RSVワクチン時代\"",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/21/223358": {
+   "t": "日常診療で要注意！神経障害をきたしやすい薬剤まとめ",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/21/042716": {
+   "t": "Gerstmann症候群の総説",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/21/023739": {
+   "t": "前脈絡叢動脈領域の脳梗塞とは？症状・原因・画像所見をわかりやすく｜脳神経内科医が解説",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/19/154431": {
+   "t": "p-tau217：アルツハイマー型認知症バイオマーカーの詳細解説",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/19/102321": {
+   "t": "高齢者NCSEとIICパターンの治療戦略 – 最新エビデンスまとめ",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/19/082653": {
+   "t": "パーキンソン病 ― 日本の保険適応で読み解く20年の進歩",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/19/032618": {
+   "t": "片頭痛の急性期治療薬まとめ ～非専門医にもわかる解説～",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/19/003100": {
+   "t": "CGRP関連薬以外の片頭痛予防薬：使い分けとエビデンス",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/18/163615": {
+   "t": "CGRP関連片頭痛治療薬「エムガルティ」「アジョビ」「アイモビーグ」の詳細解説",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/18/133646": {
+   "t": "経口NSAIDsの比較と使用ガイド",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/18/094817": {
+   "t": "片頭痛治療薬の使い分け",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/17/153113": {
+   "t": "クロイツフェルト・ヤコブ病（CJD）総説",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/17/142436": {
+   "t": "【一覧表】献血できない人の条件まとめ｜薬・病気・年齢・渡航歴の制限を最新基準で解説",
+   "a": "general",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/17/085350": {
+   "t": "血漿交換療法3手法（単純血漿交換・免疫吸着・二重膜ろ過）の解説",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/17/030841": {
+   "t": "尾状核梗塞：一般内科医が知っておくべき神経回路と症状の関連性",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/17/015254": {
+   "t": "ハンチントン病：日本における臨床診療の歴史と現状",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/15/210604": {
+   "t": "エルドハイム・チェスター病 — 日本の視点で読み解く最新知見（2025年版）",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/15/183917": {
+   "t": "膵臓がん — 日本の視点で読み解く最新知見",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/15/072432": {
+   "t": "傍腫瘍抗体症候群 — 日本の視点で読み解く最新知見",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/15/053121": {
+   "t": "脳神経内科領域における保険適応遺伝子検査の最前線",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/14/110341": {
+   "t": "イソプロピルアセチル尿素の危険性を徹底解説",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/14/081523": {
+   "t": "重症筋無力症 ― 日本の保険適応で読み解く20年の進歩",
+   "a": "professional",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/14/035343": {
+   "t": "視神経脊髄炎 ― 日本の保険適応で読み解く20年の進歩",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/13/175944": {
+   "t": "多発性硬化症 ― 日本の保険適応で読み解く20年の進歩",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/13/082312": {
+   "t": "アルツハイマー型認知症：2005年から2025年の診断・治療の進歩",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/13/030944": {
+   "t": "薬剤抵抗性てんかん ― 日本の保険適応で読み解く20年の進歩",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/12/134749": {
+   "t": "脳梗塞 — 過去20年の診断と治療の進歩",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/12/103127": {
+   "t": "2005〜2025年における日本の脳神経内科領域の進歩",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/12/082404": {
+   "t": "抗てんかん薬の相互作用詳解：代謝経路から臨床対策まで",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/11/163435": {
+   "t": "封入体筋炎（IBM）の総合情報",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/11/120529": {
+   "t": "ALS鑑別のための針筋電図アプローチ（筋電図経験者向け実践ガイド）",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/11/090729": {
+   "t": "Branch Atheromatous Disease (BAD) 急性期管理：早期離床とベッド上安静のエビデンスに基づくアプローチ",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/11/085710": {
+   "t": "高齢者心房細動に対するカテーテルアブレーション：最新エビデンスとガイドライン",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/10/083946": {
+   "t": "歯状核赤核淡蒼球ルイ体萎縮症（DRPLA）の総説",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/10/072518": {
+   "t": "めまい治療の標準的アプローチ：薬物療法とリハビリテーション",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/10/061848": {
+   "t": "持続性知覚性めまい（PPPD）の包括的解説",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/08/143030": {
+   "t": "低カルシウム血症による意識障害：診断と治療戦略",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/08/025618": {
+   "t": "尿路感染症の抗生剤治療：日本の現状と国際標準との比較分析",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/07/094042": {
+   "t": "せん妄患者へのトラゾドン処方に関する考察",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/06/190630": {
+   "t": "脳神経内科領域の指定難病と重症度基準",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/06/072346": {
+   "t": "アルツハイマー型認知症患者の急性期せん妄に対する薬物療法：エビデンスに基づく包括的ガイド",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/06/065621": {
+   "t": "アルツハイマー型認知症患者の急性期入院中におけるせん妄への非薬物療法的対応",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/05/120955": {
+   "t": "回復期リハ病棟の対象疾患と神経領域の適応解説",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/05/094255": {
+   "t": "サルコペニア早わかりガイド ――\"筋肉の健康診断\"で転ばない未来をつくる",
+   "a": "general",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/05/085808": {
+   "t": "結膜下出血の診療ガイド：内科医が押さえておきたいポイント",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/03/234859": {
+   "t": "構音障害を伴わない嚥下障害を理解する——見逃しやすい飲み込み困難の原因と対策",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/03/082611": {
+   "t": "BPPVの治療体操｜後・水平・前半規管別 Epley/Lempert/Yacovino 法の選び方",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/06/03/034217": {
+   "t": "外転神経麻痺の原因を見極める：神経内科医のための鑑別と治療のポイント",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/31/033139": {
+   "t": "関節リウマチを疑う「朝のこわばり」：一般内科医のための初期対応と専門医紹介のポイント",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/30/063901": {
+   "t": "大阪・関西万博2025：未来への羅針盤、その輝きと実像に迫る",
+   "a": "general",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/28/175226": {
+   "t": "慢性硬膜下血腫にてんかん発作は合併するか？最新エビデンスによる検討",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/28/140112": {
+   "t": "自己免疫性脳炎の診断と治療：最新の知見とアプローチ",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/28/131144": {
+   "t": "外来で診る成人市中肺炎（CAP）・誤嚥性肺炎の最新治療ガイド",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/28/100459": {
+   "t": "若年性脳梗塞患者における非動脈硬化性原因検索の検査まとめ",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/25/153035": {
+   "t": "てんかん重積状態に対するベンゾジアゼピン治療：若手医師のための実践ガイド",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/24/025342": {
+   "t": "眼窩先端症候群 (Orbital Apex Syndrome)",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/23/192201": {
+   "t": "悪性腫瘍関連脳梗塞（トルーソー症候群）に対する抗凝固療法の選択",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/21/082722": {
+   "t": "DOAC内服中急性期頭蓋内出血に対するオンデキサの適応と使用法",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/21/033400": {
+   "t": "胃管（経鼻胃管）と胃瘻の比較：臨床選択ガイド",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/20/195833": {
+   "t": "経腸栄養ガイド",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/19/193714": {
+   "t": "高齢者の身体障害認定と自立支援：医師が知っておくべき制度と実務ポイント",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/19/193255": {
+   "t": "心房細動治療における過去20年間の変遷",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/19/044656": {
+   "t": "臨床栄養療法の基礎と実践：経腸・静脈栄養から合併症予防まで",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/18/222320": {
+   "t": "日本の死因、この20年の変化：データで読み解く健康トレンド",
+   "a": "general",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/18/191139": {
+   "t": "鉄欠乏性貧血：その原因、症状、診断、治療、そして予防まで",
+   "a": "both",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/18/190149": {
+   "t": "肺癌治療におけるこの20年の変遷：診断から個別化医療、そして未来へ",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/18/034039": {
+   "t": "日本における糖尿病治療の20年間の変遷",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/17/090122": {
+   "t": "視神経脊髄炎スペクトラム障害（NMOSD）診療の進歩：過去20年の治療の変遷レビュー",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/17/070332": {
+   "t": "多発性硬化症治療の進歩：過去20年を振り返る",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/17/062255": {
+   "t": "重症筋無力症治療の最近20年間の進歩",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/16/183653": {
+   "t": "てんかん治療アップデート：最近20年間の進歩と日常診療への応用",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/16/174726": {
+   "t": "アルツハイマー型認知症治療の進歩：過去20年を振り返る",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/13/185234": {
+   "t": "薬剤の適正使用:副作用と相互作用に注意する",
+   "a": "professional",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/13/090718": {
+   "t": "医療現場で求められるコミュニケーション力向上法",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/13/063557": {
+   "t": "感染症の早期診断と抗菌薬の選び方",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/13/051548": {
+   "t": "見逃すと危険！PRES（可逆性後頭葉白質脳症）の正しい知識",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/12/163817": {
+   "t": "初期診療で重要な問診と身体診察のテクニック",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/11/091936": {
+   "t": "自閉症スペクトラム：最新知見と支援の全貌",
+   "a": "general",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/09/083037": {
+   "t": "更年期障害：最新の知見と治療戦略",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/08/074642": {
+   "t": "ラクナ梗塞に心房細動併存！抗血栓療法の最適戦略と最新エビデンス",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/07/154752": {
+   "t": "京阪京津線：日本の急勾配・急カーブ鉄道の真実",
+   "a": "general",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/07/113443": {
+   "t": "心原性脳塞栓症：抗凝固薬はいつから始めるのが良いの？～最新情報と知っておくべきこと～",
+   "a": "general",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/07/074933": {
+   "t": "肥満症治療薬最前線：ゼップバウンド登場でどう変わる？",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/06/151229": {
+   "t": "低ナトリウム血症の臨床鑑別アプローチ",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/05/233646": {
+   "t": "高齢者によく見られる皮膚のかゆみ（加齢性掻痒症）とは",
+   "a": "general",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/05/192836": {
+   "t": "成人便秘治療薬の種類と効果的な使い分け",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/04/231603": {
+   "t": "中高生のスマホ依存（ゲーム依存・SNS依存）について",
+   "a": "general",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/04/220750": {
+   "t": "一般医のための抗うつ薬の使い分けガイド",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/03/022409": {
+   "t": "若年性パーキンソン病女性における妊娠・出産・授乳管理",
+   "a": "professional",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/05/01/071228": {
+   "t": "【専門医が徹底解説】てんかんと運転免許──自動車・船舶・航空まで丸わかりガイド",
+   "a": "both",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/30/143722": {
+   "t": "医局の縦社会における敬語と非言語マナーの重要性",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/29/005424": {
+   "t": "フォルクマン拘縮とは",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/26/092856": {
+   "t": "日本各地で異なる「処方日数」と「頓用回数」制限 – 日常診療で押さえるポイント",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/26/080425": {
+   "t": "脳循環代謝改善薬のエビデンスと現在の評価",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/25/194043": {
+   "t": "アロチノロール生産中止による本態性振戦治療への影響と代替薬の現状",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/24/192218": {
+   "t": "ADA「糖尿病標準治療 2025」 ― 非専門医でも知っておくべきアップデート",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/24/174649": {
+   "t": "標準治療を揺さぶる2025年糖尿病治療の注目論文",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/24/160348": {
+   "t": "2025年に標準治療を揺さぶる脳神経内科領域の注目論文TOP4【最新エビデンス解説】",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/24/120904": {
+   "t": "研修医が押さえておきたい紹介状（診療情報提供書）完全ガイド",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/24/113845": {
+   "t": "【医師必読】自己診療・自家診療の保険請求ルールと正しい対応法 - 監査リスクを避けるための完全ガイド",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/24/022132": {
+   "t": "身内に診断書を発行しても大丈夫？法的・倫理的観点と実務対応",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/23/173446": {
+   "t": "ブリバラセタム（Brivaracetam）とは？最新の抗てんかん薬の概要",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/23/085755": {
+   "t": "抗てんかん薬レベチラセタム：作用機序、適応症、有効性と安全性、最新知見",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/23/061954": {
+   "t": "機能性神経障害（FND）vs. 器質疾患：診察手技の完全ガイド",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/22/194948": {
+   "t": "高度好酸球増多症（50%以上）の鑑別診断ガイド",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/22/190336": {
+   "t": "選定療養費制度：2022年改正がもたらした変化とその影響",
+   "a": "both",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/21/180320": {
+   "t": "ポリニューロパチーの鑑別診断と必要な採血検査",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/20/091815": {
+   "t": "世界の虫歯予防・治療の最新動向と日本との比較",
+   "a": "general",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/19/021236": {
+   "t": "結節性硬化症（Tuberous Sclerosis Complex: TSC）総説 – 診断から治療・経過観察まで",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/18/184114": {
+   "t": "病院管理者・薬剤師のための電子処方箋導入ガイド",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/18/180713": {
+   "t": "進行性多巣性白質脳症（PML）",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/18/025435": {
+   "t": "最先端のiPS細胞治療がパーキンソン病の未来をどう変えるのか",
+   "a": "general",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/17/191100": {
+   "t": "2022〜2025年のてんかん領域: 最新研究動向とトレンド",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/17/110626": {
+   "t": "10分でまとめる症例報告プレゼン資料作成のポイント",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/17/100928": {
+   "t": "生活習慣病予防の健康行動介入・デジタル介入の有効性",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/16/024412": {
+   "t": "SOD1変異ALSに対するトフェルセン（Qalsody®）：最新治療の包括的解説",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/15/185939": {
+   "t": "ギラン・バレー症候群：IVIG治療反応不良例に対する追加治療の最新エビデンス",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/15/153107": {
+   "t": "スボレキサント・レンボレキサント・ラメルテオンの比較と臨床応用",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/15/122215": {
+   "t": "内科医のためのARB処方ガイド：製剤ごとの特徴と臨床での使い分け",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/15/111038": {
+   "t": "日本国内で使用されるカルシウム拮抗薬（CCB）の特徴と実臨床での使い分け",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/14/175142": {
+   "t": "Evidence-based健康長寿戦略：高齢になっても元気でいるためにできること",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/12/121241": {
+   "t": "パーキンソン病における流涎（よだれ）：発生メカニズムから治療まで",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/12/102016": {
+   "t": "医療従事者のSNS活用 実態と病院ガイドラインの課題【調査レポート】",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/11/190147": {
+   "t": "脳表ヘモジデリン沈着症 (Superficial Siderosis of the CNS): 最新の知見と臨床的アプローチ",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/11/042914": {
+   "t": "脳神経内科外来における検査オーダーのためのレセプト病名ガイド：適切な保険請求のために",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/10/223329": {
+   "t": "小脳梗塞の予後： 「良好」という通説を超えて - 脳神経内科医のための文献的考察",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/10/154917": {
+   "t": "頭蓋内椎骨動脈解離（ICVAD）：包括的レビュー",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/10/154543": {
+   "t": "敗血症診療の最前線：J-SSCG 2024ガイドラインの重要ポイントと臨床での実践",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/10/072817": {
+   "t": "Bow Hunter症候群（回旋性椎骨動脈圧迫症候群）の包括的解説(Genspark)",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/10/072712": {
+   "t": "回旋性椎骨動脈圧迫症候群（Bow Hunter症候群）の包括的レビュー(ChatGPT)",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/09/140329": {
+   "t": "Wallenberg症候群（延髄外側症候群）の総合レビュー",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/09/032822": {
+   "t": "百日咳（Bordetella pertussis）の最新知見：疫学から治療まで",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/09/000818": {
+   "t": "原発巣不明の転移性脳腫瘍：診断と治療の最新知見",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/08/091038": {
+   "t": "一時雷鳴様頭痛（Thunderclap Headache, TCH）概要",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/08/090952": {
+   "t": "可逆性脳血管攣縮症候群（RCVS）: 診断・治療の概要と最新知見",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/07/235505": {
+   "t": "腕神経引き抜き損傷の電気生理検査：神経診断へのアプローチ",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/06/195509": {
+   "t": "片頭痛の治療：標準治療から最新治療、将来の展望まで",
+   "a": "professional",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/05/225829": {
+   "t": "試験対策：2023〜2025年注目の最新治療法",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/05/203920": {
+   "t": "医療従事者のバーンアウト：最新エビデンスに基づく予防と対策",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/05/203451": {
+   "t": "精密医療（Precision Medicine）の最前線：がんゲノム医療から次世代医療へ",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/05/203418": {
+   "t": "Long COVID最新エビデンスと管理戦略：臨床医のための実践ガイド",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/05/045433": {
+   "t": "自己免疫性ノドパシー: 疾患概念から診断・治療まで（Gensparkバージョン）",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/05/044959": {
+   "t": "CIDPの病理所見に関する包括的調査（Gesnparkバージョン）",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/05/044633": {
+   "t": "重症筋無力症に対する抗体薬：最新の治療オプションと臨床的意義（Gensparkバージョン）",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/04/221217": {
+   "t": "自己免疫性ノドパシーの総合レポート",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/04/220554": {
+   "t": "慢性炎症性脱髄性多発ニューロパチー（CIDP）の病理所見",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/04/182140": {
+   "t": "FcRn阻害薬のCIDPへの臨床応用",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/03/030748": {
+   "t": "アテローム血栓性脳梗塞・ラクナ梗塞の最新治療戦略",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/02/024955": {
+   "t": "HELT-E2S2スコアとは何か：構成からESUSにおけるAF予測まで",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/04/02/011059": {
+   "t": "成人肥満症の治療：日本基準にもとづく最新の知見",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/30/190906": {
+   "t": "【男性のための】見過ごせない紫外線リスク：日焼け対策の重要性と実践ガイド",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/30/184145": {
+   "t": "脳神経内科で使う漢方薬｜抑肝散・釣藤散・葛根湯ほか実臨床での適応と使い分け",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/30/171621": {
+   "t": "脳神経内科クリニック開業に向けた調査レポート",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/29/230420": {
+   "t": "特定保健用食品（トクホ）・機能性表示食品・栄養機能食品の違いを徹底解説 ～患者さんへの適切な情報提供のために～",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/29/070631": {
+   "t": "聞こえの問題、放置しないで！難聴・認知症・補聴器の関係性を多角的に解説【ご本人・ご家族・医療従事者向け】",
+   "a": "both",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/28/005817": {
+   "t": "帯状疱疹と髄液細胞数増加：脳神経内科医が診る神経への波及と介入のジレンマ",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/27/212914": {
+   "t": "ランバート・イートン筋無力症候群（LEMS）の最新診断と治療",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/27/193455": {
+   "t": "脳神経内科医・医療スタッフ必見！NSTがもたらす栄養管理の最前線",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/27/175446": {
+   "t": "すべての患者さんに安心を届けるために：医療現場におけるLGBTQ+への配慮",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/26/222516": {
+   "t": "成人焦点てんかんにおける側方徴候：文献レビュー",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/26/101913": {
+   "t": "春の風物詩「黄砂」その正体と健康影響",
+   "a": "both",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/26/044508": {
+   "t": "医療従事者とマインドフルネス：ストレス軽減からケアの質向上まで",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/26/020412": {
+   "t": "高感受性（HSP）と医療現場：繊細な気質を持つ医療者・患者への理解と対応",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/24/201723": {
+   "t": "心因性から機能性神経障害へ",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/24/104016": {
+   "t": "慢性期・終末期医療におけるDNARの課題と対応",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/24/040826": {
+   "t": "認知症予防に効果的な生活習慣",
+   "a": "both",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/22/193406": {
+   "t": "最新事例に見る中国の診療現場における先進AI活用の実態",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/22/060534": {
+   "t": "花粉症と風邪の鑑別ガイド",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/22/011327": {
+   "t": "不眠症：現代社会における包括的な理解と対策",
+   "a": "professional",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/21/073718": {
+   "t": "2025年度の新薬トレンドと長期処方解禁の展望",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/20/044707": {
+   "t": "年度末の異動シーズンに知っておきたい適応障害",
+   "a": "professional",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/19/141457": {
+   "t": "むずむず脚症候群（Restless Legs Syndrome, RLS）に関する包括的レビュー",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/19/133206": {
+   "t": "REM睡眠行動異常症（RBD)の包括的解説",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/19/071438": {
+   "t": "認知症と心房細動の関連性：最新知見と臨床的意義",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/18/200958": {
+   "t": "肥満症の最新治療法と展望：GLP-1受容体作動薬を中心に",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/18/074322": {
+   "t": "高齢者に発症するアステリクシスを伴う一過性ミオクローヌス状態（TMA）：知っておくべき診断と治療",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/18/064956": {
+   "t": "お隣の国、【2025年最新】韓国認知症学会による認知症薬物療法ガイドライン",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/18/045559": {
+   "t": "医療チームにおける心理的安全性の重要性",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/17/074712": {
+   "t": "プロバイオティクスの科学的効果：免疫力を高める仕組みとエビデンス",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/17/041727": {
+   "t": "『危険な常識！？科学が暴く「3秒ルール」の真実とペットボトル飲み残しの衝撃的雑菌リスク』",
+   "a": "general",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/17/031611": {
+   "t": "人生会議（ACP）総合ガイド：意義と進め方",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/16/133638": {
+   "t": "高血圧治療の第一選択薬と併用療法：JSH2019ガイドラインに基づく実践アプローチ",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/16/122952": {
+   "t": "集中治療脳波モニタリング（Critical Care EEG）の臨床応用と有用性",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/16/095610": {
+   "t": "脂肪肝（NAFLDおよびAFLD）の最新医学知識：診断から治療まで",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/16/060109": {
+   "t": "風邪（感冒）完全ガイド：原因・症状・治療・予防法",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/16/054037": {
+   "t": "糖尿病治療ガイドライン比較：各国の第一選択薬と最新エビデンス",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/15/071546": {
+   "t": "科学的根拠に基づくダイエット方法の最新エビデンス",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/14/140026": {
+   "t": "オーラルフレイルの完全ガイド：原因・症状・予防法",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/14/104755": {
+   "t": "認知症患者のせん妄：最新の治療法と効果的な対策",
+   "a": "both",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/14/092651": {
+   "t": "日本におけるオンライン診療（脳神経内科）の開業可否に関する解説",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/14/085842": {
+   "t": "ジストニア治療の最新動向",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/13/224542": {
+   "t": "食欲調節に関わるホルモンと中枢神経系",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/13/173554": {
+   "t": "快楽的空腹とダイエット戦略",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/13/042551": {
+   "t": "アルツハイマー型認知症に対する抗体薬：最新動向と展望",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/11/172855": {
+   "t": "Issacs症候群（ニューロミオトニア）の概要",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/11/004408": {
+   "t": "AI問診！？",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/10/101258": {
+   "t": "AIを活用した文献検索ツールの比較調査",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/10/074718": {
+   "t": "パーキンソン病・神経難病患者のオンライン診療の現状と課題",
+   "a": "professional",
+   "basis": "ブログのカテゴリー"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/10/020407": {
+   "t": "指先採血にさようなら！　糖尿病の血糖管理の進歩",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/09/233100": {
+   "t": "糖尿病治療の新時代：GLP-1受容体作動薬とSGLT2阻害薬がもたらす多面的ベネフィット",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/08/203558": {
+   "t": "「医師も笑顔で帰りたい」：医療崩壊を防ぐ働き方改革の成功事例",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/08/144501": {
+   "t": "神経疾患を防ぐ鍵：知っておくべきビタミンB12の真実",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/07/185303": {
+   "t": "グレープフルーツが薬を変える!? 知っておきたい柑橘類と薬の危険な関係",
+   "a": "general",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/07/134606": {
+   "t": "心臓も腎臓も守る驚異の薬剤：糖尿病治療薬SGLT2阻害薬の隠された可能性を徹底解説",
+   "a": "professional",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/07/064348": {
+   "t": "日本における抗てんかん薬の最新承認状況と発売予定",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/07/063226": {
+   "t": "バイキングを使用した針筋電図検査：ALSとミオパチー診断の詳細解説",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/07/061045": {
+   "t": "成人HHV-6脳症に対する治療の最新動向――ホスカルネットとガンシクロビルの比較分析",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/07/044435": {
+   "t": "NSAIDsによる腎障害のリスク",
+   "a": "professional",
+   "basis": "題名と内容"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/07/042053": {
+   "t": "抗てんかん薬と授乳",
+   "a": "both",
+   "basis": "本文の記述"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2025/03/07/040233": {
+   "t": "高齢者の脳梗塞における抗血栓薬選択と出血リスク管理",
+   "a": "professional",
+   "basis": "題名と内容"
+  }
+ }
+}

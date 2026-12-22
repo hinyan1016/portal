@@ -65,8 +65,9 @@ def run():
                 report.append({'guide_viewport':width, 'horizontal_overflow':False})
             page.goto(base + '?q=もの忘れ#library', wait_until='networkidle')
             expect(page.locator('#result-status')).to_contain_text('4テーマ（7コンテンツ）')
-            expect(page.locator('.content-card')).to_have_count(4)
-            assert page.locator('.format-link').count() == 7
+            # 一致した4件の後ろに、見出しで分けた「関連する資料」が続く。
+            expect(page.locator('.content-card:not(.related-heading ~ .content-card)')).to_have_count(4)
+            assert page.locator('.content-card:not(.related-heading ~ .content-card) .format-link').count() == 7
             page.screenshot(path=str(OUT / 'search-mobile.png'), full_page=True)
             page.goto(base + '?series=body-mysteries#library', wait_until='networkidle')
             expect(page.locator('.series-start')).to_have_attribute('href', 'https://blog.ichisouzo-lab.com/entry/2026/04/01/230038')

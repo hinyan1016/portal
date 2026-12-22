@@ -39,7 +39,7 @@ python -m http.server 4189 --bind 127.0.0.1
 ## 機能・データの扱い
 
 - 対象読者は公開記事のカテゴリー・明示的な対象者表記、資料の対象者・タグで判定。資料に表示がない場合は、同じ公開記事の読者区分を継承する。未分類は「読者区分なし」とし、一般向け/医療従事者向けの絞り込みに混ぜない。
-- `refresh_catalog.py --complete-audience` は未分類記事の公開ヘッダーを追加確認する任意の補完処理。通常の日次更新は補完済みの区分と根拠を保持する。明示されていない読者区分を推測しない。
+- `refresh_catalog.py --complete-audience` は未分類記事の公開ヘッダーを追加確認する任意の補完処理。通常の日次更新は補完済みの区分と根拠を保持する。明示されていない読者区分を自動で推測しない。明記のない記事は、仕分けの一覧 `scripts/audience_reviewed.json` で決める（2026-12-22）。
 - 検索はタイトル・タグのAND検索。全角/半角・英字大小文字に加え、「もの忘れ／物忘れ」などの表記ゆれと一部の薬剤略語を対応させる。本文全文はブログ側の検索へ案内。
 - 「すべて」では同じ公開記事に紐づく記事・動画・図解・スライドを1テーマにまとめる。各形式のリンクと保存先は元のURLを維持し、形式を絞ると個別表示する。タイトルが似ているだけのコンテンツは結合しない。
 - 「おすすめ順」は媒体と読者を組み合わせた並び。個人情報による推薦ではない。番号を確認できたシリーズは第1回からの順で表示し、次の連続する回へのリンクを設ける。
@@ -199,3 +199,10 @@ python tests/browser_home_discovery.py --shots tests/browser-artifacts/home-disc
 - 脳卒中・てんかん・めまい・手足のしびれのページ先頭に「すぐに119番へ」を表示する。文言は `hub.py` の `EMERGENCY`、根拠との対応表は `docs/home-stage1-20261222/DELIVERY.md`。
 - 人気記事は、アクセス上位30件から医学記事だけを順位どおりに5件載せる（`hub.popular_articles`）。
 - 計測タグは `scripts/stage_site.py` が公開用ファイルにだけ入れる。検索語は送らない。計測のコードを変えたら、`python scripts/stage_site.py` の後に `python tests/browser_analytics.py` を通す。
+
+### 2026-12-22　話し言葉の検索・読者区分の仕分け・結果の位置
+
+- 話し言葉から案内と資料を選ぶ表は `assets/search-guides.js`。上の行から調べ、最初に合った1行だけを使う。`terms` には公開記事の題名に実際にある言葉だけを書く。症状と病名を同義語にしない。
+- 119番の文言を変えるときは、`docs/home-stage2-20261222/DELIVERY.md` の対応表と原典を照合する。
+- 読者区分の仕分けは `scripts/audience_reviewed.json`。`refresh_catalog.py` が6時間ごとの更新で反映し、ブログの明記を優先する。
+- 検索中は選択肢をたたむ（`#library.is-searching`）。検索まわりを変えたら、`python scripts/stage_site.py` の後に `python tests/browser_search.py` を通す。

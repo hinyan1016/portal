@@ -112,7 +112,7 @@
 
   function render() {
     var q = input.value.replace(/^\s+|\s+$/g, '');
-    var hits, i, li, a, kind, note;
+    var hits, i, li, a, kind, note, guide;
     if (!q) { close(); return; }
     if (!rows) { load(render); return; }
     hits = find(q);
@@ -138,11 +138,19 @@
       li.appendChild(a);
       list.appendChild(li);
     }
+    guide = window.IchisouzoGuides && window.IchisouzoGuides.find(q);
+    if (guide && guide.urgent) {
+      note = doc.createElement('li');
+      note.className = 'tr-sg-note tr-sg-urgent';
+      note.setAttribute('role', 'presentation');
+      note.textContent = guide.urgent.text;
+      list.insertBefore(note, list.firstChild);
+    }
     if (!hits.length) {
       note = doc.createElement('li');
       note.className = 'tr-sg-note';
       note.setAttribute('role', 'presentation');
-      note.textContent = '題名に一致する資料は見つかりませんでした。';
+      note.textContent = guide && guide.terms.length ? '関連する資料があります。下の「すべての資料から探す」で表示します。' : '題名に一致する資料は見つかりませんでした。';
       list.appendChild(note);
     }
     li = doc.createElement('li');

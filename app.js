@@ -30,6 +30,10 @@
     '医療とAI': /(^|[^a-z])ai(?![a-z])|人工知能|chatgpt|gemini|claude|生成ai|llm|機械学習/
   };
   var state = { q: '', audience: 'all', kind: 'all', topic: '', sort: 'recommended', series: '' };
+  // 検索・絞り込みの結果を見るときは、選択肢の列をたたんで1件目を近くに出す（2026-12-22）。
+  var compact = false;
+  var segmenter = typeof Intl !== 'undefined' && typeof Intl.Segmenter === 'function' ? new Intl.Segmenter('ja', { granularity: 'word' }) : null;
+  var relatedLimit = 6;
   var storageOK = true;
   var saved = readStore('ichisouzo-saved'), recent = readStore('ichisouzo-recent'), collectionView = 'saved';
   var bookmark = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4Z"/></svg>';
@@ -135,6 +139,7 @@
     state.sort = ['newest', 'title'].indexOf(params.get('sort')) >= 0 ? params.get('sort') : 'recommended';
     state.series = Object.prototype.hasOwnProperty.call(seriesLabels, params.get('series')) ? params.get('series') : '';
     $('site-search').value = state.q; $('hero-q').value = state.q; $('sort-order').value = state.sort;
+    compact = !!(state.q || state.series || state.topic || state.kind !== 'all');
   }
   function updateURL(push) {
     var url = new URL(location.href);
@@ -211,13 +216,42 @@
     document.querySelectorAll('#home-panel-new .medical-news-card[data-home-url]').forEach(function (entry) { urls[entry.dataset.homeUrl] = true; });
     return urls;
   }
-  function results() {
-    omittedTopics = [];
-    var terms = normalized(state.q).split(' ').filter(Boolean);
-    var candidates = catalog.filter(function (item) {
+  function queryTerms() { return normalized(state.q).split(' ').filter(Boolean); }
+  function candidateItems() {
+    return catalog.filter(function (item) {
       var reader = effectiveAudience(item), episode = state.series && seriesFor(item);
       return (state.audience === 'all' || reader === state.audience || reader === 'both') && (state.kind === 'all' || item.k === state.kind) && (!state.series || episode && episode.id === state.series);
     });
+  }
+  function readerOf(entry) { return entry.members ? entry.a : effectiveAudience(entry); }
+  function titleHas(entry, term) {
+    return (entry.members || [entry]).some(function (member) { return matchesTerm(member.searchTitle, term); });
+  }
+  // 「頭痛の薬」のような言い方を語に分ける。そのままでは0件のときだけ使う。
+  function looseTerms() {
+    if (!segmenter) return [];
+    var whole = normalized(state.q), stop = /^(です|ます|でき|する|した|して|いる|ある|なる|なに|どう|どんな|どの|どれ|こと|もの|とき|ため|から|まで|について|とは|なら|ない|たい|ください|教え|知り|方法|場合)$/;
+    var words = Array.from(segmenter.segment(whole)).filter(function (part) { return part.isWordLike; }).map(function (part) { return part.segment; }).filter(function (word, index, all) {
+      return all.indexOf(word) === index && !stop.test(word) && (word.length > 1 || /[一-龯a-z0-9]/.test(word));
+    });
+    return words.length > 1 ? words.slice(0, 6) : [];
+  }
+  // 話し言葉に対応する関連資料。題名に関連語があるものだけを、一般向けから順に並べる。
+  function relatedResults(list) {
+    var guide = window.IchisouzoGuides && window.IchisouzoGuides.find(state.q);
+    if (!guide || !guide.terms.length || state.series || list.length >= relatedLimit) return [];
+    var seen = Object.create(null), terms = guide.terms.map(normalized), order = { general: 0, both: 0, unspecified: 1, professional: 2 };
+    list.forEach(function (entry) { seen[entry.key || entry.u] = true; });
+    var items = candidateItems(), entries = state.kind === 'all' ? grouped(items) : items;
+    return entries.map(function (entry) {
+      return { entry: entry, rank: seen[entry.key || entry.u] || state.topic && !topicRules[state.topic].test(entry.text) ? -1 : terms.findIndex(function (term) { return titleHas(entry, term); }) };
+    }).filter(function (row) { return row.rank >= 0; }).sort(function (a, b) {
+      return order[readerOf(a.entry)] - order[readerOf(b.entry)] || a.rank - b.rank || b.entry.d.localeCompare(a.entry.d) || a.entry.t.localeCompare(b.entry.t, 'ja');
+    }).map(function (row) { return row.entry; });
+  }
+  function results(terms) {
+    omittedTopics = [];
+    var candidates = candidateItems();
     var list = (state.kind === 'all' ? grouped(candidates) : candidates).filter(function (item) {
       var text = state.kind === 'all' ? item.text : searchByGroup[item.group || item.u] || item.text;
       return (!state.topic || topicRules[state.topic].test(text)) && terms.every(function (term) { return matchesTerm(text, term); });
@@ -348,34 +382,60 @@
     }
   }
   function renderGuideResults() {
-    var panel = $('guide-results'), query = normalized(state.q);
-    var topics = new Map([['頭痛', 'headache'], ['認知症', 'dementia'], ['物忘れ', 'dementia'], ['hit-6', 'hit6']]);
-    var topic = topics.get(query);
+    var panel = $('guide-results'), found = window.IchisouzoGuides && window.IchisouzoGuides.find(state.q);
+    var topic = normalized(state.q) === 'hit-6' ? 'hit6' : found && found.guide;
+    // 119番の目安は、医療従事者向けに絞ったとき以外は形式や並び順に関係なく出す。
+    var alertBox = $('search-emergency'), notice = found && state.audience !== 'professional' && !state.series ? found.urgent : null;
+    alertBox.hidden = !notice;
+    if (notice) {
+      alertBox.querySelector('span').textContent = notice.text;
+      if (notice.href) alertBox.querySelector('a').setAttribute('href', notice.href);
+    }
     var show = !!topic && !state.series && !state.topic && state.sort === 'recommended' &&
       (state.kind === 'all' || (topic === 'hit6' && state.kind === 'ツール')) &&
       (topic !== 'hit6' || state.audience !== 'general');
     panel.hidden = !show;
+    // 案内ページへのリンクが下に出るときは、枠の中のリンクを重ねない。
+    alertBox.querySelector('a').hidden = show || !notice || !notice.href;
     if (!show) return;
     var fragment = { general: '#family', professional: '#clinical', all: '' }[state.audience];
     panel.querySelectorAll('a').forEach(function (link) {
       link.hidden = link.dataset.guide !== topic;
-      if (link.dataset.guide !== 'hit6') link.hash = fragment;
+      // 119番の目安はページの先頭にあるので、そこを飛ばさない。
+      if (link.dataset.guide !== 'hit6') link.hash = /119番/.test(link.textContent) ? '' : fragment;
     });
   }
   function render() {
     updateHomeAudience();
+    $('library').classList.toggle('is-searching', compact);
+    $('library').classList.toggle('has-topic', !!state.topic);
+    $('show-routes').hidden = !compact;
     renderGuideResults();
     [['audience-filters', 'audience'], ['kind-filters', 'kind'], ['topic-filters', 'topic']].forEach(function (pair) {
       $(pair[0]).querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset[pair[1]] === state[pair[1]])); });
     });
     if (!loaded) return;
-    var list = results();
-    $('content-grid').innerHTML = list.slice(0, limit).map(state.kind === 'all' ? topicCard : card).join('');
+    var list = results(queryTerms()), related = relatedResults(list), loose = [];
+    if (!list.length && state.q && !state.series) {
+      // 「頭痛の薬」のように名詞をつないだ言い方は、両方の語を含む資料を関連する資料より先に出す。
+      loose = related.length && !/^[^のがをはにでと\s]+の[^のがをはにでと\s]+$/.test(normalized(state.q)) ? [] : looseTerms();
+      list = loose.length ? results(loose) : [];
+      if (!list.length && !related.length && loose.length) {
+        // 関連する資料もないときは、漢字・カタカナ・英数字の語だけでもう一度探す。
+        loose = loose.filter(function (word) { return /^[一-龯々ァ-ヶーa-z0-9-]+$/.test(word); });
+        list = loose.length ? results(loose) : [];
+      }
+      if (list.length) related = relatedResults(list);
+    }
+    var draw = state.kind === 'all' ? topicCard : card, heading = '<p class="related-heading"><strong>関連する資料</strong><span>検索した言葉に近い内容の資料です。診断を示すものではありません。</span></p>';
+    $('content-grid').innerHTML = list.slice(0, limit).map(draw).join('') + (related.length && limit > list.length ? heading + related.slice(0, limit - list.length).map(draw).join('') : '');
     $('content-grid').setAttribute('aria-busy', 'false');
     // 件数は「新着記事」に回した分も含めた全体を示す。
     var all = list.concat(omittedTopics);
     var unit = state.kind === 'all' ? 'テーマ' : '件', count = state.kind === 'all' ? '（' + all.reduce(function (total, topic) { return total + topic.members.length; }, 0).toLocaleString('ja-JP') + 'コンテンツ）' : '';
-    $('result-status').textContent = all.length.toLocaleString('ja-JP') + unit + count + (state.q ? '「' + state.q + '」' : '') + ' / ' + Math.min(limit, list.length) + unit + 'を表示';
+    $('result-status').textContent = all.length.toLocaleString('ja-JP') + unit + count + (state.q ? '「' + state.q + '」' : '') + (related.length ? '＋関連する資料' + related.length + unit : '') + ' / ' + Math.min(limit, list.length + related.length) + unit + 'を表示';
+    if (!list.length && related.length) $('result-status').textContent = '「' + state.q + '」と書かれた資料はありません。関連する資料 ' + related.length + unit;
+    if (list.length && loose.length) $('result-status').textContent = loose.map(function (word) { return '「' + word + '」'; }).join('') + 'を含む資料 ' + list.length.toLocaleString('ja-JP') + unit + (related.length ? '＋関連する資料' + related.length + unit : '') + ' / ' + Math.min(limit, list.length + related.length) + unit + 'を表示';
     if (omittedTopics.length) {
       // 注記は途中で折り返さないよう、ひとかたまりの要素にする。
       var note = document.createElement('span');
@@ -383,8 +443,13 @@
       note.textContent = '（新着の' + omittedTopics.length + '件は上に掲載）';
       $('result-status').appendChild(note);
     }
-    $('empty-state').hidden = list.length !== 0;
-    $('load-more').hidden = list.length <= limit;
+    $('empty-state').hidden = list.length + related.length !== 0;
+    // 読者で絞ったために0件のときは、絞り込みを外せば見つかる件数を示す。
+    var reader = state.audience, wider = 0;
+    if (!$('empty-state').hidden && reader !== 'all') { state.audience = 'all'; wider = results(queryTerms()).length; state.audience = reader; }
+    $('all-readers').hidden = !wider;
+    $('all-readers').textContent = 'すべての読者で探す（' + wider + unit + '）';
+    $('load-more').hidden = list.length + related.length <= limit;
     $('fulltext-link').href = 'https://blog.ichisouzo-lab.com/search?q=' + encodeURIComponent(state.q || state.topic);
     $('reset-filters').hidden = !state.q && !state.topic && !state.series && state.audience === 'all' && state.kind === 'all';
     bindImages($('content-grid'));
@@ -456,7 +521,7 @@
     var seriesLink = event.target.closest('[data-series-id]');
     if (seriesLink && Object.prototype.hasOwnProperty.call(seriesLabels, seriesLink.dataset.seriesId)) {
       event.preventDefault(); state = { q: '', audience: 'all', kind: 'all', topic: '', sort: 'recommended', series: seriesLink.dataset.seriesId };
-      $('site-search').value = ''; $('sort-order').value = state.sort; change(true); $('library').scrollIntoView({ block: 'start', behavior: 'smooth' });
+      $('site-search').value = ''; $('sort-order').value = state.sort; compact = true; change(true); $('library').scrollIntoView({ block: 'start', behavior: 'smooth' });
     }
     var series = event.target.closest('[data-series]'); if (series) { state = { q: series.dataset.series, audience: 'all', kind: 'all', topic: '', sort: 'recommended', series: '' }; $('site-search').value = state.q; $('sort-order').value = state.sort; change(true); }
     if (event.target.closest('[data-clear-series]')) { state.series = ''; change(true); }
@@ -467,22 +532,24 @@
   if ($('library-audience')) $('library-audience').addEventListener('change', function () { state.audience = this.value; change(true); });
   document.querySelectorAll('[data-home-show-all]').forEach(function (link) { link.addEventListener('click', function (event) { if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return; event.preventDefault(); state.audience = 'all'; change(true); }); });
   $('site-search').addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(function () { state.q = $('site-search').value.slice(0, 200); change(false); }, 160); });
-  $('search-form').addEventListener('submit', function (event) { event.preventDefault(); clearTimeout(timer); state.q = $('site-search').value.slice(0, 200); change(true); $('result-status').scrollIntoView({ block: 'start', behavior: 'smooth' }); });
+  $('search-form').addEventListener('submit', function (event) { event.preventDefault(); clearTimeout(timer); state.q = $('site-search').value.slice(0, 200); compact = !!state.q; change(true); if (window.matchMedia('(pointer: coarse)').matches) $('site-search').blur(); showLibrary(); });
+  $('show-routes').addEventListener('click', function () { compact = false; render(); showLibrary(); $('library').querySelector('.purpose-links a').focus({ preventScroll: true }); });
   // ヒーローの検索窓と症状の候補は、新しい検索として下の一覧に結果を出す。JavaScriptが無い場合は ?q= のリンクとして働く。
+  function showLibrary() { $('library').scrollIntoView({ block: 'start', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' }); }
   function searchFromHero(query) {
     clearTimeout(timer);
     state = { q: query.slice(0, 200), audience: state.audience, kind: 'all', topic: '', sort: 'recommended', series: '' };
     $('site-search').value = state.q; $('hero-q').value = state.q; $('sort-order').value = state.sort;
-    change(true);
-    var target = $('guide-results').hidden ? $('result-status') : $('guide-results').querySelector('a:not([hidden])');
-    if (target.tagName === 'A') target.focus({ preventScroll: true });
-    target.scrollIntoView({ block: 'center', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+    compact = !!state.q; change(true);
+    if (!$('guide-results').hidden) $('guide-results').querySelector('a:not([hidden])').focus({ preventScroll: true });
+    showLibrary();
   }
   $('hero-search').addEventListener('submit', function (event) { event.preventDefault(); searchFromHero($('hero-q').value.trim()); });
   $('hero-chips').addEventListener('click', function (event) { var chip = event.target.closest('[data-query]'); if (!chip || event.ctrlKey || event.metaKey || event.shiftKey) return; event.preventDefault(); searchFromHero(chip.dataset.query); });
   $('sort-order').addEventListener('change', function () { state.sort = this.value; change(true); });
-  $('reset-filters').addEventListener('click', function () { state = { q: '', audience: 'all', kind: 'all', topic: '', sort: 'recommended', series: '' }; $('site-search').value = ''; $('sort-order').value = 'recommended'; change(true); });
-  $('load-more').addEventListener('click', function () { var old = limit; limit += pageSize; render(); var next = $('content-grid').children[old]; if (next) next.querySelector('a').focus({ preventScroll: true }); });
+  $('all-readers').addEventListener('click', function () { state.audience = 'all'; change(true); showLibrary(); $('result-status').focus({ preventScroll: true }); });
+  $('reset-filters').addEventListener('click', function () { state = { q: '', audience: 'all', kind: 'all', topic: '', sort: 'recommended', series: '' }; $('site-search').value = ''; $('sort-order').value = 'recommended'; compact = false; change(true); });
+  $('load-more').addEventListener('click', function () { var old = limit; limit += pageSize; render(); var next = $('content-grid').querySelectorAll('.content-card')[old]; if (next) next.querySelector('a').focus({ preventScroll: true }); });
   window.addEventListener('popstate', function () { readURL(); limit = pageSize; render(); });
   $('share-search').addEventListener('click', function () { updateURL(false); var url = new URL(location.href); url.hash = 'library'; if (!navigator.clipboard) { toast('アドレスバーのURLをコピーして共有できます'); return; } navigator.clipboard.writeText(url.href).then(function () { toast('検索条件のリンクをコピーしました'); }).catch(function () { toast('アドレスバーのURLをコピーして共有できます'); }); });
   $('open-collection').addEventListener('click', function () { renderCollection(); $('collection-dialog').showModal(); });

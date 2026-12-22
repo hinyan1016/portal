@@ -112,7 +112,10 @@ def topic_page(slug, spec, items, media):
         rows = [x for x in matches if x['k'] == '記事' and x.get('a') in (audience, 'both')]
         subset = [x for x in rows if pattern.match(x['t'])] + [x for x in rows if not pattern.match(x['t'])]
         if audience == 'general':
-            subset.sort(key=lambda x: (not any(word in x['t'] for word in ('とは？','基礎知識','発作を見たら','何科','受診の目安')), x.get('a') == 'both'))
+            # 入門・受診・運転の記事を先に。題名が別のテーマで始まる記事は後ろへ回す。
+            others = tuple(n for n, _ in TOPICS.values() if not pattern.search(n))
+            subset.sort(key=lambda x: (x['t'].startswith(others), not re.match('(?:' + term + ')[^、｜？]{0,2}とは？', x['t']),
+                                       not any(word in x['t'] for word in ('とは？','基礎知識','発作を見たら','何科','受診の目安','運転')), x.get('a') == 'both'))
         entries = ''.join('<li><h3>' + anchor(x, x['t']) + '</h3>' + links(x, media, audience) + '</li>' for x in subset[:3])
         if entries:
             section = 'family' if audience == 'general' else 'clinical'

@@ -41,6 +41,28 @@ def apply_series_metadata(records, metadata, published):
     return applied
 
 
+def apply_reviewed_audiences(records, reviewed):
+    """仕分け一覧（scripts/audience_reviewed.json）の読者区分を記事へ反映する。
+
+    ブログのカテゴリーに基づくものは目録の古い値も直す。題名や内容で決めたものは、
+    読者の明記がない記事だけに使う。一覧から外した記事は「区分なし」へ戻す。
+    """
+    applied = 0
+    for url, record in records.items():
+        if record.get('k') != '記事':
+            continue
+        entry = reviewed.get(url, {})
+        value = entry.get('a') if entry.get('a') in AUDIENCES - {'unspecified'} else None
+        ours = record.get('audience_source') == 'reviewed'
+        if ours and not value:
+            record['a'] = 'unspecified'
+            record.pop('audience_source')
+        elif value and (ours or record.get('a', 'unspecified') == 'unspecified' or entry.get('basis') == 'ブログのカテゴリー'):
+            record['a'], record['audience_source'] = value, 'reviewed'
+            applied += 1
+    return applied
+
+
 def clean_text(value):
     """二重エスケープされた公開見出しも、検索できる通常の文字へ戻す。"""
     value = str(value or '')
@@ -379,6 +401,10 @@ def main():
     if args.corpus:
         for record in corpus_records(json.loads(args.corpus.read_text(encoding='utf-8')), published):
             records[record['u']] = merge_record(records.get(record['u'], {}), record)
+    reviewed_path = ROOT / 'scripts' / 'audience_reviewed.json'
+    reviewed = json.loads(reviewed_path.read_text(encoding='utf-8')).get('articles', {}) if reviewed_path.exists() else {}
+    # RSSで届く最新のカテゴリーを優先するため、公開記事を取り込む前に反映する。
+    reviewed_applied = apply_reviewed_audiences(records, reviewed)
     parser = ToolParser()
     parser.feed(tool_html)
     if not fresh or not parser.items:
@@ -428,6 +454,7 @@ def main():
     (ROOT / 'catalog-meta.json').write_text(json.dumps(meta, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print(f'Updated {len(ordered)} public records; {len(published)} sitemap URLs checked')
     print(f'Audience counts: before={dict(before)}, after={dict(after)}, source article inherited={inherited}')
+    print(f'Reviewed article audiences applied={reviewed_applied}')
     print(f'Exact public slug associations supplemented={grouped}')
     print(f'Verified public article series applied={series_applied}')
     print(f'Article card images from eyecatch={article_images_applied}')
