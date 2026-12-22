@@ -168,6 +168,7 @@
     "https://tools.ichisouzo-lab.com/handouts/parkinson-non-motor-symptoms/": "2026-10-25"
   },
   "public_videos": [
+    "pFP1HgnFNZM",
     "rzVB2JuLqWE",
     "wmakdow_pqg",
     "Lj4oCNd2_rM",
@@ -283,7 +284,7 @@
     "xXp9DywlVu0"
   ],
   "sitemaps": {
-    "https://blog.ichisouzo-lab.com/sitemap_common.xml": "2026-12-22T18:23:23+09:00",
+    "https://blog.ichisouzo-lab.com/sitemap_common.xml": "2026-12-23T03:51:45+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=10": "2026-12-21T05:54:34+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=9": "2026-12-21T08:47:25+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=8": "2026-12-21T06:23:45+09:00",
@@ -292,7 +293,7 @@
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=5": "2026-12-22T05:42:34+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=4": "2026-12-22T07:45:54+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=3": "2026-12-21T06:50:59+09:00",
-    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=2": "2026-12-22T18:23:23+09:00",
+    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=2": "2026-12-22T21:35:26+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=1": "2026-12-20T21:48:45+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=12": "2026-12-22T06:32:32+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=11": "2026-12-22T17:37:41+09:00",
@@ -304,12 +305,12 @@
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=5": "2026-12-20T21:02:04+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=4": "2026-12-22T15:14:06+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=3": "2026-12-22T07:30:56+09:00",
-    "https://blog.ichisouzo-lab.com/sitemap_page.xml": "2026-12-22T18:23:23+09:00",
+    "https://blog.ichisouzo-lab.com/sitemap_page.xml": "2026-12-23T03:51:45+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=11": "2026-12-21T05:30:06+09:00",
-    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=12": "2026-12-22T15:38:51+09:00"
+    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=12": "2026-12-23T03:51:43+09:00"
   },
   "revisions": {
-    "watermark": "2026-12-22T18:23:23+09:00",
+    "watermark": "2026-12-23T03:51:43+09:00",
     "pending": {
       "https://blog.ichisouzo-lab.com/entry/2025/06/17/085350": "2026-11-30T00:17:22+09:00",
       "https://blog.ichisouzo-lab.com/entry/2025/06/13/175944": "2026-12-17T05:46:32+09:00",
@@ -404,7 +405,6 @@
       "https://blog.ichisouzo-lab.com/entry/2026/10/04/011804": "2026-12-17T06:20:30+09:00",
       "https://blog.ichisouzo-lab.com/entry/2026/08/25/153424": "2026-12-17T06:20:32+09:00",
       "https://blog.ichisouzo-lab.com/entry/2026/05/27/165215": "2026-12-17T06:20:33+09:00",
-      "https://blog.ichisouzo-lab.com/entry/2026/05/20/082251": "2026-12-21T06:50:57+09:00",
       "https://blog.ichisouzo-lab.com/entry/2026/03/05/155538": "2026-12-17T01:13:45+09:00",
       "https://blog.ichisouzo-lab.com/entry/2026/02/16/015132": "2026-12-17T01:46:03+09:00",
       "https://blog.ichisouzo-lab.com/entry/2026/02/10/115631": "2026-12-17T01:13:40+09:00",
@@ -473,7 +473,6 @@
       "https://blog.ichisouzo-lab.com/entry/2025/04/17/191100": "2026-12-19T07:10:20+09:00",
       "https://blog.ichisouzo-lab.com/entry/2026/10/13/030344": "2026-12-21T05:54:29+09:00",
       "https://blog.ichisouzo-lab.com/entry/2026/10/06/082833": "2026-12-21T05:54:32+09:00",
-      "https://blog.ichisouzo-lab.com/entry/2026/10/04/192328": "2026-12-21T05:54:33+09:00",
       "https://blog.ichisouzo-lab.com/entry/2026/02/26/115020": "2026-12-20T12:48:02+09:00",
       "https://blog.ichisouzo-lab.com/entry/2025/11/14/193519": "2026-12-20T12:48:05+09:00",
       "https://blog.ichisouzo-lab.com/entry/2026/12/18/130219": "2026-12-20T07:22:59+09:00",
@@ -481,13 +480,8 @@
       "https://blog.ichisouzo-lab.com/entry/2026/11/24/184443": "2026-12-21T05:30:05+09:00",
       "https://blog.ichisouzo-lab.com/entry/2026/11/16/140738": "2026-12-21T05:30:06+09:00",
       "https://blog.ichisouzo-lab.com/entry/2026/10/27/102445": "2026-12-21T05:30:07+09:00",
-      "https://blog.ichisouzo-lab.com/entry/2026/10/01/035301": "2026-12-21T05:54:34+09:00",
-      "https://blog.ichisouzo-lab.com/entry/2026/08/18/150709": "2026-12-21T06:23:45+09:00",
-      "https://blog.ichisouzo-lab.com/entry/2026/06/10/143353": "2026-12-21T06:23:47+09:00",
-      "https://blog.ichisouzo-lab.com/entry/2026/05/26/041247": "2026-12-21T06:23:50+09:00",
       "https://blog.ichisouzo-lab.com/entry/2026/04/27/212110": "2026-12-21T04:26:31+09:00",
       "https://blog.ichisouzo-lab.com/entry/2026/04/21/224442": "2026-12-20T12:14:10+09:00",
-      "https://blog.ichisouzo-lab.com/entry/2026/02/02/021350": "2026-12-21T06:51:00+09:00",
       "https://blog.ichisouzo-lab.com/entry/2026/04/05/081707": "2026-12-20T21:02:00+09:00",
       "https://blog.ichisouzo-lab.com/entry/2026/03/02/055927": "2026-12-20T21:48:46+09:00",
       "https://blog.ichisouzo-lab.com/entry/2026/03/01/164259": "2026-12-20T21:01:58+09:00",
@@ -504,10 +498,6 @@
       "https://blog.ichisouzo-lab.com/entry/2026/12/02/225729": "2026-12-21T04:26:32+09:00",
       "https://blog.ichisouzo-lab.com/entry/2026/10/22/112537": "2026-12-21T05:30:09+09:00",
       "https://blog.ichisouzo-lab.com/entry/2026/10/13/215843": "2026-12-21T05:54:31+09:00",
-      "https://blog.ichisouzo-lab.com/entry/2026/06/10/124019": "2026-12-21T06:23:48+09:00",
-      "https://blog.ichisouzo-lab.com/entry/2026/06/07/143148": "2026-12-21T06:23:49+09:00",
-      "https://blog.ichisouzo-lab.com/entry/2026/04/28/114130": "2026-12-21T06:50:58+09:00",
-      "https://blog.ichisouzo-lab.com/entry/2026/03/03/182951": "2026-12-21T06:50:59+09:00",
       "https://blog.ichisouzo-lab.com/entry/2025/10/01/091049": "2026-12-21T04:26:28+09:00",
       "https://blog.ichisouzo-lab.com/entry/2025/09/30/090235": "2026-12-21T04:26:30+09:00",
       "https://blog.ichisouzo-lab.com/entry/2025/07/12/165717": "2026-12-21T04:26:31+09:00"
