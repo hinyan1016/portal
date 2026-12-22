@@ -10,6 +10,16 @@
     "updated_at": "2026-12-22T13:21:23+09:00"
   },
   {
+    "id": "venipuncture-pain-numbness-figures-20261222",
+    "date": "2026-12-22",
+    "updated_at": "2026-12-22T12:01:15+09:00",
+    "title": "採血後の痛みやしびれ：原因・対処法・予防策",
+    "summary": "記事全体のインフォグラフィックと図版3点（右肘窩部の解剖とYamadaら128例の個体差グラフ、針の直接接触と血腫圧迫の断面模式図、初期対応・検査時期と国内外大規模調査の回復データ図表）を全面刷新しました。肘窩の第一選択部位や回復期間の分布をより分かりやすく整理しています。",
+    "url": "https://blog.ichisouzo-lab.com/entry/2025/04/14/071701",
+    "public_verified": true,
+    "evidence": "2026-12-22 公開記事 https://blog.ichisouzo-lab.com/entry/2025/04/14/071701（Entry ID 6802418398344352531）の4画像URLを差し替えPUT（公開日 2025-04-14T07:17:01+09:00・URL・4カテゴリー・本文分量100%保持）。Playwright PC 1280px・モバイル 390px で新画像4/4のロード・横はみ出し0px・目次欠落0件を確認。拡大ページ https://tools.ichisouzo-lab.com/infographics/venipuncture-pain-numbness-reference-repair-20261117/ も medical-ddx-tools commit 6927a251（SW v770・infographic.png 617,595 bytes）で更新・配信確認済み。記録は medical-content/blog/reference-repair/20261004/articles/venipuncture-pain-numbness/v2_20261222/publish/publication-receipt.json。"
+  },
+  {
     "id": "young-onset-stroke-new-20261219",
     "date": "2026-12-19",
     "updated_at": "2026-12-19T03:48:56+09:00",
