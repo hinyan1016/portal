@@ -100,7 +100,10 @@ def test_write_real_feed_meets_size_counts_and_privacy(tmp_path):
     assert data['v'] == 1 and data['base'] == 'https://ichisouzo-lab.com/'
     for tab in ('all', 'doctor', 'general', 'media', 'ai'):
         assert len(data['feeds'][tab]) >= 8
-    assert len(data['showcase']) == 4
+    # 画面では新着8件と重ならない4件を選ぶので、候補は12件渡す
+    assert len(data['showcase']) == 12
+    latest = {e['id'] for e in data['feeds']['all'][:8]}
+    assert len([e for e in data['showcase'] if e['id'] not in latest]) >= 4
     assert data['stats']['articles'] >= 1300
     assert data['stats']['videos'] >= 200
     assert data['stats']['slides'] >= 200

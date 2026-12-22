@@ -501,3 +501,236 @@
   .ich-topic-panel { width:calc(100% - 20px); padding:10px; }
   .ich-topic-panel .ich-topic-link,.ich-topic-panel button { min-height:40px; }
 }
+
+/* === ichisouzo-home-v3-stage6-20261222: 読み込み中のずれ、スマホ冒頭、動画・スライド欄、病名の改行 ===
+   戻すときはこのブロックだけを消す。対象はブログトップ（.page-index）だけで、記事ページは変えない。 */
+
+/* 1. 右の欄は、記事の横（スマホでは記事の下）へ移すスクリプトが動くまで出さない。
+      先に出すと記事を押し下げ、移動のときに画面全体が跳ねる。スクリプトが使えない環境では従来どおり出す。 */
+@media (scripting: enabled) {
+  .page-index #top-editarea > #ich-home-sidebar {
+    display: none !important;
+  }
+}
+/* 後から入る切り替えボタンと公開実績の高さを、先に確保する */
+.page-index #ich-latest-header .ich-filter-chips {
+  min-height: 36px;
+}
+@media (min-width: 701px) {
+  .page-index .ich-trust-profile {
+    min-height: 53px;
+    align-content: center;
+  }
+}
+
+/* 2. すぐ上に同じ行き先の大きなボタンがあるので、監修者欄の「総合ホームへ」は出さない */
+.page-index .ich-trust-bar .ich-portal-chip {
+  display: none !important;
+}
+
+/* 3. 病名を語の途中で改行しない。件数は病名の下に置く */
+.page-index .ich-cat-card {
+  display: grid !important;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 1px 8px !important;
+  align-content: center;
+  min-height: 48px !important;
+  padding: 6px 8px !important;
+}
+.page-index .ich-cat-dot {
+  grid-row: 1 / span 2;
+  align-self: center;
+}
+.page-index .ich-cat-label {
+  align-self: end;
+  font-size: 13px;
+  line-height: 1.35;
+  white-space: nowrap;
+  overflow-wrap: normal;
+}
+.page-index .ich-cat-label:nth-last-child(2) {
+  grid-row: 1 / span 2;
+  align-self: center;
+}
+.page-index .ich-cat-count {
+  justify-self: start;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #52697a;
+  font-weight: 600;
+}
+.page-index .ich-cat-count::after {
+  content: "件";
+}
+.page-index .ich-cat-arrow {
+  display: none !important;
+}
+
+/* 題名や説明を文節で改行する（対応していないブラウザーでは従来の改行） */
+.page-index .archive-entry .entry-title a,
+.page-index .ich-sc-title a,
+.page-index .ich-must-item strong,
+.page-index .ich-must-sub,
+.page-index .ich-pop-list a {
+  word-break: auto-phrase;
+}
+
+/* 4. 読者登録カードの公開実績（スマホ） */
+.ich-follow-card {
+  flex-wrap: wrap;
+}
+.ich-follow-stats {
+  flex: 1 1 100%;
+  order: 3;
+  margin: 0 !important;
+  color: #184e68;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+@media (max-width: 700px) {
+  /* 5. 冒頭を詰めて、新着記事を最初の画面に近づける */
+  .page-index #top-editarea .ich-external-nav {
+    margin-top: 6px;
+    padding: 6px 12px 4px;
+    gap: 0 18px;
+  }
+  .page-index #top-editarea .ich-external-nav a:not(.ich-lab-home-cta) {
+    min-height: 34px;
+  }
+  /* 「診断ツール」は真上のメニューに同じリンクがある */
+  .page-index #top-editarea .ich-external-nav a[href="https://tools.ichisouzo-lab.com/"] {
+    display: none;
+  }
+  .page-index .ich-trust-bar {
+    margin-top: 6px;
+    padding: 6px 12px;
+  }
+  .page-index .ich-trust-profile {
+    flex: 1 1 100%;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 0 8px;
+    min-height: 0;
+    /* 資格の間の「／」だけが残る行をつぶす。文字の大きさは各項目で指定する */
+    font-size: 0;
+    line-height: 0;
+  }
+  .page-index .ich-trust-lead {
+    grid-row: 1;
+    grid-column: 1 / -1;
+    font-size: 13px;
+    line-height: 1.55;
+  }
+  .page-index .ich-trust-cred {
+    display: contents;
+    font-size: 0;
+    line-height: 0;
+  }
+  .page-index .ich-trust-cred .ich-ib {
+    font-size: 12.5px;
+    line-height: 1.55;
+  }
+  .page-index .ich-trust-cred .ich-ib:last-child {
+    grid-row: 2;
+    grid-column: 1 / -1;
+  }
+  .page-index .ich-trust-cred .ich-ib:first-child {
+    grid-row: 3;
+    grid-column: 1;
+  }
+  .page-index .ich-trust-policy {
+    grid-row: 3;
+    grid-column: 2;
+    justify-self: end;
+    line-height: 1.5;
+    white-space: nowrap;
+  }
+  .page-index .ich-trust-bar .ich-trust-stats {
+    display: none;
+  }
+
+  /* 6. 切り替えボタンは1行にして、横に送れるようにする */
+  .page-index .ich-sec-head {
+    gap: 4px 12px;
+    margin-bottom: 8px !important;
+  }
+  .page-index #ich-latest-header .ich-filter-chips {
+    flex: 1 1 100%;
+    flex-wrap: nowrap;
+    min-width: 0;
+    height: 44px;
+    margin-right: -10px;
+    padding: 0 28px 0 2px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 30px), transparent);
+    mask-image: linear-gradient(90deg, #000 calc(100% - 30px), transparent);
+  }
+  .page-index #ich-latest-header .ich-filter-chips::-webkit-scrollbar {
+    display: none;
+  }
+  .page-index #ich-latest-header .ich-filter-chips > * {
+    flex: 0 0 auto;
+  }
+  .page-index #ich-latest-header .ich-filter-chips > :focus-visible {
+    outline-offset: -3px !important;
+  }
+
+  /* 7. 動画・スライド欄は、新着記事と同じ「左に画像、右に題名」の並びにする */
+  .page-index .ich-sc-card {
+    display: grid;
+    grid-template-columns: 116px minmax(0, 1fr);
+    align-items: start;
+    padding: 10px;
+    gap: 0 10px;
+  }
+  .page-index .ich-sc-cover {
+    border: 1px solid #e1eaf1;
+    border-radius: 6px;
+  }
+  .page-index .ich-sc-pages {
+    right: 4px;
+    bottom: 4px;
+    padding: 0 6px;
+  }
+  .page-index .ich-sc-body {
+    padding: 0;
+    gap: 4px;
+  }
+  .page-index .ich-sc-count {
+    display: none;
+  }
+  .page-index .ich-sc-title a {
+    display: -webkit-box !important;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+    padding: 0 !important;
+  }
+}
+@media (max-width: 350px) {
+  .page-index .ich-trust-policy {
+    grid-row: 4;
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
+  .page-index .ich-sc-card {
+    grid-template-columns: 96px minmax(0, 1fr);
+  }
+  .page-index #top-editarea .ich-external-nav {
+    padding-right: 8px;
+    padding-left: 8px;
+    gap: 0 10px;
+  }
+  .page-index .ich-cat-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .page-index .ich-cat-dot {
+    display: none;
+  }
+}
+/* === end ichisouzo-home-v3-stage6-20261222 === */

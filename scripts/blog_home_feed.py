@@ -1,7 +1,7 @@
 """ブログトップ第5段（タブ即時切替・押せる動画/スライド・最新解説枠・実績バッジ）用フィード生成。
 
 search-index.json（約0.8MB）全体を読まずに済むよう、最新医療記事（各タブ12件）、
-メディア詳細（YouTube ID・スライドslug・枚数）、最新スライド特集4件、統計だけを
+メディア詳細（YouTube ID・スライドslug・枚数）、スライド特集の候補12件、統計だけを
 blog-home-feed.json（60KB未満）にまとめる。stage_site.py が公開のたびに再生成する。
 """
 from __future__ import annotations
@@ -106,7 +106,7 @@ def build_feed(
     stats: dict | None = None,
     thumbs_dir: Path | None = None,
     feed_limit: int = 12,
-    showcase_limit: int = 4,
+    showcase_limit: int = 12,
 ) -> dict:
     """公開カタログと統計から第5段用の軽量フィード辞書を組み立てる。"""
     media = build_media_detail(items)

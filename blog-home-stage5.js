@@ -249,6 +249,25 @@
         el.appendChild(sp);
       }
     });
+    // スマホでは監修者欄に出さず、下の読者登録カードに載せる（表示の切り替えはCSS）
+    var follow = document.getElementById('ich-follow-card');
+    if(follow){
+      var fs = follow.querySelector('.ich-follow-stats');
+      if(!fs){
+        fs = document.createElement('p');
+        fs.className = 'ich-follow-stats';
+        follow.appendChild(fs);
+      }
+      // 折り返しても「・」が行頭に来ないよう、区切りは前の語に付ける
+      fs.replaceChildren();
+      parts.forEach(function(p, i){
+        if(p.sep) return;
+        var sp = document.createElement('span');
+        sp.className = p.cls;
+        sp.textContent = p.text + (parts[i + 1] && parts[i + 1].sep ? parts[i + 1].sep : '');
+        fs.appendChild(sp);
+      });
+    }
   }
 
   function openMediaUrl(url){
@@ -309,7 +328,8 @@
   }
 
   // (2b) Insert "スライド・動画で学ぶ最新解説" showcase card grid after .pager on top page
-  function renderMediaShowcase(showcase, base){
+  // shownIds: すぐ上の新着欄に出ている記事。同じ記事を続けて見せないように外す
+  function renderMediaShowcase(showcase, base, shownIds){
     if(!isTopPage() || !Array.isArray(showcase) || !showcase.length) return;
     if(document.getElementById('ich-media-showcase')) return;
     var pager = document.querySelector('#main .pager');
@@ -323,7 +343,7 @@
     head.className = 'ich-sc-head';
     var h3 = document.createElement('h3');
     h3.id = 'ich-media-showcase-title';
-    h3.textContent = 'スライド・動画で学ぶ最新解説';
+    h3.textContent = 'スライド・動画で学ぶ';
     var more = document.createElement('a');
     more.className = 'ich-sc-more';
     more.href = FEED_BASE + '#sec-slides';
@@ -335,8 +355,13 @@
     var grid = document.createElement('div');
     grid.className = 'ich-sc-grid';
 
-    showcase.slice(0, 4).forEach(function(item){
-      if(!item || typeof item.id !== 'string' || !SLIDE_SLUG_RE.test(item.s || '')) return;
+    var shown = shownIds || {};
+    var valid = showcase.filter(function(item){
+      return item && typeof item.id === 'string' && SLIDE_SLUG_RE.test(item.s || '');
+    });
+    var fresh = valid.filter(function(item){ return !shown[item.id]; });
+    var repeated = valid.filter(function(item){ return shown[item.id]; });
+    fresh.concat(repeated).slice(0, 4).forEach(function(item){
       var slideUrl = 'https://tools.ichisouzo-lab.com/slides/' + item.s + '/';
       var coverUrl = slideUrl + 'card.webp';
       var articleUrl = 'https://blog.ichisouzo-lab.com/entry/' + item.id;
@@ -404,7 +429,14 @@
       sLink.href = slideUrl;
       sLink.target = '_blank';
       sLink.rel = 'noopener noreferrer';
-      sLink.textContent = pages ? ('スライド（' + pages + '枚）') : 'スライドを見る';
+      sLink.textContent = pages ? 'スライド' : 'スライドを見る';
+      if(pages){
+        // 枚数は表紙にも出るので、幅の狭いスマホではボタンから省く
+        var count = document.createElement('span');
+        count.className = 'ich-sc-count';
+        count.textContent = '（' + pages + '枚）';
+        sLink.appendChild(count);
+      }
       actions.appendChild(sLink);
 
       if(typeof item.v === 'string' && YT_ID_RE.test(item.v)){
@@ -684,7 +716,13 @@
       btn.setAttribute('aria-selected', idx === 0 ? 'true' : 'false');
       btn.tabIndex = idx === 0 ? 0 : -1;
       btn.textContent = spec.label;
-      btn.addEventListener('click', function(){ activate(idx, false); });
+      btn.addEventListener('click', function(){
+        activate(idx, false);
+        // 1行で横に送る幅では、選んだボタンの全体が見える位置へ寄せる
+        if(chips.scrollWidth > chips.clientWidth){
+          chips.scrollLeft = btn.offsetLeft - chips.offsetLeft - (chips.clientWidth - btn.offsetWidth) / 2;
+        }
+      });
       btn.addEventListener('keydown', function(e){
         var next = -1;
         if(e.key === 'ArrowRight') next = (idx + 1) % tabSpecs.length;
@@ -922,7 +960,9 @@
       if(feed.stats) updateTrustStats(feed.stats);
       if(isTopPage()){
         setupInlineTabs(feed, domCards);
-        renderMediaShowcase(feed.showcase, feed.base || FEED_BASE);
+        var latestShown = {};
+        collectServerCards().forEach(function(card){ latestShown[card.id] = 1; });
+        renderMediaShowcase(feed.showcase, feed.base || FEED_BASE, latestShown);
       }
       if(feed.media){
         upgradeExistingMediaButtons(feed.media);
