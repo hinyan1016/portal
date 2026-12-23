@@ -1,6 +1,14 @@
 {
   "medical_news": [
     {
+      "title": "筋肉注射で使える抗菌薬｜国内の添付文書にある薬・用量・溶かし方と海外の用法",
+      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/24/044536",
+      "date": "2026-12-24",
+      "audience_label": "",
+      "summary": "この記事では、PMDAに掲載されている国内の電子添文を製剤ごとに確認し、筋注の用法が書かれている薬と、その用量、溶かし方、注意点をまとめました。",
+      "video": ""
+    },
+    {
       "title": "意識障害と脳波｜所見ごとに変わる次の一手",
       "url": "https://blog.ichisouzo-lab.com/entry/2026/12/23/111547",
       "date": "2026-12-23",
@@ -15,14 +23,6 @@
       "audience_label": "",
       "summary": "「いびきがうるさい」と家族に言われたり、自分のいびきで目が覚めたりしたことはありませんか。",
       "video": "Kbex31v1EL4"
-    },
-    {
-      "title": "てんかんの新着論文8本｜脳波の棘波と発作の頻度・前兆と焦点・腕時計型の発作検知から骨密度まで",
-      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/22/151916",
-      "date": "2026-12-22",
-      "audience_label": "",
-      "summary": "外来の脳波で棘波がたくさん出た人は、発作も多いのでしょうか。",
-      "video": ""
     }
   ],
   "pro_tools": [
@@ -62,21 +62,21 @@
     }
   ],
   "offline": {
-    "version": "v1.20",
-    "date": "2026-12-23",
-    "release_url": "https://github.com/hinyan1016/medical-ddx-tools/releases/tag/offline-v1.20",
+    "version": "v1.21",
+    "date": "2026-12-24",
+    "release_url": "https://github.com/hinyan1016/medical-ddx-tools/releases/tag/offline-v1.21",
     "full": {
-      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.20/ichisouzo-offline-v1.20-20261223.zip",
-      "size_mb": 1220.3,
-      "text": "1099件：ツール86・症状チェッカー30・ハンドアウト77（HTMLと印刷用PDF）・図解906"
+      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.21/ichisouzo-offline-v1.21-20261224.zip",
+      "size_mb": 1221.6,
+      "text": "1101件：ツール86・症状チェッカー30・ハンドアウト77（HTMLと印刷用PDF）・図解908"
     },
     "lite": {
-      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.20/ichisouzo-offline-lite-v1.20-20261223.zip",
+      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.21/ichisouzo-offline-lite-v1.21-20261224.zip",
       "size_mb": 13.2,
       "text": "193件：ツール86・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
     }
   },
-  "updated": "2026-12-23T16:37:20.247915+00:00",
+  "updated": "2026-12-23T20:40:02.167095+00:00",
   "weekly_picks": {
     "week": "2026-12-21",
     "items": [
@@ -132,32 +132,32 @@
       "https://blog.ichisouzo-lab.com/entry/2026/01/11/004510",
       "https://blog.ichisouzo-lab.com/entry/2025/04/25/194043",
       "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850",
-      "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547",
       "https://blog.ichisouzo-lab.com/entry/2025/12/22/142408",
+      "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547",
       "https://blog.ichisouzo-lab.com/entry/2026/05/07/161948",
-      "https://blog.ichisouzo-lab.com/entry/2025/05/06/165645",
       "https://blog.ichisouzo-lab.com/entry/2026/02/10/091635",
-      "https://blog.ichisouzo-lab.com/entry/2025/04/04/174249",
       "https://blog.ichisouzo-lab.com/entry/2026/02/06/181222",
-      "https://blog.ichisouzo-lab.com/entry/2026/12/23/111547",
-      "https://blog.ichisouzo-lab.com/entry/2025/04/10/072612",
-      "https://blog.ichisouzo-lab.com/entry/2025/04/26/092856",
+      "https://blog.ichisouzo-lab.com/entry/2025/05/06/165645",
       "https://blog.ichisouzo-lab.com/entry/2025/12/16/182311",
+      "https://blog.ichisouzo-lab.com/entry/2025/12/20/182855",
+      "https://blog.ichisouzo-lab.com/entry/2026/01/13/234528",
+      "https://blog.ichisouzo-lab.com/entry/2026/12/23/111547",
+      "https://blog.ichisouzo-lab.com/entry/2025/04/04/174249",
+      "https://blog.ichisouzo-lab.com/entry/2025/04/10/072612",
       "https://blog.ichisouzo-lab.com/entry/2026/01/26/194020",
       "https://blog.ichisouzo-lab.com/entry/2026/05/24/103920",
-      "https://blog.ichisouzo-lab.com/entry/2025/04/24/113845",
-      "https://blog.ichisouzo-lab.com/entry/2025/12/20/182855",
-      "https://blog.ichisouzo-lab.com/entry/2026/05/06/204047",
       "https://blog.ichisouzo-lab.com/entry/2026/06/16/003501",
+      "https://blog.ichisouzo-lab.com/entry/2025/04/24/113845",
+      "https://blog.ichisouzo-lab.com/entry/2025/04/26/092856",
       "https://blog.ichisouzo-lab.com/entry/2025/12/08/153032",
-      "https://blog.ichisouzo-lab.com/entry/2026/01/28/111213",
-      "https://blog.ichisouzo-lab.com/entry/2026/05/09/060709",
       "https://blog.ichisouzo-lab.com/entry/2026/05/28/094257",
-      "https://blog.ichisouzo-lab.com/entry/2026/09/10/170923",
-      "https://blog.ichisouzo-lab.com/entry/2026/12/08/055414",
+      "https://blog.ichisouzo-lab.com/entry/2026/06/05/161854",
       "https://blog.ichisouzo-lab.com/entry/2025/04/09/163307",
+      "https://blog.ichisouzo-lab.com/entry/2025/06/17/142436",
+      "https://blog.ichisouzo-lab.com/entry/2025/06/29/142925",
       "https://blog.ichisouzo-lab.com/entry/2025/11/02/184932",
       "https://blog.ichisouzo-lab.com/entry/2026/02/10/115631",
+      "https://blog.ichisouzo-lab.com/entry/2026/04/12/200741",
       "https://blog.ichisouzo-lab.com/entry/2026/05/07/111414"
     ]
   },
