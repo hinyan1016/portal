@@ -1,6 +1,10 @@
 {
- "cursor": 17,
+ "cursor": 18,
  "articles": {
+  "https://blog.ichisouzo-lab.com/entry/2026/12/23/111547": {
+   "src": "https://tools.ichisouzo-lab.com/infographics/eeg-altered-consciousness/infographic.png",
+   "img": "thumbs/articles/20261223-111547.webp"
+  },
   "https://blog.ichisouzo-lab.com/entry/2026/12/23/035143": {
    "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261223/20261223024521.png",
    "img": "thumbs/articles/20261223-035143.webp"
@@ -1792,10 +1796,6 @@
   "https://blog.ichisouzo-lab.com/entry/2026/05/09/070013": {
    "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20260509/20260509072027.png",
    "img": "thumbs/articles/20260509-070013.webp"
-  },
-  "https://blog.ichisouzo-lab.com/entry/2026/05/09/060709": {
-   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20260508/20260508203821.png",
-   "img": "thumbs/articles/20260509-060709.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2026/05/08/184807": {
    "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20260508/20260508182201.png",
