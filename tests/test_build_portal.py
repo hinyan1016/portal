@@ -456,12 +456,28 @@ def test_built_pages_load_only_the_serif_subset_that_covers_every_heading():
     home = (root / "index.html").read_text(encoding="utf-8")
     guide = (root / "guide.html").read_text(encoding="utf-8")
     assert "Noto+Sans+JP" not in home and "Noto+Sans+JP" not in guide
-    match = re.search(r'Noto\+Serif\+JP:wght@500&display=swap&text=([^"]+)', home)
-    assert match and match.group(0) in guide
-    assert set(bp.serif_text(home, guide)) <= set(unquote(match.group(1)))
+    match = re.search(r'Noto\+Serif\+JP:wght@500&display=swap&text=([^"]+)', guide)
+    assert match and set(bp.serif_text(guide)) <= set(unquote(match.group(1)))
     # カードの代替図柄に app.js が書くテーマ名も、明朝の文字に含める。
     names = re.findall(r"^\s*'([^']+)': /", (root / "app.js").read_text(encoding="utf-8"), re.M)
     assert names and set("".join(names) + "医療と健康") <= set(bp.SERIF_EXTRA)
+
+
+def test_home_loads_one_display_serif_subset_that_covers_every_heading():
+    # トップの見出しは、しっぽり明朝の極太（800）だけを使う。使う文字だけを読み込む。
+    root = Path(bp.__file__).resolve().parent
+    home = (root / "index.html").read_text(encoding="utf-8")
+    found = re.findall(r'fonts\.googleapis\.com/css2\?([^"]+)', home)
+    assert found and len(set(found)) == 1
+    family, text = found[0].split("&display=swap&text=")
+    assert family.replace("&amp;", "&") == "family=Shippori+Mincho+B1:wght@800"
+    have = set(unquote(text))
+    assert set(bp.home_text(home)) <= have
+    # スクリプトが後から書く見出し（札の種類・テーマ名・数字・カードの代替図柄）も含める。
+    names = re.findall(r"^\s*'([^']+)': /", (root / "app.js").read_text(encoding="utf-8"), re.M)
+    kinds = re.findall(r"'([^']+)': \[\d+, \d+, \d+\]", (root / "assets/lumen-ui.js").read_text(encoding="utf-8"))
+    assert len(kinds) == 5 and names
+    assert set("".join(names + kinds) + "医療と健康0123456789.,/-") <= have
 
 
 def test_public_pages_name_the_supervisor_but_never_the_hospital_or_position():

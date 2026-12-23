@@ -35,7 +35,7 @@ def test_library_search_reads_as_a_filter_and_keeps_its_hooks(name):
 
 
 def test_library_search_button_is_outlined_not_primary():
-    css = (ROOT / 'styles.css').read_text(encoding='utf-8')
+    css = (ROOT / 'assets/lumen.css').read_text(encoding='utf-8')
     rule = re.search(r'#search-form button\{([^}]*)\}', css)
     assert rule
     body = rule.group(1)

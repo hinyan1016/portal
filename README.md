@@ -5,7 +5,8 @@
 ## 構成
 
 - `src/index.html`：トップページの正本。`build_portal.py` で `index.html` に反映。
-- `styles.css`：レスポンシブ表示・ダークモード。
+- `assets/lumen.css`：トップページの見た目（2026-12-23〜）。`styles.css`：ほかのページのレスポンシブ表示・ダークモード。
+- `assets/lumen-ui.js`・`assets/lumen-scene.js`・`assets/lumen-sound.js`：トップの冒頭の操作・光の場面（WebGL2）・音（WebAudio）。詳しくは下の「2026-12-23　トップの見た目を全面刷新」。
 - `guide.html`：目的別の使い方と保存機能の案内。
 - `app.js`：横断検索、読者・形式・テーマ絞り込み、並べ替え、保存、閲覧履歴、検索条件共有。
 - `search-index.json`：公開コンテンツのカタログ。記事・図解・動画・スライド・ツール。
@@ -77,12 +78,13 @@ python scripts/stage_site.py
 `browser_redesign.py` は自前の一時HTTPサーバーを使う。5画面幅、検索・絞り込み、URL復元、保存・履歴・テーマの永続化、キーボード、壊れたデータ・画像・通信失敗を検証。
 新ガイドの各画面幅・テーマ切替、実カタログの検索とシリーズ順も検証する。`browser_runtime.py` は制御したカタログとRSSで、検索別名・テーマの結合境界・形式ごとの保存・シリーズ・更新時のメタデータ保持を検証する。
 `browser_home.py` と `browser_image_fallback.py` は旧トップのテスト（履歴用）。新版の検収には使わない。
+冒頭の光・鍵盤・音を直したら `python -X utf8 tests/browser_lumen.py` を通す（`pc`・`phone`・`fallback`・`flash` を同時に実行。GPUのある端末で動かす。exit 2 はWebGL2が使えず未検査）。
 
 ## 表示速度（2026-12-22）
 
 - 検索データと計測は、最初の内容が画面に出てから読む（`app.js`・`assets/analytics.js` の `afterPaint`）。最初の画面に要らないものを足すときも、この後に読む。
 - 画面の外の欄は `.tr-late` の間だけ割り付けを後回しにする。続きは `assets/top-enhance.js`。画面テストで欄の高さを測るときは、`tr-late` が外れるのを待つ。
-- 資料一覧の最初の件数やカードの高さを変えたら、`assets/hub.css` の `min-height`（1680px・スマホ1730px）も合わせる。
+- 資料一覧の最初の件数やカードの高さを変えたら、`assets/lumen.css` の `min-height`（`.content-grid[aria-busy=true]`）も合わせる。
 - 直したら `python -X utf8 tests/browser_speed.py` を通す。測り方と結果は `docs/home-stage5-20261222/DELIVERY.md`。
 
 ## 公開（最終工程・要承認）
@@ -231,3 +233,15 @@ python tests/browser_home_discovery.py --shots tests/browser-artifacts/home-disc
 - 特集を足すときは `features.json` に1件加える。`article`・`video`・`figure` は、同じ記事のまとまりとしてカタログ（`search-index.json`）にあるものだけが候補になる。`title` は1つか2つの文字列で、パソコン幅ではその境目で改行する。`image` を省くと YouTube のサムネイルを使う。
 - 記事か動画の公開を確かめられない候補は飛ばす。候補が1件も残らないときは前回の特集を残す。
 - 京都空覧はトップでは読み込まず、別タブで開く。
+
+### 2026-12-23　トップの見た目を全面刷新
+
+- 冒頭は、光る綿毛と9本のガラスの鍵。光1つが公開中の資料1件（`search-index.json`）で、鍵を押すとその資料が集まって花になる。脳や臓器の絵は使わない。
+- 鍵の件数と最新3件は `lumen_home.py` が `build_portal.py` の中で書き込む（`src/index.html` の目印 `LUMEN_KEYS`・`LUMEN_DATA`）。どの資料がどのテーマに入るかの規則も `lumen_home.py` の `RULES` にあり、画面側の光の数と同じ規則を使う。
+- 音は「音を出す」を押したときだけ鳴る。録音は使わず、`assets/lumen-sound.js` がその場で合成する。設定は覚えない。「動きを止める」は次に開いたときも引き継ぐ。
+- WebGL2が使えない端末、JavaScriptなし、通信量を抑える設定では、静止画（`assets/lumen/poster-*.webp`・`flower-*.webp`）に替わる。光の描き方を変えたら `python -X utf8 docs/home-lumen-20261223/render_posters.py` で静止画を作り直し、表示された背景の濃淡（`wide`・`tall`）を `assets/lumen.css` の `.lm-stage` に写す。
+- 綿毛・鍵盤・入口の写真・見出しの書体は、最初の表示が済んでから始める（`assets/lumen-ui.js` の `afterPaint()` と、`src/index.html` の `lmFont()`）。冒頭に新しいグラデーションや影を足すと最初の表示が遅くなるので、足したら速度を測る。
+- 見出しの書体はしっぽり明朝 B1 の極太（800）だけ。使う文字は `build_portal.py` の `home_text()` が集める。スクリプトが後から書く見出しを増やしたら `HOME_EXTRA` に足す。
+- 資料一覧が並ぶまで取っておく高さは `assets/lumen.css` の `--grid-wait`。カードの作りや件数を変えたら、幅ごとに測り直す。
+- 光が飛ぶ場面の明るさや速さを変えたら、点滅の検査（`--part flash`）を必ず通す。
+- 経緯・確認結果・画像の作り方は `docs/home-lumen-20261223/DELIVERY.md`。

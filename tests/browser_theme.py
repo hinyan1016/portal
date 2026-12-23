@@ -28,7 +28,7 @@ def main():
                 pg=ctx.new_page();errors=[];pg.on('pageerror',lambda e:errors.append(str(e)))
                 response=pg.goto(base,wait_until='domcontentloaded');assert response.status==200
                 source=response.text();assert '<html lang="ja" data-theme="light">' in source
-                assert source.index('localStorage.getItem(\'ichisouzo-theme\')')<source.index('href="styles.css')
+                assert source.index('localStorage.getItem(\'ichisouzo-theme\')')<source.index('href="assets/lumen.css')
                 pg.wait_for_selector('.content-card')
                 assert pg.evaluate('document.documentElement.dataset.theme')==expected,(name,expected)
                 assert pg.locator('#theme-toggle').get_attribute('aria-pressed')==str(expected=='dark').lower()

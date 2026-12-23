@@ -5,6 +5,7 @@ from html import escape
 from urllib.parse import urlsplit
 from home_sections import render_latest_videos
 from topic_pages import Catalog, load_topics, topic_page
+import lumen_home
 
 BLOG = 'https://blog.ichisouzo-lab.com/entry/'
 TOPICS = {
@@ -128,7 +129,8 @@ def build(root, html, feed):
     for slug, (name, term) in TOPICS.items():
         page = topic_page(slug, name, term, topics[slug], EMERGENCY.get(slug), items, catalog, themes)
         (root / (slug+'.html')).write_text(page, encoding='utf8', newline='\n')
-    menu = ''.join(f'<a href="{slug}.html">{name}</a>' for slug,name in themes.items())
+    menu = lumen_home.render_plates(themes)
+    html = lumen_home.fill(html, themes, index, items)
     rank = feed.get('ranking', {})
     by_url = {x['u']:x for x in items if x['k']=='記事'}
     popular = popular_articles(rank, by_url, set(read('home-config.json')['medical_categories']))

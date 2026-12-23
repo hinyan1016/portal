@@ -554,6 +554,14 @@ SERIF_HEADINGS = {"hero": "h1", "feature-copy": "h2", "tool-path": "h3", "series
                   "guide-formats": "dt"}
 # カードの代替図柄（.art-title）に app.js が書くテーマ名。
 SERIF_EXTRA = "脳・神経 生活習慣 薬・治療 検査・診断 栄養・運動 医療とAI 医療と健康"
+# トップだけの見出し書体（assets/lumen.css の --mincho）。使う文字だけを読む。
+HOME_FONT_URL = "https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@800&display=swap&text="
+# h1・h2 のほかに、この書体で表示する要素。{親のclass（*は要素自身）: 見出し要素}
+HOME_HEADINGS = {"tool-path": "h3", "series-card": "h3", "download-card": "h3", "about-details": "h3"}
+HOME_CLASSES = {"brand", "lm-key-name", "lm-boost", "lm-guide", "tr-themes", "tr-trust-who", "editor-name", "footer-main", "tr-stats"}
+# app.js と lumen-ui.js が後から書く言葉と、数字・日付。
+HOME_EXTRA = ("0123456789,./-:％件 最新の解説動画 一般・ご家族向けの動画 医療者向けの動画 医師が採点するアンチエイジング からだの不思議 "
+              "ICHISOUZO LAB SERIES THEME AI ブースト 光をひとつ開く " + SERIF_EXTRA)
 VOID_TAGS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta",
              "source", "track", "wbr"}
 
@@ -594,10 +602,28 @@ def serif_text(*pages):
     return "".join(sorted(chars))
 
 
-def with_serif_subset(page, text):
+def with_serif_subset(page, text, base=SERIF_FONT_URL):
     """明朝フォントの読み込みURLの text= を、実際に使う文字にそろえる。"""
-    url = SERIF_FONT_URL + quote(text, safe="")
-    return re.sub(re.escape(SERIF_FONT_URL) + r'[^"]*', lambda _: url, page)
+    url = base + quote(text, safe="")
+    return re.sub(re.escape(base) + r'[^"]*', lambda _: url, page)
+
+
+class HomeTextParser(SerifTextParser):
+    """トップの見出し書体で表示する文字を集める。"""
+
+    def handle_data(self, data):
+        for i, (tag, classes) in enumerate(self.stack):
+            heading = next((HOME_HEADINGS[c] for c in classes if c in HOME_HEADINGS), None)
+            if tag in ("h1", "h2") or classes & HOME_CLASSES or heading and any(t == heading for t, _ in self.stack[i + 1:]):
+                self.chars.update(ch for ch in data if not ch.isspace())
+                return
+
+
+def home_text(page):
+    parser = HomeTextParser()
+    parser.feed(page)
+    parser.close()
+    return "".join(sorted(parser.chars | {ch for ch in HOME_EXTRA if not ch.isspace()}))
 
 
 # ---- セクション組立 ---------------------------------------------------------
@@ -827,7 +853,7 @@ def main():
     guide = here / "guide.html"
     guide_raw = guide.read_bytes() if guide.is_file() else b""
     text = serif_text(out, guide_raw.decode("utf-8"))
-    out = with_serif_subset(out, text)
+    out = with_serif_subset(out, home_text(out), HOME_FONT_URL)
     (here / "index.html").write_text(out, encoding="utf-8", newline="\n")
     # ガイドは正本がこのファイル自体なので、改行コードを保ったまま読み込みURLだけ更新する。
     guide_updated = with_serif_subset(guide_raw.decode("utf-8"), text).encode("utf-8")

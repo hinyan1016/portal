@@ -26,7 +26,7 @@ def test_fold_buttons_point_at_their_sections_and_say_how_to_use(name):
 
 
 def test_fold_is_hidden_by_default_and_only_folds_on_narrow_screens():
-    css = (ROOT / 'styles.css').read_text(encoding='utf-8')
+    css = (ROOT / 'assets/lumen.css').read_text(encoding='utf-8')
     assert '.fold-toggle{display:none}' in css
     media = css.index('@media screen and (max-width:680px){', css.index('.fold-toggle{display:none}'))
     # 畳む指定は、JavaScriptが付ける fold-on とスマホ幅の両方がそろったときだけ効く。

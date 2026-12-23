@@ -733,7 +733,27 @@
     try { target = id && !movedByHand ? $(decodeURIComponent(id)) : null; } catch (error) { target = null; }
     if (target && $('content-grid').compareDocumentPosition(target) & Node.DOCUMENT_POSITION_FOLLOWING) target.scrollIntoView();
   }
-  function showCatalog() { loaded = true; render(); keepPlace(); }
+  // 冒頭の光（assets/lumen-ui.js）は、同じカタログと同じ探し方を使う。光の数と、下の一覧の件数を食い違わせないため。
+  function asIfSearching(query, work) {
+    var kept = state, left = omittedTopics;
+    state = { q: query.slice(0, 200), audience: kept.audience, kind: 'all', topic: '', sort: 'recommended', series: '' };
+    try { return work(); } finally { state = kept; omittedTopics = left; }
+  }
+  function shareCatalog() {
+    window.IchisouzoCatalog = {
+      items: catalog,
+      find: function (query) {
+        return asIfSearching(query, function () {
+          var terms = queryTerms(), found = terms.length ? results(terms) : [];
+          if (terms.length && !found.length && looseTerms().length) found = results(looseTerms());
+          return found.reduce(function (all, topic) { return all.concat(topic.members); }, []);
+        });
+      },
+      readable: function () { return asIfSearching('', candidateItems); }
+    };
+    try { document.dispatchEvent(new CustomEvent('ichisouzo:catalog')); } catch (e) {}
+  }
+  function showCatalog() { loaded = true; render(); keepPlace(); shareCatalog(); }
   function startCatalog() {
     if (catalogStarted) return;
     catalogStarted = true;

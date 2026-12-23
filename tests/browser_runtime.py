@@ -110,6 +110,7 @@ def run():
             expect(page.locator('.format-option')).to_have_count(4)
             expect(page.locator('#result-status')).to_contain_text('1テーマ（4コンテンツ）')
             expect(page.locator('.card-summary')).to_contain_text('受診について')
+            page.locator('.card-media').scroll_into_view_if_needed()  # 画像は近づいてから読むので、失敗して図柄に替わるのもそのあと
             expect(page.locator('.card-media .media-art')).to_have_count(1)
             expect(page.locator('.card-media img')).to_have_count(0)
             video = 'https://www.youtube.com/watch?v=memory00001'

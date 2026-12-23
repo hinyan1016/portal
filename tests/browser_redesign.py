@@ -46,7 +46,9 @@ def run():
                 assert not [u for u in requested if u.endswith('/infographic.png') or u.endswith('/thumb.png')], width
                 assert any('/thumbs/' in u and u.endswith('.webp') for u in requested), width
                 fonts = [u for u in requested if u.startswith('https://fonts.googleapis.com/')]
-                assert fonts and all('Noto+Serif+JP' in u and 'text=' in u and 'Noto+Sans+JP' not in u for u in fonts), fonts
+                # トップはしっぽり明朝、続けて開く「はじめての方へ」は Noto Serif JP。どちらも使う文字だけを読む。
+                assert any('Shippori+Mincho+B1' in u for u in fonts), fonts
+                assert all('text=' in u and 'Noto+Sans+JP' not in u for u in fonts), fonts
                 requested.clear()
                 if width <= 900:
                     page.locator('.menu-button').click()
@@ -182,6 +184,7 @@ def run():
             expect(b.locator('.content-card')).to_have_count(2)
             assert b.locator('[onerror]').count()==0
             assert b.locator('a[href^="javascript:"]').count()==0
+            b.locator('.content-card').last.scroll_into_view_if_needed()
             expect(b.locator('.card-media .media-art')).to_have_count(2)
             expect(b.locator('#saved-count')).to_have_text('0')
             bad.close()
