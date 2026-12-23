@@ -543,18 +543,12 @@ def load_home_source(source_path):
     return out
 
 
-# ---- 明朝見出しのフォント ---------------------------------------------------
-# 本文はOS標準の日本語フォントで表示し、明朝の見出しに使う文字だけをWebフォントで読む。
-# 和文Webフォントを全文字・6ウェイトで読むと、初回表示で約1.5MBになるため。
+# ---- 見出しの書体 -----------------------------------------------------------
+# 本文はOS標準の日本語フォントで表示し、見出し（assets/lumen-base.css の --mincho）に使う文字だけをWebフォントで読む。
+# 和文Webフォントを全文字で読むと、初回表示が重くなるため。トップ以外のページの分は lumen_pages.py が受け持つ。
 
-SERIF_FONT_URL = "https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500&display=swap&text="
-# styles.css で font-family:var(--serif) を当てる見出し。{親のclass: 見出し要素}
-SERIF_HEADINGS = {"hero": "h1", "feature-copy": "h2", "tool-path": "h3", "series-card": "h3",
-                  "about-intro": "h2", "guide-intro": "h1", "guide-section": "h2",
-                  "guide-formats": "dt"}
 # カードの代替図柄（.art-title）に app.js が書くテーマ名。
 SERIF_EXTRA = "脳・神経 生活習慣 薬・治療 検査・診断 栄養・運動 医療とAI 医療と健康"
-# トップだけの見出し書体（assets/lumen.css の --mincho）。使う文字だけを読む。
 HOME_FONT_URL = "https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@800&display=swap&text="
 # h1・h2 のほかに、この書体で表示する要素。{親のclass（*は要素自身）: 見出し要素}
 HOME_HEADINGS = {"tool-path": "h3", "series-card": "h3", "download-card": "h3", "about-details": "h3"}
@@ -566,8 +560,8 @@ VOID_TAGS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link",
              "source", "track", "wbr"}
 
 
-class SerifTextParser(HTMLParser):
-    """明朝で表示する見出しの文字を集める。"""
+class HomeTextParser(HTMLParser):
+    """トップの見出し書体で表示する文字を集める。"""
 
     def __init__(self):
         super().__init__()
@@ -584,39 +578,17 @@ class SerifTextParser(HTMLParser):
                 break
 
     def handle_data(self, data):
-        for i, (_, classes) in enumerate(self.stack):
-            heading = next((SERIF_HEADINGS[c] for c in classes if c in SERIF_HEADINGS), None)
-            if heading and any(tag == heading for tag, _ in self.stack[i + 1:]):
-                self.chars.update(ch for ch in data if not ch.isspace())
-                return
-
-
-def serif_text(*pages):
-    """明朝の見出しとテーマ名に使う文字を、重複なく並べて返す。"""
-    chars = {ch for ch in SERIF_EXTRA if not ch.isspace()}
-    for page in pages:
-        parser = SerifTextParser()
-        parser.feed(page)
-        parser.close()
-        chars |= parser.chars
-    return "".join(sorted(chars))
-
-
-def with_serif_subset(page, text, base=SERIF_FONT_URL):
-    """明朝フォントの読み込みURLの text= を、実際に使う文字にそろえる。"""
-    url = base + quote(text, safe="")
-    return re.sub(re.escape(base) + r'[^"]*', lambda _: url, page)
-
-
-class HomeTextParser(SerifTextParser):
-    """トップの見出し書体で表示する文字を集める。"""
-
-    def handle_data(self, data):
         for i, (tag, classes) in enumerate(self.stack):
             heading = next((HOME_HEADINGS[c] for c in classes if c in HOME_HEADINGS), None)
             if tag in ("h1", "h2") or classes & HOME_CLASSES or heading and any(t == heading for t, _ in self.stack[i + 1:]):
                 self.chars.update(ch for ch in data if not ch.isspace())
                 return
+
+
+def with_serif_subset(page, text, base=HOME_FONT_URL):
+    """見出しの書体の読み込みURLの text= を、実際に使う文字にそろえる。"""
+    url = base + quote(text, safe="")
+    return re.sub(re.escape(base) + r'[^"]*', lambda _: url, page)
 
 
 def home_text(page):
@@ -850,15 +822,11 @@ def main():
     if "<!-- HUB_DATA -->" in out:
         import hub
         out = hub.build(here, out, feed)
-    guide = here / "guide.html"
-    guide_raw = guide.read_bytes() if guide.is_file() else b""
-    text = serif_text(out, guide_raw.decode("utf-8"))
-    out = with_serif_subset(out, home_text(out), HOME_FONT_URL)
+    out = with_serif_subset(out, home_text(out))
     (here / "index.html").write_text(out, encoding="utf-8", newline="\n")
-    # ガイドは正本がこのファイル自体なので、改行コードを保ったまま読み込みURLだけ更新する。
-    guide_updated = with_serif_subset(guide_raw.decode("utf-8"), text).encode("utf-8")
-    if guide_raw and guide_updated != guide_raw:
-        guide.write_bytes(guide_updated)
+    # 使い方・頭痛・認知症・コメントは正本がそのファイル自体なので、共通の枠（<!-- lp:… -->の間）だけを書き直す。
+    import lumen_pages
+    lumen_pages.build_static(here)
 
     # 拡張カタログは公開サイトから更新する。隣接フォルダ走査で読者・日付を失わない。
     if (here / "scripts" / "refresh_catalog.py").is_file():

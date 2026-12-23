@@ -9,6 +9,8 @@ from urllib.parse import quote
 import json
 import re
 
+import lumen_pages
+
 SITE = 'https://ichisouzo-lab.com/'
 BLOG = 'https://blog.ichisouzo-lab.com/entry/'
 HANDOUTS = 'https://tools.ichisouzo-lab.com/handouts/'
@@ -142,7 +144,7 @@ def care_section(topic, has_notice, catalog):
     links = ''.join(f'<li>{anchor(entry_url(row["u"]), escape(row["t"]))}</li>' for row in topic.get('care_links', [])
                     if catalog.has(entry_url(row['u'])))
     lead = ('上の症状に当てはまらないときも' if has_notice else '症状に合わせて') + '、次の行き先を目安にしてください。'
-    return (f'<section id="care" class="tp-block" aria-labelledby="care-heading"><h2 id="care-heading">受診の目安</h2>'
+    return (f'<section id="care" class="tp-block lp-split" aria-labelledby="care-heading"><h2 id="care-heading">受診の目安</h2>'
             f'<p class="tp-lead">{lead}</p><ul class="tp-care">{rows}</ul>{note}<ul class="tp-links">{links}</ul></section>')
 
 
@@ -155,7 +157,7 @@ def reading_section(topic, catalog):
         label = READERS['general' if name == 'general' else 'professional']
         items = ''.join('<li>' + anchor(entry_url(row['u']), f'<h4>{escape(row["t"])}</h4><p>{escape(row["n"])}</p>') + '</li>' for row in rows)
         shelves += (f'<section id="{ident}" class="tg-shelf tg-{ident}" aria-labelledby="{ident}-heading"><div class="tg-shelf-cap">'
-                    f'<h3 id="{ident}-heading">{label}</h3></div><ul class="tg-resources">{items}</ul></section>')
+                    f'<h3 id="{ident}-heading" class="lp-mincho">{label}</h3></div><ul class="tg-resources">{items}</ul></section>')
     return f'<div class="tp-block"><h2>まず読む記事</h2><div class="tg-shelves">{shelves}</div></div>' if shelves else ''
 
 
@@ -167,10 +169,11 @@ def media_section(topic, catalog):
             continue
         lead = found.get('動画') or found['図解']
         if '動画' in found:
-            image = f'https://i.ytimg.com/vi/{video_id(lead)}/mqdefault.jpg'
+            base = f'https://i.ytimg.com/vi/{video_id(lead)}/'
+            image, sizes = base + 'mqdefault.jpg', f' srcset="{base}mqdefault.jpg 320w, {base}hqdefault.jpg 480w" sizes="(max-width:680px) 78vw, 330px"'
         else:
-            image = lead.get('img') or ''
-        picture = f'<img src="{escape(image)}" alt="" width="320" height="180" loading="lazy" decoding="async">' if image else ''
+            image, sizes = lead.get('img') or '', ''
+        picture = f'<img src="{escape(image)}"{sizes} alt="" width="320" height="180" loading="lazy" decoding="async">' if image else ''
         kinds = ''.join(anchor(found[kind]['u'], label) for kind, label in MEDIA_LABELS.items() if kind in found)
         # 画像は下の「動画を見る」と同じ行き先なので、読み上げとキーボード操作では1回だけ通る。
         thumb = anchor(lead['u'], picture, ' class="tp-thumb" tabindex="-1" aria-hidden="true"')
@@ -189,7 +192,7 @@ def tools_section(slug, topic, catalog):
                     for row in rows)
     more = '' if slug == 'medical-ai' else f'<p class="tp-more"><a href="{HANDOUTS}">患者さん向けの配布資料を探す</a></p>'
     title = escape(topic.get('tools_title', 'ツール'))
-    return (f'<section id="tools" class="tp-block" aria-labelledby="tools-heading"><h2 id="tools-heading">{title}</h2>'
+    return (f'<section id="tools" class="tp-block lp-split" aria-labelledby="tools-heading"><h2 id="tools-heading">{title}</h2>'
             f'<ul class="tp-tools">{cards}</ul>{more}</section>')
 
 
@@ -209,13 +212,13 @@ def latest_section(slug, topic, items):
     for x in latest_articles(slug, topic, items):
         reader = f'<span>{labels[x["a"]]}</span>' if x.get('a') in labels else ''
         title = re.sub('【[^】]*】$', '', x['t'].split('｜')[0].strip())  # 読者の別は下の行に出す
-        rows += (f'<li>{anchor(x["u"], escape(title))}<p class="tg-kind"><time datetime="{escape(x["d"])}">'
+        rows += (f'<li>{anchor(x["u"], escape(title))}<p class="tg-kind"><time class="lp-num" datetime="{escape(x["d"])}">'
                  f'{escape(x["d"].replace("-", "/"))} 公開</time>{reader}</p></li>')
-    return (f'<section id="latest" class="tp-block" aria-labelledby="latest-heading"><h2 id="latest-heading">新しい記事</h2><ul class="tp-latest">{rows}</ul></section>'
+    return (f'<section id="latest" class="tp-block lp-split" aria-labelledby="latest-heading"><h2 id="latest-heading">新しい記事</h2><ul class="tp-latest">{rows}</ul></section>'
             if rows else '')
 
 
-def topic_page(slug, name, term, topic, notice, items, catalog, themes):
+def topic_page(slug, name, term, topic, notice, items, catalog):
     url = f'{SITE}{slug}.html'
     title = f'{name}の案内｜医知創造ラボ'
     intro = escape(topic['intro'])
@@ -228,26 +231,22 @@ def topic_page(slug, name, term, topic, notice, items, catalog, themes):
     jump = ''.join(f'<a href="#{ident}">{label}</a>' for ident, label, body in parts if body)
     by_id = {ident: body for ident, _, body in parts}
     body = by_id['care'] + reading + by_id['media'] + by_id['tools'] + latest_section(slug, topic, items)
-    others = ''.join(f'<a href="{other}.html">{escape(label)}</a>' for other, label in themes.items() if other != slug)
-    return f"""<!doctype html>
+    hero = lumen_pages.topic_hero(slug, name, intro, f'{emergency_notice(notice)}<nav class="tg-jump lp-jump" aria-label="このページの内容">{jump}</nav>')
+    share = lumen_pages.share_meta(slug, title, topic['intro'], url, f'医知創造ラボ　テーマ別ガイド　{name}')
+    return lumen_pages.with_font(lumen_pages.keep_words(f"""<!doctype html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title><meta name="description" content="{intro}">
 <link rel="canonical" href="{url}">
-<meta property="og:type" content="website"><meta property="og:locale" content="ja_JP"><meta property="og:site_name" content="医知創造ラボ"><meta property="og:url" content="{url}"><meta property="og:title" content="{title}"><meta property="og:description" content="{intro}"><meta property="og:image" content="{SITE}assets/topics/{slug}.jpg"><meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#17483c">
-<link rel="icon" href="assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/topic-guides.css?v=20261125"><link rel="stylesheet" href="assets/topic-page.css?v=20261222">
-<script>try{{var t=localStorage.getItem('ichisouzo-theme');if(t==='dark')document.documentElement.dataset.theme=t;}}catch(e){{}}</script>
-</head><body class="tg-page tp-page"><a class="tg-skip" href="#content">本文へ移動</a>
-<header class="tg-mast"><div class="tg-wrap tg-mast-inner">
-<a class="tg-brand" href="./" aria-label="医知創造ラボ トップ"><img src="assets/mark.svg" width="42" height="42" alt=""><span>医知創造ラボ<small lang="en">Ichisouzo Lab</small></span></a>
-<nav aria-label="主なページ"><a href="./">トップ</a><a href="./#themes">テーマ一覧</a></nav>
-</div></header><main id="content" tabindex="-1"><div class="tg-wrap">
-<nav class="tg-crumbs" aria-label="パンくず"><a href="./">トップ</a><span aria-hidden="true">/</span><span aria-current="page">{name}</span></nav>
-<div class="tp-intro"><p class="tg-section-tag">テーマの案内</p><h1>{name}</h1><p class="tg-intro-line">{intro}</p></div>
-{emergency_notice(notice)}
-<nav class="tg-jump tp-jump" aria-label="このページの内容">{jump}</nav>
+{share}
+{lumen_pages.head_common()}
+</head><body class="lp lp-topic" data-theme-key="{slug}"><a class="skip-link" href="#content">本文へ移動</a>
+{lumen_pages.header(slug)}
+<main id="content" tabindex="-1">{hero}
+<div class="lp-sheet">
 {body}
-<section id="more" class="tp-end" aria-labelledby="more-heading"><h2 id="more-heading">{name}をもっと調べる</h2><p><a class="tg-text-link" href="./?q={quote(term)}#library">記事・図解・動画・ツールを探す</a></p>
-<h3>ほかのテーマ</h3><nav aria-label="ほかのテーマ">{others}</nav></section>
-</div></main><footer class="tg-end"><div class="tg-wrap tg-end-inner"><div><strong>医知創造ラボ</strong></div><nav aria-label="関連ページ"><a href="https://blog.ichisouzo-lab.com/entry/2026/05/22/074937">監修者・編集方針</a><a href="./#library">資料一覧を検索する</a><a href="guide.html#analytics">アクセス計測について</a></nav></div></footer></body></html>
-"""
+<section id="more" class="tp-end" aria-labelledby="more-heading"><div class="lp-more"><h2 id="more-heading">{name}をもっと調べる</h2><a class="button primary" href="./?q={quote(term)}#library">記事・図解・動画・ツールを探す</a></div>
+{lumen_pages.other_themes(slug)}</section>
+</div></main>
+{lumen_pages.footer(slug)}
+</body></html>
+"""))

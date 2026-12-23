@@ -436,29 +436,24 @@ def test_render_page_embeds_contact_link():
 
 # ---- 明朝見出しのフォント ----
 
-def test_serif_subset_collects_serif_headings_but_not_body_text():
-    page = ('<section class="hero"><h1>知ることが、<br><em>安心</em></h1><p>本文は含めない</p></section>'
-            '<article class="tool-path"><h3>道具</h3><p>説明</p></article>')
-    text = bp.serif_text(page)
+def test_home_text_collects_headings_but_not_body_text():
+    page = ('<section><h1>知ることが、<br><em>安心</em></h1><p>鯨と鮪</p></section>'
+            '<article class="tool-path"><h3>道具</h3><p>鰯</p></article>')
+    text = bp.home_text(page)
     assert set('知ることが、安心道具') <= set(text)
-    assert not set('本文含説明') & set(text)
+    assert not set('鯨鮪鰯') & set(text)
     assert set('医療と健康') <= set(text)
 
 
 def test_serif_subset_url_is_replaced_in_place():
-    page = '<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500&display=swap&text=old" rel="stylesheet">'
+    page = f'<link href="{bp.HOME_FONT_URL}old" rel="stylesheet">'
     out = bp.with_serif_subset(page, '安心')
     assert 'text=%E5%AE%89%E5%BF%83"' in out and 'old' not in out
 
 
-def test_built_pages_load_only_the_serif_subset_that_covers_every_heading():
+def test_script_written_theme_names_are_in_the_heading_subset():
+    # カードの代替図柄に app.js が書くテーマ名も、見出しの文字に含める。
     root = Path(bp.__file__).resolve().parent
-    home = (root / "index.html").read_text(encoding="utf-8")
-    guide = (root / "guide.html").read_text(encoding="utf-8")
-    assert "Noto+Sans+JP" not in home and "Noto+Sans+JP" not in guide
-    match = re.search(r'Noto\+Serif\+JP:wght@500&display=swap&text=([^"]+)', guide)
-    assert match and set(bp.serif_text(guide)) <= set(unquote(match.group(1)))
-    # カードの代替図柄に app.js が書くテーマ名も、明朝の文字に含める。
     names = re.findall(r"^\s*'([^']+)': /", (root / "app.js").read_text(encoding="utf-8"), re.M)
     assert names and set("".join(names) + "医療と健康") <= set(bp.SERIF_EXTRA)
 

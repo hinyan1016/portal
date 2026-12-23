@@ -5,7 +5,8 @@
 ## 構成
 
 - `src/index.html`：トップページの正本。`build_portal.py` で `index.html` に反映。
-- `assets/lumen.css`：トップページの見た目（2026-12-23〜）。`styles.css`：ほかのページのレスポンシブ表示・ダークモード。
+- `assets/lumen-base.css`：全ページに共通する色・書体・ヘッダー・花の棚・フッター・ダークモード。`assets/lumen.css`：トップだけの見た目。`assets/lumen-pages.css`・`assets/lumen-pages.js`：トップ以外の12ページの見た目と動き。
+- `lumen_pages.py`：トップ以外の12ページに共通する枠（ヘッダー・冒頭の花・ほかのテーマの棚・フッター・SNS共有の設定）。詳しくは下の「2026-12-24　ほかのページの見た目をトップにそろえる」。
 - `assets/lumen-ui.js`・`assets/lumen-scene.js`・`assets/lumen-sound.js`：トップの冒頭の操作・光の場面（WebGL2）・音（WebAudio）。詳しくは下の「2026-12-23　トップの見た目を全面刷新」。
 - `guide.html`：目的別の使い方と保存機能の案内。
 - `app.js`：横断検索、読者・形式・テーマ絞り込み、並べ替え、保存、閲覧履歴、検索条件共有。
@@ -13,7 +14,7 @@
 - `scripts/refresh_catalog.py`：公開RSS・サイトマップ・図解/スライドマニフェスト・公開ツール一覧から更新。
 - `scripts/build_thumbs.py`：図解カード用の軽量サムネイル `thumbs/<slug>.webp`（16:9・幅800px以下）を作る。元画像の大きさを `thumbs/sources.json` に記録し、変わった図解だけ作り直す。
 - `scripts/article_images.py`：記事カードの画像。ブログのアーカイブ一覧に載るアイキャッチ（本文の先頭画像。多くはインフォグラフィック）の上部を16:9で切り出し、`thumbs/articles/<記事の日時>.webp`（幅640px）にする。アイキャッチが診断支援ツールの図解なら `thumbs/<slug>.webp` を流用する。対応表は `scripts/article_images.json`。定期実行では一覧の1ページ目と巡回中の1ページだけを読み、全ページを約2週間で1周する。全件を読み直すときは `--all`。
-- `scripts/build_brand_images.py`：SNS共有画像 `assets/og-image.png` とアイコンを書き出す。デザインを変えたときだけ手元で実行。
+- `scripts/build_brand_images.py`：SNS共有画像 `assets/share/*.jpg`（トップ用1枚とテーマ別9枚）とアイコンを書き出す。デザインを変えたときだけ手元で実行。1枚だけなら `--only stroke`。
 - `scripts/series_metadata.json`：公開本文などで確認したシリーズの回番号。日次更新でも保持する。
 - `scripts/stage_site.py`：公開用ファイルだけを `_site/` に配置。あわせて `scripts/blog_thumbs.py` で `blog-thumbs.json`（ブログトップの記事カード用。記事の日時→軽量サムネイルの対応表）をカタログから作る。リポジトリには置かず、公開のたびに作り直す（2026-11-14〜。ブログ側の使い方は `medical-content/blog/hatena-homepage-20261114/README.md`）。
 
@@ -29,7 +30,7 @@ python -m http.server 4189 --bind 127.0.0.1
 ```
 
 `--tools-dir` は省略可。公開版と同じ大きさのローカル画像だけを流用し、ほかは公開URLから取得する。
-`build_portal.py` は明朝見出しに使う文字を `src/index.html` と `guide.html` から集め、Webフォントの読み込みURL（`text=`）を書き換える。
+`build_portal.py` は明朝見出しに使う文字をページごとに集め、Webフォントの読み込みURL（`text=`）を書き換える。
 
 ブラウザーで http://127.0.0.1:4189/ を開く。
 
@@ -49,7 +50,7 @@ python -m http.server 4189 --bind 127.0.0.1
 - カタログは6時間ごとに更新する（`Update portal stats`）。`catalog-meta.json` の更新時刻が12時間以内なら、表示時に公開RSS（約1.6MB）・資料一覧を取得しない。GitHubの定期実行は数時間遅れることがあるため、更新2回分の余裕を取る。古いときだけ、表示後の空き時間に取得して反映する。
 - 記事カードの画像は、図解マニフェストの `blog_url` が一致する図解を優先し、無ければアイキャッチから作った `thumbs/articles/` を使う（2026-10-21 から。それ以前は図解マニフェストの一致だけで、記事1,337件中159件にしか画像が無かった）。本文に画像が1枚も無い記事は、形式の図柄で表示する。
 - 公開フィード取得に失敗しても同梱カタログで検索できる。図解の画像は `thumbs/` の軽量版だけを使い、原寸PNG（1枚約2MB）は読まない。軽量版が無いものは形式の図柄で代替。
-- 文字はOS標準の日本語フォント（Mac/iPhoneはヒラギノ、WindowsはBIZ UDPゴシック）。明朝の見出しだけ Noto Serif JP を使う文字に絞って読む。文字サイズは rem 指定で、ブラウザーの文字サイズ設定を反映する。
+- 文字はOS標準の日本語フォント（Mac/iPhoneはヒラギノ、WindowsはBIZ UDPゴシック）。明朝の見出しだけ、しっぽり明朝 B1（極太）を使う文字に絞って読む。文字サイズは rem 指定で、ブラウザーの文字サイズ設定を反映する。
 - スマホ（幅680px以下）は一覧の初期表示と「もっと見る」を6件ずつ、PCは9件ずつ。
 - 表示される日付は記事/資料の公開日。日付不明のものに推測の日付を付けない。
 - トップの「おすすめ3件」は `weekly_picks.py` が公開カタログから記事・図解・ツールを各1件選ぶ。日本時間の月曜を週の区切りとし、その週の最初の自動更新処理で切り替える。週内は選んだURLを維持する。
@@ -64,13 +65,14 @@ python -m http.server 4189 --bind 127.0.0.1
 - カタログ（`search-index.json`）から消えた記事・動画・ツールは、次の更新で自動的に外れる。セルフチェック（check.ichisouzo-lab.com）はカタログに無いため外れない。URLを変えたときは `topics.json` も直す。
 - 削除・非公開になった動画は `refresh_home.py` の「テーマページの動画」が見つけ、`scripts/home_state.json` の `hidden_videos` に記録して外す。限定公開に変えた動画は見分けられないので、`topics.json` から手で外す。
 - 「新しい記事」は、題名の前半にテーマの言葉がある記事を新しい順に3件。上の欄に載せた記事は除く。
-- 見た目は `assets/topic-guides.css`（頭痛・認知症と共通）と `assets/topic-page.css`（7ページ専用）。
+- 見た目は `assets/lumen-base.css` と `assets/lumen-pages.css`（2026-12-24〜）。
 ## テスト
 
 ```powershell
 python -m pytest tests -q -p no:cacheprovider --basetemp ./test-tmp
 python tests/browser_redesign.py
 python tests/browser_runtime.py
+python tests/browser_subpages.py
 node --check app.js
 python scripts/stage_site.py
 ```
@@ -245,3 +247,19 @@ python tests/browser_home_discovery.py --shots tests/browser-artifacts/home-disc
 - 資料一覧が並ぶまで取っておく高さは `assets/lumen.css` の `--grid-wait`。カードの作りや件数を変えたら、幅ごとに測り直す。
 - 光が飛ぶ場面の明るさや速さを変えたら、点滅の検査（`--part flash`）を必ず通す。
 - 経緯・確認結果・画像の作り方は `docs/home-lumen-20261223/DELIVERY.md`。
+
+### 2026-12-24　ほかのページの見た目をトップにそろえる
+
+- 対象はテーマ別の9ページ・`guide.html`・`article-updates.html`・`comment.html` の12ページと、SNS共有画像10枚。冒頭にテーマの花（テーマのないページは綿毛）を置き、押す所・棚・夜の帯・フッターをトップと同じ部品にした。
+- 枠は `lumen_pages.py` が作る。生成する8ページ（テーマ7・更新一覧）は毎回すべて組み立てる。手書きの4ページ（`guide`・`headache`・`dementia`・`comment`）は、`<!-- lp:名前 -->` から `<!-- /lp:名前 -->` の間だけを `build_portal.py` が書き直す。文章はその外に書く。コメントのページは、これまでどおり札の中を書き換えて push すれば反映される。
+- 見た目を変えたら版を上げる。`assets/lumen-pages.css`・`lumen-pages.js` は `lumen_pages.py` の `VERSION`、`assets/lumen-base.css` は `SHARED` と `src/index.html` の `?v=` の両方（食い違いは `tests/test_lumen_pages.py` が見つける）。
+- 開いた直後の順番は決まっている。文字と地の色だけの1枚目 → 花・濃淡・影（`lm-lit`）→ 見出しの書体 → 本文の欄を上から1つずつ仕上げる（`lp-near`。写真・濃淡・影が入り、済むと `lm-late` が外れる）→ 花に集まる光。合図は `lumen_pages.py` の `SCRIPT` と `assets/lumen-pages.js` にある。
+- 冒頭とそのすぐ下の欄には、濃淡・影・ぼかし・`opacity`・マスク・角丸の切り抜きをむやみに足さない。起動直後のスマホでは、描き方の種類が1つ増えるごとに0.1〜0.3秒かかる。足したら速度を測る。
+- `assets/lumen-base.css` はトップとも共通。ここを変えたら、トップの速さも測る（ロゴの輪を遅らせる1行だけで、トップが90点台から70点台に落ちたことがある）。
+- スマホの冒頭の「夜の光」と、頭痛・認知症の2枚の札の濃淡は、CSSの濃淡を写した小さな画像（`assets/lumen/` の `night-*.webp`・`card-*.webp`）。テーマの色か濃淡を変えたら `python -X utf8 scripts/build_night_images.py` で作り直す（食い違いは `tests/test_lumen_pages.py` が見つける）。
+- 花に集まる光は、5秒以内に止まる。動きを減らす設定と、トップで「動きを止める」を選んだときは動かない。音は鳴らない。
+- 119番の案内があるページは、題名を上に寄せて、開いてすぐの画面に案内が入るようにしている（`is-urgent`）。
+- 文節で折る指定でも、語の途中で行が折れることがある。`tests/browser_subpages.py --part layout` が「語の途中の折れ」として挙げた語は、`lumen_pages.py` の `KEEP` に足す。
+- 印刷は、いつも明るい配色で、花と夜の色を外して刷る。
+- 以前の `styles.css`・`assets/topic-guides.css`・`assets/topic-page.css`・`assets/og-image.png`・`assets/topics/*.jpg` は、どのページからも使っていない。古い版を開いたままの端末と、元に戻すときのために置いてある。
+- 画面を変えたら `python tests/browser_subpages.py`（配置・文字の濃さ・操作・Firefox と WebKit の4組）を通す。経緯と確認結果は `docs/home-lumen-20261223/PAGES.md`。

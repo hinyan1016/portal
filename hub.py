@@ -6,6 +6,7 @@ from urllib.parse import urlsplit
 from home_sections import render_latest_videos
 from topic_pages import Catalog, load_topics, topic_page
 import lumen_home
+import lumen_pages
 
 BLOG = 'https://blog.ichisouzo-lab.com/entry/'
 TOPICS = {
@@ -123,13 +124,13 @@ def build(root, html, feed):
         if videos:
             shelf += f'<a class="hub-video-more" href="./?audience={key}&amp;kind=動画#library">{label}向けの動画一覧 →</a>'
         templates += f'<template id="news-{key}">{cards}</template><template id="videos-{key}">{shelf}</template>'
-    themes = {'headache':'頭痛','dementia':'認知症', **{slug: name for slug, (name, _) in TOPICS.items()}}
+    themes = lumen_pages.THEMES
     topics = load_topics()
     catalog = Catalog(index, state.get('hidden_videos', []))
     for slug, (name, term) in TOPICS.items():
-        page = topic_page(slug, name, term, topics[slug], EMERGENCY.get(slug), items, catalog, themes)
+        page = topic_page(slug, name, term, topics[slug], EMERGENCY.get(slug), items, catalog)
         (root / (slug+'.html')).write_text(page, encoding='utf8', newline='\n')
-    menu = lumen_home.render_plates(themes)
+    menu = lumen_pages.render_plates(themes)
     html = lumen_home.fill(html, themes, index, items)
     rank = feed.get('ranking', {})
     by_url = {x['u']:x for x in items if x['k']=='記事'}

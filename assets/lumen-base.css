@@ -1,0 +1,167 @@
+/* 総合サイトの全ページに共通する意匠（2026-12-23）。トップ（index.html）と、ほかの12ページが最初に読み込む。
+   色・余白・書体は :root の変数でまとめて管理する。トップだけの見た目は lumen.css、ほかのページの中身は lumen-pages.css に書く。
+   ここを変えたら、src/index.html と lumen_pages.py の版の印（?v=）を上げる。 */
+
+/* ───────── 色と書体 ───────── */
+:root{
+  --paper:#f4f7f6;--surface:#fff;--soft:#e7eeec;--ink:#0d282d;--muted:#486065;--line:#d2dddb;--accent:#0c5a5a;--accent-soft:#dcebe8;
+  --warm:#ad4323;--warm-soft:#fbe8da;--focus:#a3480f;
+  --night:#06191e;--night-2:#0b272d;--cream:#f5f1e6;--cream-2:#cbd8d5;--glow:#f6bd8d;
+  --mincho:'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho','YuMincho',serif;
+  --numeral:var(--mincho);
+  --sans:'Hiragino Sans','Hiragino Kaku Gothic ProN','BIZ UDPGothic','Yu Gothic UI',Meiryo,system-ui,sans-serif;
+  --gutter:clamp(20px,5vw,76px);--wide:1480px;--radius:22px;--bar:76px;
+  --h2:clamp(1.95rem,1.25rem + 2.6vw,3.5rem);--gap:clamp(64px,9vw,132px);
+  --out:cubic-bezier(.16,1,.3,1);--shadow:0 24px 60px -28px rgb(8 42 48/.35);
+  color-scheme:light;
+}
+@media screen{   /* 紙には、いつも明るいほうの配色で刷る */
+:root[data-theme=dark]{
+  --paper:#081b20;--surface:#0e292f;--soft:#0c2329;--ink:#edf3f1;--muted:#a9bebc;--line:#21424a;--accent:#93dccd;--accent-soft:#143a40;
+  --warm:#f5b287;--warm-soft:#33261f;--focus:#f5b287;--shadow:0 24px 60px -28px rgb(0 0 0/.7);color-scheme:dark;
+}
+}
+/* テーマごとの光の色。鍵盤・花の棚・粒で同じ色を使う。 */
+[data-theme-key=headache],.tr-themes a[href^=headache]{--tint:240 208 216}
+[data-theme-key=dementia],.tr-themes a[href^=dementia]{--tint:122 176 255}
+[data-theme-key=epilepsy],.tr-themes a[href^=epilepsy]{--tint:188 152 255}
+[data-theme-key=parkinson],.tr-themes a[href^=parkinson]{--tint:255 104 92}
+[data-theme-key=stroke],.tr-themes a[href^=stroke]{--tint:146 138 255}
+[data-theme-key=vertigo],.tr-themes a[href^=vertigo]{--tint:158 220 124}
+[data-theme-key=numbness],.tr-themes a[href^=numbness]{--tint:255 142 200}
+[data-theme-key=sleep],.tr-themes a[href^=sleep]{--tint:132 230 222}
+[data-theme-key=medical-ai],.tr-themes a[href^=medical-ai]{--tint:255 200 82}
+
+/* ───────── 土台 ───────── */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px;-webkit-text-size-adjust:100%;scrollbar-color:#6f8f8e transparent}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.85 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip;overflow-wrap:anywhere;line-break:strict}
+::selection{background:#f6bd8d;color:#1a1410}
+h1,h2,h3,h4,p,figure,ul,ol{margin:0}
+h1,h2,h3,h4{line-height:1.45;font-weight:700;text-wrap:balance}
+p,li,dd{text-wrap:pretty}
+@supports(word-break:auto-phrase){body{word-break:auto-phrase}}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+svg{width:24px;height:24px;flex:none;overflow:visible;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+button,input,select{font:inherit;color:inherit}
+button{background:none;border:0;padding:0;cursor:pointer}
+a,button,input,select{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--focus);outline-offset:4px;border-radius:6px}
+[hidden]{display:none!important}
+.wrap,.tg-wrap{width:min(var(--wide),100% - 2*var(--gutter));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip-link{position:fixed;top:-100px;left:20px;z-index:100;padding:12px 18px;border-radius:10px;background:var(--cream);color:#10272b;font-weight:700}
+.skip-link:focus{top:12px}
+
+.eyebrow{font-size:.875rem;font-weight:600;color:var(--muted);line-height:1.6}
+
+/* ボタンと文字リンク */
+.button,.tg-solid,.tg-outlined{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:52px;padding:10px 26px;border-radius:999px;font-weight:700;font-size:.9375rem;line-height:1.5;text-align:center;transition:background-color .25s,color .25s,border-color .25s,transform .4s var(--out)}
+.button.primary,.tg-solid{background:var(--ink);color:var(--paper);border:1px solid var(--ink)}
+.button.primary:hover,.tg-solid:hover{background:var(--accent);border-color:var(--accent)}
+.button.secondary,.tg-outlined{border:1px solid color-mix(in srgb,var(--ink) 38%,transparent);color:var(--ink)}
+.button.secondary:hover,.tg-outlined:hover{border-color:var(--ink);background:var(--surface)}
+.button:active,.tg-solid:active,.tg-outlined:active{transform:scale(.97)}
+.button.light{background:var(--cream);color:#10272b}
+.button.light:hover{background:#fff}
+.quiet-link,.tg-text-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:.9375rem;font-weight:600;color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.35em;text-decoration-color:color-mix(in srgb,currentColor 45%,transparent);transition:text-decoration-color .2s}
+.quiet-link:hover,.tg-text-link:hover{text-decoration-color:currentColor}
+
+/* ───────── ヘッダー ───────── */
+.site-header{position:sticky;top:0;z-index:50;background:var(--night);color:var(--cream);--focus:var(--glow)}
+.header-inner{display:flex;align-items:center;gap:28px;min-height:var(--bar)}
+.brand{display:inline-flex;align-items:center;gap:12px;flex:none;font:800 1.25rem/1.15 var(--mincho);letter-spacing:.04em}
+.brand img{border-radius:12px;box-shadow:0 0 0 1px rgb(255 255 255/.22)}
+.brand small{display:block;margin-top:5px;font:400 .6875rem/1 var(--numeral);letter-spacing:.2em;color:color-mix(in srgb,currentColor 82%,transparent)}   /* opacity にすると、重ね合わせの準備で最初の表示が遅れる */
+.global-nav{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:0 clamp(14px,1.7vw,28px);margin-left:auto;font-size:.875rem;font-weight:600}
+.global-nav a{position:relative;display:inline-flex;align-items:center;min-height:44px;white-space:nowrap}
+.global-nav a::after{content:"";position:absolute;left:0;right:0;bottom:7px;height:1.5px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .5s var(--out)}
+.global-nav a:hover::after,.global-nav a:focus-visible::after{transform:scaleX(1);transform-origin:left}
+.icon-button{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;transition:background-color .25s}
+.icon-button:hover,.collection-button:hover{background:color-mix(in srgb,currentColor 12%,transparent)}
+.icon-button svg,.collection-button svg{width:21px;height:21px}
+.lm-js .site-header{position:fixed;inset:0 0 auto;background:transparent;transition:background-color .45s,color .45s,box-shadow .45s}
+.lm-js .site-header::before{content:"";position:absolute;inset:0 0 -34px;z-index:-1;background:linear-gradient(180deg,rgb(4 18 23/.72),rgb(4 18 23/.34) 58%,transparent);pointer-events:none;transition:opacity .35s}
+.lm-js .site-header.is-on-sheet{background:color-mix(in srgb,var(--paper) 88%,transparent);-webkit-backdrop-filter:blur(16px) saturate(1.4);backdrop-filter:blur(16px) saturate(1.4);color:var(--ink);box-shadow:0 1px 0 var(--line);--focus:#a3480f}
+.lm-js .site-header.is-on-sheet::before{opacity:0}
+:root[data-theme=dark] .site-header.is-on-sheet{--focus:#f5b287}
+
+/* テーマから探す：花の棚 */
+.tr-themes{padding-top:clamp(56px,7vw,104px)}
+.tr-themes h2{width:min(var(--wide),100% - 2*var(--gutter));margin:0 auto clamp(22px,2.6vw,38px)}
+.tr-themes nav{display:flex;gap:clamp(6px,.7vw,11px);height:clamp(320px,35vw,540px);padding-inline:clamp(10px,1.4vw,24px)}
+.tr-themes nav a{position:relative;isolation:isolate;flex:1 1 0;min-width:0;overflow:hidden;border-radius:clamp(18px,1.8vw,28px);background:#0a262c;color:var(--cream);transition:flex-grow .9s var(--out);--focus:var(--glow)}
+.tr-themes nav a:focus-visible{outline-offset:-6px;border-radius:clamp(18px,1.8vw,28px)}
+.tr-themes nav img{position:absolute;left:50%;top:0;height:100%;width:auto;max-width:none;transform:translateX(-50%);transition:filter .6s}
+.tr-themes nav a::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,rgb(5 20 25/.86),rgb(5 20 25/.56) 26%,transparent 52%),radial-gradient(circle at var(--mx,50%) var(--my,120%),rgb(var(--tint)/.34),transparent 42%);opacity:.95;transition:opacity .5s}
+.tr-themes nav span{writing-mode:vertical-rl}
+.tr-themes nav a>span{position:absolute;z-index:2;bottom:clamp(16px,1.8vw,26px);left:clamp(10px,1.1vw,18px);font:800 clamp(1.0625rem,1.5vw,1.5rem)/1.2 var(--mincho);letter-spacing:.08em;white-space:nowrap;text-shadow:0 1px 14px rgb(4 18 23/.95)}
+@media(hover:hover){.tr-themes nav a:hover,.tr-themes nav a:focus-visible{flex-grow:2.7}.tr-themes nav a:hover img{filter:brightness(1.12)}}
+
+/* ───────── 注意書きとフッター ───────── */
+.notice.wrap{width:auto;margin:0;padding:30px max(var(--gutter),(100% - var(--wide))/2);background:var(--night);color:var(--cream-2);font-size:.875rem}
+.notice strong{color:var(--cream)}
+.site-footer{position:relative;z-index:1;padding:clamp(36px,5vw,72px) 0 30px;background:var(--night);color:var(--cream);--focus:var(--glow)}
+.footer-main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:32px clamp(32px,6vw,110px);padding-bottom:40px}
+.footer-main>div>p{margin-top:18px;font:800 clamp(1.375rem,2.2vw,2.125rem)/1.5 var(--mincho)}
+.footer-main nav{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,13.5em),1fr));gap:0 24px;align-content:start;font-size:.9375rem}
+.footer-main nav a,.footer-bottom a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline transparent;text-underline-offset:.35em;transition:text-decoration-color .2s}
+.footer-main nav a:hover,.footer-bottom a:hover{text-decoration-color:currentColor}
+.footer-bottom{display:flex;flex-wrap:wrap;align-items:center;gap:0 28px;padding-top:18px;border-top:1px solid rgb(255 255 255/.18);font-size:.8125rem;color:var(--cream-2)}
+.footer-bottom a:last-child{margin-left:auto}
+
+/* ───────── 画面幅ごとの調整 ───────── */
+@media(max-width:900px){
+  :root{--bar:64px}
+  html{scroll-padding-top:80px}
+  .tr-themes nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));height:auto;padding-inline:var(--gutter);gap:9px}
+  .tr-themes nav a{aspect-ratio:4/5}
+  .tr-themes nav img{inset:0;width:100%;height:100%;object-fit:cover;transform:none}
+  .tr-themes nav a::before{background:linear-gradient(270deg,rgb(5 20 25/.74),transparent 56%)}
+  .tr-themes nav a>span{top:18px;right:18px;bottom:auto;left:auto}
+  .footer-main{grid-template-columns:1fr}
+}
+@media(max-width:680px){
+  :root{--bar:56px;--gutter:20px;--gap:64px;--h2:clamp(1.6875rem,7.4vw,2.25rem)}
+  html{scroll-padding-top:68px}
+  body{line-height:1.8}
+  .brand{gap:9px;font-size:min(1rem,5vw)}
+  .brand img{width:32px;height:32px;border-radius:10px}
+  .brand small{letter-spacing:.055em;margin-top:4px}
+  .icon-button{width:40px}
+  .tr-themes{padding-top:56px}
+  .tr-themes nav a{border-radius:20px}
+  .tr-themes nav a>span{top:14px;right:12px;font-size:1.0625rem;letter-spacing:.04em}
+  .footer-main nav{grid-template-columns:1fr 1fr;gap:0 16px;font-size:.875rem}
+  .footer-bottom a:last-child{margin-left:0}
+}
+@media(max-width:365px){
+  :root{--gutter:14px}
+  .brand{font-size:min(.9375rem,4.7vw);gap:7px}
+  .brand img{width:28px;height:28px}
+  .brand small{letter-spacing:.02em}
+  .icon-button{width:36px}
+}
+
+/* ───────── 動き（減らす設定では出さない） ───────── */
+/* 画面の位置に連動する動き。対応していないブラウザーでは、最初から完成した形で表示する。 */
+@media(prefers-reduced-motion:no-preference){
+  @supports(animation-timeline:view()){
+    @media(min-width:901px){
+      .tr-themes nav a{animation:lm-shelf linear both;animation-timeline:view(block);animation-range:entry 0% entry calc(46% + 5%*var(--i,0))}
+      .tr-themes nav a:nth-child(2n){--i:3}.tr-themes nav a:nth-child(3n){--i:6}.tr-themes nav a:nth-child(5n){--i:1}
+      @keyframes lm-shelf{from{transform:translateY(calc(40px + 14px*var(--i,0)))}}
+    }
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+@media print{
+  .site-header,.skip-link{display:none!important}   /* 固定の部品は、紙では全ページに刷られて本文に重なる */
+  .notice.wrap,.site-footer{background:none!important}
+  .notice.wrap,.notice.wrap *,.site-footer,.site-footer *{color:#000!important}
+  *{animation:none!important;transition:none!important;text-shadow:none!important}
+}

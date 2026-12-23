@@ -7,6 +7,7 @@ from html import escape
 import json
 import re
 
+from lumen_pages import upright
 from topic_pages import LATEST, MEDICAL_AI
 
 # 題名の前半だけを見る区切り（話のついでに出てくる言葉を除く）。
@@ -49,21 +50,9 @@ def theme_rows(themes, index, articles):
     return rows
 
 
-def upright(name):
-    """縦書きの中の英字は、横に組んで1文字分に収める。"""
-    return re.sub(r'[A-Za-z]+', lambda m: f'<span class="lm-tcy">{m[0]}</span>', escape(name))
-
-
 def render_keys(rows):
     return ''.join(f'<button type="button" class="lm-key" data-theme-key="{row["s"]}" aria-pressed="false" style="--len:{HEIGHTS[row["s"]]:g};--n:{i}">'
                    f'<span class="lm-key-name">{upright(row["n"])}</span></button>' for i, row in enumerate(rows))
-
-
-def render_plates(themes):
-    """「テーマから探す」の花の棚。"""
-    return ''.join(f'<a href="{slug}.html"><img src="assets/lumen/plate-{slug}-s.webp" srcset="assets/lumen/plate-{slug}-s.webp 288w, assets/lumen/plate-{slug}.webp 576w" '
-                   f'sizes="(max-width:680px) 32vw, 300px" width="576" height="720" alt="" loading="lazy" decoding="async"><span>{upright(name)}</span></a>'
-                   for slug, name in themes.items())
 
 
 def render_data(rows, total):

@@ -110,7 +110,7 @@ def run(shots):
             page.locator('#medical-news').scroll_into_view_if_needed()
             page.screenshot(path=str(shots / 'updates-390.png'))
             page.locator('a.home-updates-more').click()
-            expect(page.locator('#recent-updates h2')).to_have_text('最近更新した記事')
+            expect(page.locator('#recent-updates-title')).to_have_text('最近更新した記事')
             assert page.locator('#recent-updates li').count() > 3
 
             # 既存の更新履歴アンカーを共有しても、隠れたタブへ飛ばない。

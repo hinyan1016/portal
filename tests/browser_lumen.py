@@ -25,6 +25,8 @@ ROOT = Path(__file__).resolve().parents[1]
 GPU = ['--use-angle=d3d11', '--enable-gpu', '--ignore-gpu-blocklist'] if sys.platform == 'win32' else ['--enable-gpu', '--ignore-gpu-blocklist']
 PARTS = ('pc', 'phone', 'fallback', 'flash')
 LIVE = "document.documentElement.classList.contains('lm-live')"
+# 鍵盤が現れる動きの途中で押すと、Playwright が位置を合わせようとして画面を送ってしまう。開いたときも読み直したときも、灯り終わるのを待つ。
+LIT = "[...document.querySelectorAll('.lm-key,#lm-boost')].every(k => k.getAnimations().every(a => a.playState === 'finished'))"
 CATALOG = 'window.IchisouzoCatalog && IchisouzoCatalog.items.length > 0'
 # 出口につながる音を横から測る。
 TAP = """(function(){var c=AudioNode.prototype.connect;AudioNode.prototype.connect=function(t){
@@ -55,8 +57,7 @@ def page(browser, base, errors, size=(1440, 900), script='', ready=True, **kw):
             pg.wait_for_function(LIVE, timeout=15000)
         except Exception:
             raise Unchecked('この環境では WebGL2 の場面を描けません')
-        # 鍵盤が現れる動きの途中で押すと、Playwright が位置を合わせようとして画面を送ってしまう
-        pg.wait_for_function("[...document.querySelectorAll('.lm-key,#lm-boost')].every(k => k.getAnimations().every(a => a.playState === 'finished'))")
+        pg.wait_for_function(LIT)
     return ctx, pg
 
 
@@ -184,6 +185,7 @@ def check_pc(p, base, a, note):
     assert state(pg)['still'] and not state(pg)['running'] and pg.locator('#lm-motion').inner_text().strip() == '動かす'
     pg.reload(wait_until='load')
     pg.wait_for_function(LIVE)
+    pg.wait_for_function(LIT)
     assert state(pg)['still'] and not state(pg)['running'] and pg.evaluate('LumenHome.audio()') is None
     keys.nth(7).click()
     pg.wait_for_function("LumenHome.scene().state.reveal === 1", timeout=9000)
@@ -427,6 +429,7 @@ def check_flash(p, base, a, note):
         assert r['area'] < 0.25, (kind, r)
         pg.reload(wait_until='load')
         pg.wait_for_function(LIVE)
+        pg.wait_for_function(LIT)
     ctx.close()
     browser.close()
     assert not errors, errors
