@@ -62,21 +62,21 @@
     }
   ],
   "offline": {
-    "version": "v1.21",
-    "date": "2026-12-24",
-    "release_url": "https://github.com/hinyan1016/medical-ddx-tools/releases/tag/offline-v1.21",
+    "version": "v1.22",
+    "date": "2026-12-25",
+    "release_url": "https://github.com/hinyan1016/medical-ddx-tools/releases/tag/offline-v1.22",
     "full": {
-      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.21/ichisouzo-offline-v1.21-20261224.zip",
-      "size_mb": 1221.6,
-      "text": "1101件：ツール86・症状チェッカー30・ハンドアウト77（HTMLと印刷用PDF）・図解908"
+      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.22/ichisouzo-offline-v1.22-20261225.zip",
+      "size_mb": 1228.5,
+      "text": "1129件：ツール111・症状チェッカー30・ハンドアウト77（HTMLと印刷用PDF）・図解911"
     },
     "lite": {
-      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.21/ichisouzo-offline-lite-v1.21-20261224.zip",
-      "size_mb": 13.2,
-      "text": "193件：ツール86・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
+      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.22/ichisouzo-offline-lite-v1.22-20261225.zip",
+      "size_mb": 15.1,
+      "text": "218件：ツール111・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
     }
   },
-  "updated": "2026-12-24T10:16:26.018973+00:00",
+  "updated": "2026-12-24T20:38:41.536791+00:00",
   "weekly_picks": {
     "week": "2026-12-21",
     "items": [
@@ -127,38 +127,38 @@
     }
   ],
   "ranking": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "urls": [
-      "https://blog.ichisouzo-lab.com/entry/2026/05/07/161948",
       "https://blog.ichisouzo-lab.com/entry/2026/01/11/004510",
       "https://blog.ichisouzo-lab.com/entry/2025/12/22/142408",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/07/161948",
       "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547",
-      "https://blog.ichisouzo-lab.com/entry/2026/05/09/060709",
-      "https://blog.ichisouzo-lab.com/entry/2025/06/17/142436",
-      "https://blog.ichisouzo-lab.com/entry/2026/05/24/103920",
       "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850",
-      "https://blog.ichisouzo-lab.com/entry/2025/04/26/092856",
       "https://blog.ichisouzo-lab.com/entry/2026/01/28/111213",
-      "https://blog.ichisouzo-lab.com/entry/2025/04/25/194043",
-      "https://blog.ichisouzo-lab.com/entry/2025/05/06/165645",
-      "https://blog.ichisouzo-lab.com/entry/2026/05/04/033758",
-      "https://blog.ichisouzo-lab.com/entry/2026/01/14/234123",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/24/103920",
+      "https://blog.ichisouzo-lab.com/entry/2025/12/11/040651",
+      "https://blog.ichisouzo-lab.com/entry/2025/06/17/142436",
+      "https://blog.ichisouzo-lab.com/entry/2026/07/10/062004",
+      "https://blog.ichisouzo-lab.com/entry/2025/04/26/092856",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/09/060709",
+      "https://blog.ichisouzo-lab.com/entry/2025/04/10/072612",
       "https://blog.ichisouzo-lab.com/entry/2026/01/26/194020",
-      "https://blog.ichisouzo-lab.com/entry/2025/05/29/140015",
-      "https://blog.ichisouzo-lab.com/entry/2025/08/07/221658",
+      "https://blog.ichisouzo-lab.com/entry/2026/02/10/115631",
+      "https://blog.ichisouzo-lab.com/entry/2026/04/05/081707",
       "https://blog.ichisouzo-lab.com/entry/2026/04/14/063202",
+      "https://blog.ichisouzo-lab.com/entry/2026/02/09/210130",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/27/140457",
+      "https://blog.ichisouzo-lab.com/entry/2025/04/10/163417",
+      "https://blog.ichisouzo-lab.com/entry/2025/04/15/122215",
+      "https://blog.ichisouzo-lab.com/entry/2025/04/25/194043",
+      "https://blog.ichisouzo-lab.com/entry/2026/10/11/081138",
+      "https://blog.ichisouzo-lab.com/entry/2025/03/31/141108",
       "https://blog.ichisouzo-lab.com/entry/2026/04/22/135449",
       "https://blog.ichisouzo-lab.com/entry/2026/11/13/145043",
-      "https://blog.ichisouzo-lab.com/entry/2025/04/10/072612",
-      "https://blog.ichisouzo-lab.com/entry/2025/07/15/085735",
-      "https://blog.ichisouzo-lab.com/entry/2025/12/11/040651",
-      "https://blog.ichisouzo-lab.com/entry/2026/02/10/115631",
-      "https://blog.ichisouzo-lab.com/entry/2026/06/05/161854",
-      "https://blog.ichisouzo-lab.com/entry/2025/05/25/111458",
-      "https://blog.ichisouzo-lab.com/entry/2025/06/17/030841",
-      "https://blog.ichisouzo-lab.com/entry/2025/07/29/073902",
-      "https://blog.ichisouzo-lab.com/entry/2025/11/13/112926",
-      "https://blog.ichisouzo-lab.com/entry/2025/12/16/182311"
+      "https://blog.ichisouzo-lab.com/entry/2025/08/16/083402",
+      "https://blog.ichisouzo-lab.com/entry/2026/01/08/181551",
+      "https://blog.ichisouzo-lab.com/entry/2026/02/06/181222",
+      "https://blog.ichisouzo-lab.com/entry/2026/04/12/200741"
     ]
   },
   "weekly_feature": {
