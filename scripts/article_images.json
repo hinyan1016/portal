@@ -1,6 +1,10 @@
 {
- "cursor": 21,
+ "cursor": 22,
  "articles": {
+  "https://blog.ichisouzo-lab.com/entry/2026/12/24/072853": {
+   "src": "https://tools.ichisouzo-lab.com/infographics/homepage-renewal-2026/hero.webp",
+   "img": "thumbs/articles/20261224-072853.webp"
+  },
   "https://blog.ichisouzo-lab.com/entry/2026/12/24/044536": {
    "src": "https://tools.ichisouzo-lab.com/infographics/im-antibiotics/overview.png",
    "img": "thumbs/articles/20261224-044536.webp"
@@ -2414,7 +2418,7 @@
    "img": "thumbs/articles/20260226-150249.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2026/02/26/115020": {
-   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20260226/20260226114930.png",
+   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261204/20261204031002.png",
    "img": "thumbs/articles/20260226-115020.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2026/02/26/052406": {
@@ -2438,7 +2442,7 @@
    "img": "thumbs/articles/20260224-085849.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2026/02/24/030954": {
-   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20260224/20260224030917.png",
+   "src": "https://tools.ichisouzo-lab.com/infographics/headache-non-pharmacological-lifestyle/overview_v2.png",
    "img": "thumbs/articles/20260224-030954.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2026/02/23/152401": {
@@ -2490,7 +2494,7 @@
    "img": "thumbs/articles/20260217-101639.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2026/02/17/013750": {
-   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20260217/20260217001552.png",
+   "src": "https://tools.ichisouzo-lab.com/infographics/amnesia-drama-vs-neurology-guide/v1/reveal.gif",
    "img": "thumbs/articles/20260217-013750.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2026/02/16/015132": {
