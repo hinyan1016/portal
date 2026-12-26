@@ -27,12 +27,12 @@
   ],
   "pro_tools": [
     {
-      "url": "https://tools.ichisouzo-lab.com/wfns_grade.html",
-      "label": "WFNS分類｜くも膜下出血の重症度"
+      "url": "https://tools.ichisouzo-lab.com/nerve_emg_planner.html",
+      "label": "神経局在診断 × EMG検査筋プランナー"
     },
     {
-      "url": "https://tools.ichisouzo-lab.com/hunt_hess_grade.html",
-      "label": "Hunt & Hess分類｜くも膜下出血の重症度"
+      "url": "https://tools.ichisouzo-lab.com/wfns_grade.html",
+      "label": "WFNS分類｜くも膜下出血の重症度"
     },
     {
       "url": "https://tools.ichisouzo-lab.com/neuro_test_navigator.html",
@@ -76,7 +76,7 @@
       "text": "285件：ツール178・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
     }
   },
-  "updated": "2026-12-26T01:08:51.746945+00:00",
+  "updated": "2026-12-26T09:52:31.595831+00:00",
   "weekly_picks": {
     "week": "2026-12-21",
     "items": [
@@ -133,32 +133,32 @@
       "https://blog.ichisouzo-lab.com/entry/2025/12/22/142408",
       "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547",
       "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850",
-      "https://blog.ichisouzo-lab.com/entry/2026/05/24/103920",
-      "https://blog.ichisouzo-lab.com/entry/2025/06/17/142436",
       "https://blog.ichisouzo-lab.com/entry/2025/04/25/194043",
-      "https://blog.ichisouzo-lab.com/entry/2026/05/07/161948",
-      "https://blog.ichisouzo-lab.com/entry/2026/06/05/161854",
-      "https://blog.ichisouzo-lab.com/entry/2026/02/06/181222",
-      "https://blog.ichisouzo-lab.com/entry/2026/02/10/091635",
-      "https://blog.ichisouzo-lab.com/entry/2026/01/05/204955",
-      "https://blog.ichisouzo-lab.com/entry/2026/04/12/200741",
-      "https://blog.ichisouzo-lab.com/entry/2026/05/28/094257",
-      "https://blog.ichisouzo-lab.com/entry/2026/10/27/102445",
-      "https://blog.ichisouzo-lab.com/entry/2025/08/16/083402",
-      "https://blog.ichisouzo-lab.com/entry/2026/04/22/032144",
-      "https://blog.ichisouzo-lab.com/entry/2026/06/27/035308",
-      "https://blog.ichisouzo-lab.com/entry/2025/05/05/020333",
-      "https://blog.ichisouzo-lab.com/entry/2025/12/11/040651",
-      "https://blog.ichisouzo-lab.com/entry/2025/12/16/182311",
-      "https://blog.ichisouzo-lab.com/entry/2026/01/26/194020",
       "https://blog.ichisouzo-lab.com/entry/2026/01/28/111213",
-      "https://blog.ichisouzo-lab.com/entry/2026/02/17/013750",
-      "https://blog.ichisouzo-lab.com/entry/2026/02/28/053338",
-      "https://blog.ichisouzo-lab.com/entry/2026/04/28/114130",
-      "https://blog.ichisouzo-lab.com/entry/2026/10/21/064610",
-      "https://blog.ichisouzo-lab.com/entry/2026/12/26/053043",
+      "https://blog.ichisouzo-lab.com/entry/2026/02/10/091635",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/07/161948",
+      "https://blog.ichisouzo-lab.com/entry/2026/01/14/234123",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/24/103920",
+      "https://blog.ichisouzo-lab.com/entry/2026/06/05/161854",
+      "https://blog.ichisouzo-lab.com/entry/2025/06/17/142436",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/06/204047",
+      "https://blog.ichisouzo-lab.com/entry/2025/05/29/140015",
+      "https://blog.ichisouzo-lab.com/entry/2026/01/05/204955",
+      "https://blog.ichisouzo-lab.com/entry/2025/05/06/165645",
+      "https://blog.ichisouzo-lab.com/entry/2025/10/21/104745",
+      "https://blog.ichisouzo-lab.com/entry/2025/12/16/182311",
+      "https://blog.ichisouzo-lab.com/entry/2026/04/23/133800",
       "https://blog.ichisouzo-lab.com/entry/2025/03/31/141108",
-      "https://blog.ichisouzo-lab.com/entry/2025/04/04/174249"
+      "https://blog.ichisouzo-lab.com/entry/2025/07/29/073902",
+      "https://blog.ichisouzo-lab.com/entry/2025/12/08/153032",
+      "https://blog.ichisouzo-lab.com/entry/2026/04/12/200741",
+      "https://blog.ichisouzo-lab.com/entry/2026/08/01/064157",
+      "https://blog.ichisouzo-lab.com/entry/2026/08/24/193319",
+      "https://blog.ichisouzo-lab.com/entry/2026/10/27/102445",
+      "https://blog.ichisouzo-lab.com/entry/2026/11/09/150530",
+      "https://blog.ichisouzo-lab.com/entry/2026/12/08/181857",
+      "https://blog.ichisouzo-lab.com/entry/2026/12/26/053043",
+      "https://blog.ichisouzo-lab.com/entry/2025/04/26/081712"
     ]
   },
   "weekly_feature": {

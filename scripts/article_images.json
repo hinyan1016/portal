@@ -1,6 +1,10 @@
 {
- "cursor": 28,
+ "cursor": 29,
  "articles": {
+  "https://blog.ichisouzo-lab.com/entry/2026/12/26/130723": {
+   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261226/20261226130620.png",
+   "img": "thumbs/articles/20261226-130723.webp"
+  },
   "https://blog.ichisouzo-lab.com/entry/2026/12/26/053043": {
    "src": "https://tools.ichisouzo-lab.com/infographics/pfo-rope-pascal/overview.png",
    "img": "thumbs/articles/20261226-053043.webp"
