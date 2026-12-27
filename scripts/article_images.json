@@ -1,6 +1,10 @@
 {
- "cursor": 31,
+ "cursor": 32,
  "articles": {
+  "https://blog.ichisouzo-lab.com/entry/2026/12/27/105522": {
+   "src": "https://tools.ichisouzo-lab.com/infographics/disability-grade-calc/overview.png",
+   "img": "thumbs/articles/20261227-105522.webp"
+  },
   "https://blog.ichisouzo-lab.com/entry/2026/12/27/080000": {
    "src": "https://tools.ichisouzo-lab.com/infographics/gcs-jcs-scoring/overview.png",
    "img": "thumbs/articles/20261227-080000.webp"
@@ -3594,7 +3598,7 @@
    "img": "thumbs/articles/20251008-100843.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/10/08/083506": {
-   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20251008/20251008084523.png",
+   "src": "https://tools.ichisouzo-lab.com/infographics/b161-global-neurology/infographic-v2.png",
    "img": "thumbs/articles/20251008-083506.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/10/08/021153": {
