@@ -1,6 +1,10 @@
 {
- "cursor": 30,
+ "cursor": 31,
  "articles": {
+  "https://blog.ichisouzo-lab.com/entry/2026/12/27/080000": {
+   "src": "https://tools.ichisouzo-lab.com/infographics/gcs-jcs-scoring/overview.png",
+   "img": "thumbs/articles/20261227-080000.webp"
+  },
   "https://blog.ichisouzo-lab.com/entry/2026/12/26/130723": {
    "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261226/20261226130620.png",
    "img": "thumbs/articles/20261226-130723.webp"
@@ -3462,7 +3466,7 @@
    "img": "thumbs/articles/20251102-081549.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/11/02/045548": {
-   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20251208/20251208160300.png",
+   "src": "https://tools.ichisouzo-lab.com/infographics/b154-prader-willi-syndrome/infographic-v3.png",
    "img": "thumbs/articles/20251102-045548.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/10/31/073402": {
@@ -3530,7 +3534,7 @@
    "img": "thumbs/articles/20251020-214727.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/10/20/214447": {
-   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20251210/20251210084300.png",
+   "src": "https://tools.ichisouzo-lab.com/infographics/b220-oculomotor-nerve-palsy/infographic.png",
    "img": "thumbs/articles/20251020-214447.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/10/19/224322": {
