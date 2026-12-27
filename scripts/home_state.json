@@ -381,7 +381,7 @@
     "xXp9DywlVu0"
   ],
   "sitemaps": {
-    "https://blog.ichisouzo-lab.com/sitemap_common.xml": "2026-12-27T13:10:51+09:00",
+    "https://blog.ichisouzo-lab.com/sitemap_common.xml": "2026-12-28T00:42:45+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=10": "2026-12-21T05:54:34+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=9": "2026-12-24T16:23:09+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=8": "2026-12-24T13:52:32+09:00",
@@ -391,40 +391,48 @@
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=4": "2026-12-22T07:45:54+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=3": "2026-12-21T06:50:59+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=2": "2026-12-22T21:35:26+09:00",
-    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=1": "2026-12-24T02:41:19+09:00",
+    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=1": "2026-12-28T00:42:44+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=12": "2026-12-22T06:32:32+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=11": "2026-12-22T17:37:41+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=10": "2026-12-27T13:10:49+09:00",
-    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=9": "2026-12-24T02:40:42+09:00",
-    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=8": "2026-12-27T12:39:06+09:00",
+    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=9": "2026-12-28T00:42:41+09:00",
+    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=8": "2026-12-28T00:09:22+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=7": "2026-12-21T04:26:31+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=6": "2026-12-27T13:10:51+09:00",
-    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=5": "2026-12-20T21:02:04+09:00",
+    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=5": "2026-12-28T00:42:40+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=4": "2026-12-22T15:14:06+09:00",
-    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=3": "2026-12-24T02:39:50+09:00",
-    "https://blog.ichisouzo-lab.com/sitemap_page.xml": "2026-12-27T13:10:51+09:00",
+    "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2025&month=3": "2026-12-27T23:14:03+09:00",
+    "https://blog.ichisouzo-lab.com/sitemap_page.xml": "2026-12-28T00:42:45+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=11": "2026-12-24T10:48:43+09:00",
     "https://blog.ichisouzo-lab.com/sitemap_periodical.xml?year=2026&month=12": "2026-12-27T11:33:14+09:00"
   },
   "revisions": {
-    "watermark": "2026-12-27T13:10:51+09:00",
+    "watermark": "2026-12-28T00:42:44+09:00",
     "pending": {
       "https://blog.ichisouzo-lab.com/entry/2025/06/17/085350": "2026-11-30T00:17:22+09:00",
       "https://blog.ichisouzo-lab.com/entry/2025/05/24/025342": "2026-11-30T01:56:19+09:00",
       "https://blog.ichisouzo-lab.com/entry/2025/05/12/053948": "2026-11-30T01:56:20+09:00",
       "https://blog.ichisouzo-lab.com/entry/2025/04/23/061954": "2026-11-30T00:16:02+09:00",
       "https://blog.ichisouzo-lab.com/entry/2025/04/04/182140": "2026-11-30T00:17:35+09:00",
-      "https://blog.ichisouzo-lab.com/entry/2025/10/10/224630": "2026-12-01T00:57:15+09:00",
-      "https://blog.ichisouzo-lab.com/entry/2025/07/15/044000": "2026-12-01T00:57:13+09:00",
       "https://blog.ichisouzo-lab.com/entry/2025/06/11/163435": "2026-12-01T00:28:45+09:00",
-      "https://blog.ichisouzo-lab.com/entry/2025/06/11/085710": "2026-12-01T00:57:12+09:00",
-      "https://blog.ichisouzo-lab.com/entry/2025/06/07/094042": "2026-12-01T00:57:16+09:00",
-      "https://blog.ichisouzo-lab.com/entry/2025/04/20/033543": "2026-12-01T00:57:10+09:00",
       "https://blog.ichisouzo-lab.com/entry/2025/04/08/130035": "2026-12-01T00:28:27+09:00",
       "https://blog.ichisouzo-lab.com/entry/2025/04/05/044959": "2026-12-01T00:28:39+09:00"
     }
   },
   "weekly_picks_history": [
+    {
+      "week": "2026-12-28",
+      "urls": [
+        "https://blog.ichisouzo-lab.com/entry/2026/12/16/064538",
+        "https://tools.ichisouzo-lab.com/infographics/benzodiazepine-withdrawal/",
+        "https://tools.ichisouzo-lab.com/sunnybrook_score.html"
+      ],
+      "groups": [
+        "https://blog.ichisouzo-lab.com/entry/2026/12/16/064538",
+        "https://blog.ichisouzo-lab.com/entry/2026/02/03/011211",
+        "https://tools.ichisouzo-lab.com/sunnybrook_score.html"
+      ]
+    },
     {
       "week": "2026-12-21",
       "urls": [
@@ -515,22 +523,13 @@
         "https://blog.ichisouzo-lab.com/entry/2026/10/13/215843",
         "https://tools.ichisouzo-lab.com/hypernatremia.html"
       ]
-    },
-    {
-      "week": "2026-11-02",
-      "urls": [
-        "https://blog.ichisouzo-lab.com/entry/2026/10/08/092039",
-        "https://tools.ichisouzo-lab.com/infographics/essential-tremor-treatment-2026/",
-        "https://tools.ichisouzo-lab.com/nerve_localization.html"
-      ],
-      "groups": [
-        "https://blog.ichisouzo-lab.com/entry/2026/10/08/092039",
-        "https://blog.ichisouzo-lab.com/entry/2026/09/06/192436",
-        "https://tools.ichisouzo-lab.com/nerve_localization.html"
-      ]
     }
   ],
   "weekly_feature_history": [
+    {
+      "week": "2026-12-28",
+      "id": "insomnia-nondrug-therapy"
+    },
     {
       "week": "2026-12-21",
       "id": "anemia-headache"

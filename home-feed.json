@@ -62,50 +62,50 @@
     }
   ],
   "offline": {
-    "version": "v1.24",
-    "date": "2026-12-27",
-    "release_url": "https://github.com/hinyan1016/medical-ddx-tools/releases/tag/offline-v1.24",
+    "version": "v1.25",
+    "date": "2026-12-28",
+    "release_url": "https://github.com/hinyan1016/medical-ddx-tools/releases/tag/offline-v1.25",
     "full": {
-      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.24/ichisouzo-offline-v1.24-20261227.zip",
-      "size_mb": 1247.3,
-      "text": "1206件：ツール179・症状チェッカー30・ハンドアウト77（HTMLと印刷用PDF）・図解920"
+      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.25/ichisouzo-offline-v1.25-20261228.zip",
+      "size_mb": 1266.8,
+      "text": "1211件：ツール179・症状チェッカー30・ハンドアウト77（HTMLと印刷用PDF）・図解925"
     },
     "lite": {
-      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.24/ichisouzo-offline-lite-v1.24-20261227.zip",
+      "url": "https://github.com/hinyan1016/medical-ddx-tools/releases/download/offline-v1.25/ichisouzo-offline-lite-v1.25-20261228.zip",
       "size_mb": 17.0,
       "text": "286件：ツール179・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
     }
   },
-  "updated": "2026-12-27T10:12:38.382832+00:00",
+  "updated": "2026-12-27T19:43:28.192337+00:00",
   "weekly_picks": {
-    "week": "2026-12-21",
+    "week": "2026-12-28",
     "items": [
       {
-        "t": "【2026年12月】京都から30分圏内中心！関西イルミネーション人気＆穴場12選（城陽・亀岡・梅田も網羅）",
-        "u": "https://blog.ichisouzo-lab.com/entry/2026/12/05/070639",
+        "t": "経腸栄養中の誤嚥性肺炎を防ぐには？ のどの「ゴロゴロ」から考える唾液の誤嚥と胃からの逆流",
+        "u": "https://blog.ichisouzo-lab.com/entry/2026/12/16/064538",
         "k": "記事",
-        "a": "general",
-        "d": "2026-12-05",
-        "img": "thumbs/articles/20261205-070639.webp",
-        "group": "https://blog.ichisouzo-lab.com/entry/2026/12/05/070639"
-      },
-      {
-        "t": "帯状疱疹と大人のワクチン安心ガイド｜ピリピリする痛みに気づいたら「その日」に受診",
-        "u": "https://tools.ichisouzo-lab.com/infographics/shingles-adult-vaccines-guidance/",
-        "k": "図解",
         "a": "both",
-        "d": "2026-09-01",
-        "img": "thumbs/shingles-adult-vaccines-guidance.webp",
-        "group": "https://blog.ichisouzo-lab.com/entry/2026/09/01/182953"
+        "d": "2026-12-16",
+        "img": "thumbs/articles/20261216-064538.webp",
+        "group": "https://blog.ichisouzo-lab.com/entry/2026/12/16/064538"
       },
       {
-        "t": "ノルアドレナリン投与量計算機（γ⇄mL/hr）",
-        "u": "https://tools.ichisouzo-lab.com/nad_calculator.html",
+        "t": "ベンゾジアゼピン離脱症状とその対策",
+        "u": "https://tools.ichisouzo-lab.com/infographics/benzodiazepine-withdrawal/",
+        "k": "図解",
+        "a": "professional",
+        "d": "2026-10-22",
+        "img": "thumbs/benzodiazepine-withdrawal.webp",
+        "group": "https://blog.ichisouzo-lab.com/entry/2026/02/03/011211"
+      },
+      {
+        "t": "Sunnybrook法｜顔面神経麻痺の後遺症と経過",
+        "u": "https://tools.ichisouzo-lab.com/sunnybrook_score.html",
         "k": "ツール",
         "a": "professional",
         "d": "",
         "img": "",
-        "group": "https://tools.ichisouzo-lab.com/nad_calculator.html"
+        "group": "https://tools.ichisouzo-lab.com/sunnybrook_score.html"
       }
     ]
   },
@@ -127,51 +127,51 @@
     }
   ],
   "ranking": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "urls": [
       "https://blog.ichisouzo-lab.com/entry/2025/12/22/142408",
       "https://blog.ichisouzo-lab.com/entry/2026/01/11/004510",
       "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547",
       "https://blog.ichisouzo-lab.com/entry/2026/05/07/161948",
-      "https://blog.ichisouzo-lab.com/entry/2026/05/24/103920",
-      "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850",
       "https://blog.ichisouzo-lab.com/entry/2025/06/17/142436",
-      "https://blog.ichisouzo-lab.com/entry/2025/04/25/194043",
-      "https://blog.ichisouzo-lab.com/entry/2026/12/27/105522",
+      "https://blog.ichisouzo-lab.com/entry/2026/02/04/084304",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/24/103920",
+      "https://blog.ichisouzo-lab.com/entry/2026/06/05/161854",
+      "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850",
       "https://blog.ichisouzo-lab.com/entry/2025/03/31/141108",
+      "https://blog.ichisouzo-lab.com/entry/2025/04/25/194043",
+      "https://blog.ichisouzo-lab.com/entry/2026/02/06/181222",
       "https://blog.ichisouzo-lab.com/entry/2025/06/21/023739",
       "https://blog.ichisouzo-lab.com/entry/2026/01/28/111213",
-      "https://blog.ichisouzo-lab.com/entry/2026/05/13/023633",
-      "https://blog.ichisouzo-lab.com/entry/2026/07/23/142835",
-      "https://blog.ichisouzo-lab.com/entry/2026/08/01/064157",
-      "https://blog.ichisouzo-lab.com/entry/2026/02/06/181222",
-      "https://blog.ichisouzo-lab.com/entry/2026/05/06/204047",
-      "https://blog.ichisouzo-lab.com/entry/2026/06/05/161854",
-      "https://blog.ichisouzo-lab.com/entry/2025/10/09/125850",
-      "https://blog.ichisouzo-lab.com/entry/2026/02/04/084304",
-      "https://blog.ichisouzo-lab.com/entry/2026/05/09/060709",
-      "https://blog.ichisouzo-lab.com/entry/2026/07/23/210020",
-      "https://blog.ichisouzo-lab.com/entry/2025/04/04/174249",
-      "https://blog.ichisouzo-lab.com/entry/2025/06/02/050301",
-      "https://blog.ichisouzo-lab.com/entry/2025/09/01/195249",
-      "https://blog.ichisouzo-lab.com/entry/2025/12/11/040651",
-      "https://blog.ichisouzo-lab.com/entry/2026/01/08/112543",
-      "https://blog.ichisouzo-lab.com/entry/2026/01/13/234528",
       "https://blog.ichisouzo-lab.com/entry/2026/02/10/091635",
-      "https://blog.ichisouzo-lab.com/entry/2026/04/22/135449"
+      "https://blog.ichisouzo-lab.com/entry/2025/10/09/125850",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/06/204047",
+      "https://blog.ichisouzo-lab.com/entry/2025/05/21/082722",
+      "https://blog.ichisouzo-lab.com/entry/2025/05/23/192201",
+      "https://blog.ichisouzo-lab.com/entry/2025/08/16/083402",
+      "https://blog.ichisouzo-lab.com/entry/2025/11/02/184932",
+      "https://blog.ichisouzo-lab.com/entry/2025/12/22/082941",
+      "https://blog.ichisouzo-lab.com/entry/2026/01/13/234528",
+      "https://blog.ichisouzo-lab.com/entry/2026/02/08/025521",
+      "https://blog.ichisouzo-lab.com/entry/2026/04/12/200741",
+      "https://blog.ichisouzo-lab.com/entry/2026/04/22/032144",
+      "https://blog.ichisouzo-lab.com/entry/2026/04/23/133800",
+      "https://blog.ichisouzo-lab.com/entry/2026/07/17/175434",
+      "https://blog.ichisouzo-lab.com/entry/2026/07/23/210020",
+      "https://blog.ichisouzo-lab.com/entry/2026/08/01/064157"
     ]
   },
   "weekly_feature": {
-    "week": "2026-12-21",
-    "id": "anemia-headache",
+    "week": "2026-12-28",
+    "id": "insomnia-nondrug-therapy",
     "title": [
-      "頭痛と",
-      "鉄不足・貧血"
+      "眠れない夜と",
+      "CBT-I"
     ],
-    "lead": "鉄が足りないと、頭痛やふらつきが起こることがあります。自分で気づくための確認項目と、受診の目安を整理しました。",
-    "article": "https://blog.ichisouzo-lab.com/entry/2026/06/16/125940",
-    "video": "9_Zlkl3eCX0",
-    "duration": "6分27秒",
-    "figure": "https://tools.ichisouzo-lab.com/infographics/anemia-headache/"
+    "lead": "世界の治療指針が不眠症の第一選択に挙げているのは、薬ではなくCBT-I（認知行動療法）です。4つの技法と、生活習慣の整え方を解説します。",
+    "article": "https://blog.ichisouzo-lab.com/entry/2026/07/02/033748",
+    "video": "QmtgIBTr7uk",
+    "duration": "5分54秒",
+    "figure": "https://tools.ichisouzo-lab.com/infographics/insomnia-nondrug-therapy/"
   }
 }
