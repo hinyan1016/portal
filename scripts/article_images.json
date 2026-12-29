@@ -1,6 +1,14 @@
 {
- "cursor": 35,
+ "cursor": 36,
  "articles": {
+  "https://blog.ichisouzo-lab.com/entry/2026/12/29/080000": {
+   "src": "https://tools.ichisouzo-lab.com/infographics/doac-dose-reduction/overview.png",
+   "img": "thumbs/articles/20261229-080000.webp"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2026/12/29/063707": {
+   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261229/20261229062646.png",
+   "img": "thumbs/articles/20261229-063707.webp"
+  },
   "https://blog.ichisouzo-lab.com/entry/2026/12/28/080000": {
    "src": "https://tools.ichisouzo-lab.com/infographics/nihss-scoring/overview.png",
    "img": "thumbs/articles/20261228-080000.webp"

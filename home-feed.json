@@ -1,28 +1,28 @@
 {
   "medical_news": [
     {
+      "title": "DOACの減量基準｜4剤の違いと、CCrの境目・併用薬の確かめ方",
+      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/29/080000",
+      "date": "2026-12-29",
+      "audience_label": "医師向け",
+      "summary": "心房細動の脳梗塞予防に使うDOAC（直接作用型経口抗凝固薬）は4剤あり、減量の基準が薬ごとに違います。",
+      "video": "fJMJLWVx_0c"
+    },
+    {
+      "title": "てんかんの新着論文8本｜脳波AIの棘波検出・在宅脳波と入院モニタリングから重積の挿管・VNSの時期・移行期医療まで",
+      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/29/063707",
+      "date": "2026-12-29",
+      "audience_label": "",
+      "summary": "脳波の棘波を見つけるAIは、別の病院の脳波でも通用するのでしょうか。",
+      "video": ""
+    },
+    {
       "title": "NIHSSの採点｜挿管・失語・失調の迷いやすい所とmRSの2と3の分け方",
       "url": "https://blog.ichisouzo-lab.com/entry/2026/12/28/080000",
       "date": "2026-12-28",
       "audience_label": "医療者向け",
       "summary": "脳卒中が疑われる患者さんのNIHSSを付けていて、「挿管中の質問は何点か」「麻痺のある腕の失調はどうするか」と手が止まったことはないでしょうか。",
       "video": "O6-mvRbkocQ"
-    },
-    {
-      "title": "身体障害者手帳の等級計算｜2つ以上の障害を足す手順と早見ツール",
-      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/27/105522",
-      "date": "2026-12-27",
-      "audience_label": "",
-      "summary": "脳梗塞で右の腕と脚に麻痺が残り、失語もある。",
-      "video": "XtymylDJrDI"
-    },
-    {
-      "title": "GCSとJCSの付け方｜迷いやすいE・V・Mの見分けと「20」の定義の違い",
-      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/27/080000",
-      "date": "2026-12-27",
-      "audience_label": "医療者向け",
-      "summary": "意識障害の患者さんを前にして、「この動きはM4かM5か」「JCSは20か30か」と迷ったことはないでしょうか。",
-      "video": "7Dpm8qRqPIk"
     }
   ],
   "pro_tools": [
@@ -76,7 +76,7 @@
       "text": "286件：ツール179・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
     }
   },
-  "updated": "2026-12-28T11:21:52.903134+00:00",
+  "updated": "2026-12-29T00:11:46.189344+00:00",
   "weekly_picks": {
     "week": "2026-12-28",
     "items": [
@@ -111,6 +111,11 @@
   },
   "latest_videos": [
     {
+      "id": "fJMJLWVx_0c",
+      "title": "DOACの減量基準｜4剤の違いと、CCrの境目・併用薬の確かめ方【医師向け】",
+      "date": "2026-12-29"
+    },
+    {
       "id": "O6-mvRbkocQ",
       "title": "NIHSSの採点｜挿管・失語・失調の迷いやすい所とmRSの2と3の分け方【医療者向け】",
       "date": "2026-12-28"
@@ -119,46 +124,41 @@
       "id": "XtymylDJrDI",
       "title": "身体障害者手帳の等級計算｜2つ以上の障害を足す手順と早見ツール【医師向け】",
       "date": "2026-12-27"
-    },
-    {
-      "id": "7Dpm8qRqPIk",
-      "title": "GCSとJCSの付け方｜迷いやすいE・V・Mの見分けと「20」の定義の違い【医療者向け】",
-      "date": "2026-12-27"
     }
   ],
   "ranking": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "urls": [
       "https://blog.ichisouzo-lab.com/entry/2026/01/11/004510",
       "https://blog.ichisouzo-lab.com/entry/2025/12/22/142408",
-      "https://blog.ichisouzo-lab.com/entry/2026/05/24/103920",
-      "https://blog.ichisouzo-lab.com/entry/2026/05/07/161948",
       "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850",
-      "https://blog.ichisouzo-lab.com/entry/2025/04/04/174249",
+      "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547",
       "https://blog.ichisouzo-lab.com/entry/2026/05/28/094257",
-      "https://blog.ichisouzo-lab.com/entry/2026/06/05/161854",
-      "https://blog.ichisouzo-lab.com/entry/2025/04/25/194043",
-      "https://blog.ichisouzo-lab.com/entry/2026/04/12/200741",
-      "https://blog.ichisouzo-lab.com/entry/2026/05/09/060709",
+      "https://blog.ichisouzo-lab.com/entry/2025/03/31/141108",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/24/103920",
       "https://blog.ichisouzo-lab.com/entry/2026/02/06/181222",
       "https://blog.ichisouzo-lab.com/entry/2026/05/06/204047",
-      "https://blog.ichisouzo-lab.com/entry/2025/04/26/092856",
-      "https://blog.ichisouzo-lab.com/entry/2025/05/06/165645",
-      "https://blog.ichisouzo-lab.com/entry/2025/12/16/182311",
-      "https://blog.ichisouzo-lab.com/entry/2025/05/29/140015",
       "https://blog.ichisouzo-lab.com/entry/2025/06/17/142436",
-      "https://blog.ichisouzo-lab.com/entry/2025/10/28/184214",
-      "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547",
-      "https://blog.ichisouzo-lab.com/entry/2026/02/10/091635",
-      "https://blog.ichisouzo-lab.com/entry/2026/04/16/193734",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/08/184807",
       "https://blog.ichisouzo-lab.com/entry/2026/10/27/102445",
-      "https://blog.ichisouzo-lab.com/entry/2026/04/22/135449",
-      "https://blog.ichisouzo-lab.com/entry/2025/05/05/020333",
+      "https://blog.ichisouzo-lab.com/entry/2025/04/04/174249",
+      "https://blog.ichisouzo-lab.com/entry/2025/11/05/115554",
+      "https://blog.ichisouzo-lab.com/entry/2026/01/08/181551",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/07/161948",
+      "https://blog.ichisouzo-lab.com/entry/2026/10/21/082630",
+      "https://blog.ichisouzo-lab.com/entry/2026/01/14/234123",
+      "https://blog.ichisouzo-lab.com/entry/2026/04/12/200741",
+      "https://blog.ichisouzo-lab.com/entry/2025/04/10/072612",
+      "https://blog.ichisouzo-lab.com/entry/2025/04/25/194043",
       "https://blog.ichisouzo-lab.com/entry/2025/05/23/192201",
-      "https://blog.ichisouzo-lab.com/entry/2025/06/05/120955",
-      "https://blog.ichisouzo-lab.com/entry/2025/08/28/190822",
-      "https://blog.ichisouzo-lab.com/entry/2025/10/21/104745",
-      "https://blog.ichisouzo-lab.com/entry/2026/01/14/234123"
+      "https://blog.ichisouzo-lab.com/entry/2025/08/07/221658",
+      "https://blog.ichisouzo-lab.com/entry/2025/12/21/223314",
+      "https://blog.ichisouzo-lab.com/entry/2026/02/04/084304",
+      "https://blog.ichisouzo-lab.com/entry/2026/03/03/045557",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/09/060709",
+      "https://blog.ichisouzo-lab.com/entry/2026/06/05/161854",
+      "https://blog.ichisouzo-lab.com/entry/2026/09/30/090518",
+      "https://blog.ichisouzo-lab.com/entry/2025/03/18/074322"
     ]
   },
   "weekly_feature": {
