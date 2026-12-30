@@ -1,6 +1,10 @@
 {
- "cursor": 38,
+ "cursor": 39,
  "articles": {
+  "https://blog.ichisouzo-lab.com/entry/2026/12/30/080000": {
+   "src": "https://tools.ichisouzo-lab.com/infographics/sah-grading-ucas/overview.png",
+   "img": "thumbs/articles/20261230-080000.webp"
+  },
   "https://blog.ichisouzo-lab.com/entry/2026/12/29/151601": {
    "src": "https://tools.ichisouzo-lab.com/infographics/hiesho-guide/overview.png",
    "img": "thumbs/articles/20261229-151601.webp"
@@ -4506,7 +4510,7 @@
    "img": "thumbs/articles/20250615-183917.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/06/15/072432": {
-   "src": "https://tools.ichisouzo-lab.com/figures/paraneoplastic-neurologic-syndromes/pns-illustration-v2.png",
+   "src": "https://tools.ichisouzo-lab.com/infographics/ig16-paraneoplastic-neurology/overview.png",
    "img": "thumbs/articles/20250615-072432.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/06/15/053121": {
