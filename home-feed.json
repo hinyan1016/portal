@@ -1,6 +1,14 @@
 {
   "medical_news": [
     {
+      "title": "軽症頭部外傷でCTを撮るか｜カナダ頭部CTルールの対象と7項目、NICEとの違い",
+      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/31/080000",
+      "date": "2026-12-31",
+      "audience_label": "医師向け",
+      "summary": "転倒して頭を打った65歳の患者さん。",
+      "video": "E8aA0X_gW6g"
+    },
+    {
       "title": "くも膜下出血の重症度分類とUCASスコア｜WFNS・Hunt & Hess・Fisherの使い分けと未破裂瘤の破裂率",
       "url": "https://blog.ichisouzo-lab.com/entry/2026/12/30/080000",
       "date": "2026-12-30",
@@ -15,14 +23,6 @@
       "audience_label": "",
       "summary": "この記事では、冷えが起こるしくみから、家でできる対策、グッズの選び方、薬と漢方薬、受診の目安までを、図を使って順番に説明します。",
       "video": "-vQJCofLNQc"
-    },
-    {
-      "title": "DOACの減量基準｜4剤の違いと、CCrの境目・併用薬の確かめ方",
-      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/29/080000",
-      "date": "2026-12-29",
-      "audience_label": "医師向け",
-      "summary": "心房細動の脳梗塞予防に使うDOAC（直接作用型経口抗凝固薬）は4剤あり、減量の基準が薬ごとに違います。",
-      "video": "fJMJLWVx_0c"
     }
   ],
   "pro_tools": [
@@ -76,7 +76,7 @@
       "text": "286件：ツール179・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
     }
   },
-  "updated": "2026-12-30T21:19:52.247847+00:00",
+  "updated": "2026-12-31T10:47:35.740709+00:00",
   "weekly_picks": {
     "week": "2026-12-28",
     "items": [
@@ -111,6 +111,11 @@
   },
   "latest_videos": [
     {
+      "id": "E8aA0X_gW6g",
+      "title": "軽症頭部外傷でCTを撮るか｜カナダ頭部CTルールの対象と7項目、NICEとの違い【医師向け】",
+      "date": "2026-12-31"
+    },
+    {
       "id": "t3Fn8FzaHi4",
       "title": "くも膜下出血の重症度分類とUCASスコア｜WFNS・Hunt & Hess・Fisherの使い分けと未破裂瘤の破裂率【医師向け】",
       "date": "2026-12-30"
@@ -119,11 +124,6 @@
       "id": "-vQJCofLNQc",
       "title": "冷え症の原因と温め方｜グッズ・薬と漢方、受診の目安まで",
       "date": "2026-12-29"
-    },
-    {
-      "id": "fJMJLWVx_0c",
-      "title": "DOACの減量基準｜4剤の違いと、CCrの境目・併用薬の確かめ方【医師向け】",
-      "date": "2026-12-29"
     }
   ],
   "ranking": {
@@ -131,34 +131,34 @@
     "urls": [
       "https://blog.ichisouzo-lab.com/entry/2026/01/11/004510",
       "https://blog.ichisouzo-lab.com/entry/2025/12/22/142408",
-      "https://blog.ichisouzo-lab.com/entry/2026/02/10/091635",
-      "https://blog.ichisouzo-lab.com/entry/2026/02/06/181222",
-      "https://blog.ichisouzo-lab.com/entry/2025/06/17/142436",
-      "https://blog.ichisouzo-lab.com/entry/2025/05/08/122723",
-      "https://blog.ichisouzo-lab.com/entry/2025/06/03/105748",
-      "https://blog.ichisouzo-lab.com/entry/2025/07/20/095833",
-      "https://blog.ichisouzo-lab.com/entry/2025/09/06/033840",
-      "https://blog.ichisouzo-lab.com/entry/2026/02/15/033326",
       "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850",
-      "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547",
-      "https://blog.ichisouzo-lab.com/entry/2025/06/15/210604",
-      "https://blog.ichisouzo-lab.com/entry/2026/01/27/192006",
-      "https://blog.ichisouzo-lab.com/entry/2026/02/04/084304",
-      "https://blog.ichisouzo-lab.com/entry/2026/02/05/091609",
-      "https://blog.ichisouzo-lab.com/entry/2026/03/18/100922",
-      "https://blog.ichisouzo-lab.com/entry/2026/09/09/030416",
-      "https://blog.ichisouzo-lab.com/entry/2025/03/07/044435",
-      "https://blog.ichisouzo-lab.com/entry/2025/07/06/192148",
-      "https://blog.ichisouzo-lab.com/entry/2025/09/08/073648",
-      "https://blog.ichisouzo-lab.com/entry/2026/02/02/234253",
+      "https://blog.ichisouzo-lab.com/entry/2026/01/14/234123",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/24/103920",
+      "https://blog.ichisouzo-lab.com/entry/2026/06/05/161854",
       "https://blog.ichisouzo-lab.com/entry/2025/03/31/141108",
-      "https://blog.ichisouzo-lab.com/entry/2025/06/11/090729",
-      "https://blog.ichisouzo-lab.com/entry/2025/09/07/062616",
-      "https://blog.ichisouzo-lab.com/entry/2025/11/04/195951",
-      "https://blog.ichisouzo-lab.com/entry/2026/09/04/230744",
-      "https://blog.ichisouzo-lab.com/entry/2025/05/21/081443",
+      "https://blog.ichisouzo-lab.com/entry/2025/06/17/142436",
+      "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/28/094257",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/05/071044",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/15/203318",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/27/165215",
+      "https://blog.ichisouzo-lab.com/entry/2025/05/29/140015",
       "https://blog.ichisouzo-lab.com/entry/2025/07/15/044000",
-      "https://blog.ichisouzo-lab.com/entry/2025/07/29/103632"
+      "https://blog.ichisouzo-lab.com/entry/2025/11/26/101309",
+      "https://blog.ichisouzo-lab.com/entry/2026/02/06/181222",
+      "https://blog.ichisouzo-lab.com/entry/2026/06/06/085024",
+      "https://blog.ichisouzo-lab.com/entry/2025/06/06/194636",
+      "https://blog.ichisouzo-lab.com/entry/2025/12/20/182855",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/07/161948",
+      "https://blog.ichisouzo-lab.com/entry/2025/03/14/085842",
+      "https://blog.ichisouzo-lab.com/entry/2025/08/14/183023",
+      "https://blog.ichisouzo-lab.com/entry/2025/08/23/150413",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/06/204047",
+      "https://blog.ichisouzo-lab.com/entry/2026/07/23/142835",
+      "https://blog.ichisouzo-lab.com/entry/2026/08/25/100731",
+      "https://blog.ichisouzo-lab.com/entry/2026/10/06/062504",
+      "https://blog.ichisouzo-lab.com/entry/2025/05/06/165645",
+      "https://blog.ichisouzo-lab.com/entry/2025/05/24/221301"
     ]
   },
   "weekly_feature": {

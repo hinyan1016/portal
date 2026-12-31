@@ -1,6 +1,10 @@
 {
- "cursor": 40,
+ "cursor": 41,
  "articles": {
+  "https://blog.ichisouzo-lab.com/entry/2026/12/31/080000": {
+   "src": "https://tools.ichisouzo-lab.com/infographics/canadian-ct-head-rule/overview.png",
+   "img": "thumbs/articles/20261231-080000.webp"
+  },
   "https://blog.ichisouzo-lab.com/entry/2026/12/30/080000": {
    "src": "https://tools.ichisouzo-lab.com/infographics/sah-grading-ucas/overview.png",
    "img": "thumbs/articles/20261230-080000.webp"
@@ -4682,7 +4686,7 @@
    "img": "thumbs/articles/20250603-082611.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/06/03/034217": {
-   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20251212/20251212191635.png",
+   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261022/20261022174004.png",
    "img": "thumbs/articles/20250603-034217.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/06/02/050301": {
@@ -4714,7 +4718,7 @@
    "img": "thumbs/articles/20250529-142549.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/05/29/140015": {
-   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20251224/20251224235632.png",
+   "src": "https://tools.ichisouzo-lab.com/infographics/warfarin-dose-adjustment/infographic.png",
    "img": "thumbs/articles/20250529-140015.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/05/29/083319": {
@@ -4742,7 +4746,7 @@
    "img": "thumbs/articles/20250528-100459.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/05/27/210838": {
-   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20250527/20250527210654.png",
+   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261117/20261117225845.png",
    "img": "thumbs/articles/20250527-210838.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/05/27/203859": {
