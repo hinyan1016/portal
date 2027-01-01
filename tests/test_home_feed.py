@@ -241,6 +241,41 @@ def test_revision_notice_bracket_heading_joins_next_paragraph():
     assert hit[1] == f'重要安全情報：{BODY}'
 
 
+@pytest.mark.parametrize('line, summary', [
+    # 日付の直後の「。」は区切りとして外し、本文中の「。」は残す
+    (f'2026年10月12日更新。{BODY}次の文。', f'{BODY}次の文。'),
+    (f'2026年10月12日改訂しました。{BODY}', BODY),
+    (f'（2026年10月12日更新）。{BODY}', BODY),
+    (f'【2026年10月12日更新。重要】{BODY}', f'【重要】{BODY}'),
+    # 「改訂指示」「更新情報」など、ひと続きの語は途中で切らない
+    (f'2026年10月12日改訂指示（配合剤も含む）：{BODY}', f'改訂指示（配合剤も含む）：{BODY}'),
+    (f'2026年10月12日更新情報：{BODY}', f'更新情報：{BODY}'),
+    (f'2026年10月12日に改訂版を公開しました。{BODY}', f'改訂版を公開しました。{BODY}'),
+    (f'2026年10月12日改訂案／{BODY}', f'改訂案／{BODY}'),
+    (f'2026年10月12日追記事項：{BODY}', f'追記事項：{BODY}'),
+    (f'2026年10月12日更新内容：{BODY}', f'更新内容：{BODY}'),
+    (f'【2026年10月12日改訂指示】{BODY}', f'【改訂指示】{BODY}'),
+    # 今までどおり
+    (f'2026年10月12日改訂：{BODY}', BODY),
+    (f'2026年10月12日更新：{BODY}', BODY),
+    (f'2026年10月12日更新しました：{BODY}', BODY),
+    ('2026年10月12日更新：情報を追加しました。', '情報を追加しました。'),
+    ('2026年10月12日更新 情報を追加しました。', '情報を追加しました。'),
+    ('【2026年10月12日改訂】指示の要点を直しました。', '指示の要点を直しました。'),
+])
+def test_revision_notice_period_and_compound_words(line, summary):
+    hit = revision_notice(page(f'<p>{line}</p>'), date(2025, 10, 8), date(2026, 10, 15), 7)
+    assert hit[:2] == (date(2026, 10, 12), summary)
+
+
+def test_revision_notice_period_or_compound_heading_uses_next_paragraph():
+    pub, mod = date(2025, 10, 8), date(2026, 10, 15)
+    only_date = revision_notice(page(f'<p>2026年10月12日更新。</p><p>{BODY}</p>'), pub, mod, 7)
+    assert only_date[1] == BODY
+    heading = revision_notice(page(f'<p>2026年10月12日改訂指示（配合剤も含む）</p><p>{BODY}</p>'), pub, mod, 7)
+    assert heading[1] == f'改訂指示（配合剤も含む）：{BODY}'
+
+
 @pytest.mark.parametrize('body', [
     '<p>2026年10月1日改訂の電子添文では用量が変わりました。</p>',  # 行頭でない・「〜の」は告知ではない
     '<p>本文の中で 2026年10月15日更新：と書いただけ</p>',
