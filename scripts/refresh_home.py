@@ -343,6 +343,28 @@ NOTICE_PATTERNS = [
 ]
 
 
+BRACKET_PAIRS = {'【': '】', '[': ']', '［': '］', '（': '）', '(': ')'}
+
+
+def rest_with_bracket(line, match):
+    """日付の前の開きかっこが告知の途中で閉じるとき、かっこを補った本文を返す。該当しなければ None。
+
+    【2026年12月31日更新・重要安全情報】本文 → 【重要安全情報】本文
+    """
+    date_closer = line[match.end(3):match.start(4)]  # 【2026年10月12日追記】のように、日付だけを囲むかっこは対象外
+    for opener in reversed(line[:match.start(1)]):
+        closer = BRACKET_PAIRS.get(opener)
+        if not closer or closer in date_closer:
+            continue
+        o, c = re.escape(opener), re.escape(closer)
+        label = re.match(rf'[・：:、，,\s]*((?:[^{o}{c}]|{o}[^{o}{c}]*{c})*){c}\s*[：:]?\s*(.*)$', match.group(4))
+        if not label:
+            return None
+        inner, tail = label.group(1).strip(), label.group(2).strip()
+        return f'{opener}{inner}{closer}{tail}' if inner and tail else inner or tail
+    return None
+
+
 def revision_notice(html, published, lastmod_day, window):
     """本文の改訂告知のうち、公開日より後で今回の lastmod に近い最新のものを返す。"""
     start = html.find('<div class="entry-content')
@@ -361,7 +383,9 @@ def revision_notice(html, published, lastmod_day, window):
                 continue
             if not (published + timedelta(days=2) <= day <= lastmod_day and (lastmod_day - day).days <= window):
                 continue
-            rest = re.sub(r'^[（(](.*)[）)]$', r'\1', match.group(4).strip())
+            rest = rest_with_bracket(line, match)
+            if rest is None:
+                rest = re.sub(r'^[（(](.*)[）)]$', r'\1', match.group(4).strip())
             if not rest and i + 1 < len(lines):
                 rest = lines[i + 1]
             elif (rest and len(rest) <= 25

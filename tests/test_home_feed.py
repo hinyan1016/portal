@@ -196,6 +196,51 @@ def test_revision_notice_formats():
     assert heading_plus_body[:2] == (date(2026, 10, 14), '国内発売・薬価収載：薬価収載に伴い価格一覧を追記しました。')
 
 
+BODY = 'アバコパンの新規投与は差し控えます。'
+
+
+@pytest.mark.parametrize('opener, closer', ['【】', '［］', '[]', '（）', '()'])
+@pytest.mark.parametrize('separator', ['・', '：', ':', '、', ' ', '　', ''])
+def test_revision_notice_keeps_bracket_around_label_after_date(opener, closer, separator):
+    line = f'{opener}2026年10月14日更新{separator}重要安全情報{closer}{BODY}'
+    hit = revision_notice(page(f'<p>{line}</p>'), date(2025, 10, 8), date(2026, 10, 15), 7)
+    assert hit[:2] == (date(2026, 10, 14), f'{opener}重要安全情報{closer}{BODY}')
+
+
+@pytest.mark.parametrize('line, summary', [
+    # 日付だけを囲むかっこは、今までどおり日付と一緒に外す
+    (f'【2026年10月12日追記】{BODY}', BODY),
+    (f'（2026年10月12日更新）：{BODY}', BODY),
+    (f'2026年10月12日更新：{BODY}', BODY),
+    ('改訂日：2026年10月12日（文献18件を見直しました。）', '文献18件を見直しました。'),
+    # 本文の側にある別のかっこは変えない
+    (f'【2026年10月12日追記】【重要】{BODY}', f'【重要】{BODY}'),
+    (f'【2026年10月12日追記】警告【重要】{BODY}', f'警告【重要】{BODY}'),
+    (f'2026年10月12日更新：【重要】{BODY}', f'【重要】{BODY}'),
+    (f'2026年10月12日更新：警告【重要】{BODY}', f'警告【重要】{BODY}'),
+    (f'【2026年10月12日更新・重要】警告【注意】{BODY}', f'【重要】警告【注意】{BODY}'),
+    ('（2026年10月12日更新・重要）投与は差し控えます（新規のみ）', '（重要）投与は差し控えます（新規のみ）'),
+    (f'【2026年10月12日更新・警告【重要】あり】{BODY}', f'【警告【重要】あり】{BODY}'),
+    # 見出しの外にある記号と、改訂日の形
+    (f'■【2026年10月12日更新・重要】{BODY}', f'【重要】{BODY}'),
+    (f'【改訂日：2026年10月12日・重要】{BODY}', f'【重要】{BODY}'),
+    (f'【改訂日：2026年10月12日】{BODY}', BODY),
+    (f'【2026年10月12日更新・重要】：{BODY}', f'【重要】{BODY}'),
+    # 告知の全体を囲むかっこは、両方とも外す
+    ('（2026年10月12日更新：挿絵（図2）を直しました。）', '挿絵（図2）を直しました。'),
+    ('【2026年10月12日更新：挿絵を直しました。】', '挿絵を直しました。'),
+])
+def test_revision_notice_bracket_edges(line, summary):
+    hit = revision_notice(page(f'<p>{line}</p>'), date(2025, 10, 8), date(2026, 10, 15), 7)
+    assert hit[:2] == (date(2026, 10, 12), summary)
+
+
+def test_revision_notice_bracket_heading_joins_next_paragraph():
+    hit = revision_notice(page(f'<p>【2026年10月12日更新・重要安全情報】</p><p>{BODY}</p>'),
+                          date(2025, 10, 8), date(2026, 10, 15), 7)
+    assert hit[1] == f'重要安全情報：{BODY}'
+
+
 @pytest.mark.parametrize('body', [
     '<p>2026年10月1日改訂の電子添文では用量が変わりました。</p>',  # 行頭でない・「〜の」は告知ではない
     '<p>本文の中で 2026年10月15日更新：と書いただけ</p>',
