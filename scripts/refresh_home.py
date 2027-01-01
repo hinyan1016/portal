@@ -112,30 +112,95 @@ def hidden_videos(ids, known, unavailable=video_unavailable):
     return hidden
 
 
+# 上付き文字の範囲を示す目印。本文には現れない文字（Unicode の非文字）を使い、最後に必ず外す。
+REF, SUP, END = '\ufdd0', '\ufdd1', '\ufdd2'  # 文献欄へのリンクが付いた上付き／ほかの上付き／終わり
+CITE_LIST = r'\d{1,3}(?:\s*[,，、;–‐‑~〜～-]\s*\d{1,3})*'
+CITE_BRACKETS = rf'[\[［]\s*{CITE_LIST}\s*[\]］](?:\s*[,，、–-]?\s*[\[［]\s*{CITE_LIST}\s*[\]］])*'
+LINKED_CITE = rf'{REF}[\s\d\[\]［］〔〕()（）,，、;–‐‑~〜～-]*{END}'
+LINKED_CITES = re.compile(rf'\s*{LINKED_CITE}(?:\s*[,，、–-]?\s*{LINKED_CITE})*')
+SUP_BRACKETS = re.compile(rf'\s*{SUP}\s*{CITE_BRACKETS}\s*{END}(?![A-Za-z])')  # <sup>[18]</sup>F は残す
+# 番号の直後が英数字・元素名・助数詞なら、同位体・化合物名・数量とみて残す。
+CITE_NEXT = r'(?!\s*(?:[0-9０-９%％‰]|[例人件名歳回倍点個錠]))(?![A-Za-zァ-ヶ-]|[炭酸窒水臭]素)'
+SUP_NUMBERS = re.compile(rf'\s*{SUP}\s*(?P<num>{CITE_LIST})(?P<paren>[)）]?)\s*{END}{CITE_NEXT}')
+PLAIN_BRACKETS = re.compile(rf'\s*(?P<num>{CITE_BRACKETS}){CITE_NEXT}')
+AFTER_SENTENCE = re.compile(r'[ぁ-ゖ。！？」』]$')  # 指数や統計の値が続かない位置
+AFTER_WORD = re.compile(r'[ァ-ヶー一-龠々）)]$')
+NOT_A_CITE = re.compile(r'(?:文献|引用|番号|[図表注]|中央値|範囲|平均値?|偏差|誤差|区間|スコア'
+                        r'|[0-9０-９]\s*(?:歳|人|例|名|点|件|回|倍|錠|度|[かカヶヵ]月|週間?|日間?|年間?|時間|分|秒|[^\s。、ぁ-ゖ]{0,8}[）)]))$')
+# 「文献の[3]」「[10]と[11]は」「新たに[12]を」のように、番号そのものを話題にした文は残す。
+CITE_AS_NOUN_BEFORE = re.compile(r'(?:(?:文献|以下|下記|上記|本文中?)[のはを]?|[\]］]\s*(?:と|や|・|および|または|[〜～]))$')
+CITE_AS_NOUN_AFTER = re.compile(r'\s*(?:[をはの]|(?:と|や|・|および|または|[〜～])\s*[\[［])')
+
+
+def strip_citations(line):
+    """目印付きの1行から文献番号を外す。単位・指数・統計の値などと見分けられない番号は残す。"""
+    line = re.sub(rf'{END}(\s*){SUP}', r'\1', line)  # <sup>4</sup><sup>,</sup><sup>5</sup> をひと続きにする
+    line = SUP_BRACKETS.sub('', LINKED_CITES.sub('', line))
+
+    def sup_numbers(match):
+        before = match.string[:match.start()]
+        several = len(re.findall(r'\d+', match['num'])) > 1 or match['paren']
+        known = AFTER_SENTENCE.search(before) or several and AFTER_WORD.search(before) and not NOT_A_CITE.search(before)
+        return '' if known else match[0]
+
+    def plain_brackets(match):
+        before, after = match.string[:match.start()], match.string[match.end():]
+        if CITE_AS_NOUN_BEFORE.search(before) or CITE_AS_NOUN_AFTER.match(after) and AFTER_SENTENCE.search(before):
+            return match[0]
+        spread = re.search(r'\d\s*[–‐‑~〜～-]\s*\d', match['num'])  # 中央値[2–4] のような範囲と見分けられない
+        known = AFTER_SENTENCE.search(before) or not spread and AFTER_WORD.search(before) and not NOT_A_CITE.search(before)
+        return '' if known else match[0]
+
+    line = re.sub(f'[{REF}{SUP}{END}]', '', SUP_NUMBERS.sub(sup_numbers, line))
+    return PLAIN_BRACKETS.sub(plain_brackets, line)
+
+
 class BlockText(HTMLParser):
     """本文をブロック単位の行に分けた文字列にする。script/style は読まない。"""
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.parts, self.skip = [], 0
+        self.in_ref_link, self.sup_at, self.sup_digits = False, None, []
 
     def handle_starttag(self, tag, attrs):
         if tag in ('script', 'style', 'noscript'):
             self.skip += 1
         elif tag in BLOCK_TAGS:
             self.parts.append('\n')
+        elif tag == 'a':
+            self.in_ref_link = (dict(attrs).get('href') or '').startswith('#')
+        elif tag == 'sup':
+            self.sup_at, self.sup_digits = len(self.parts), []
+            self.parts.append(SUP)
 
     def handle_endtag(self, tag):
         if tag in ('script', 'style', 'noscript'):
             self.skip = max(0, self.skip - 1)
         elif tag in BLOCK_TAGS:
             self.parts.append('\n')
+        elif tag == 'a':
+            self.in_ref_link = False
+        elif tag == 'sup' and self.sup_at is not None:
+            if self.sup_digits and all(self.sup_digits):  # 数字がすべてページ内リンクの中にある
+                self.parts[self.sup_at] = REF
+            self.parts.append(END)
+            self.sup_at = None
 
     def handle_data(self, data):
         if not self.skip:
             self.parts.append(data)
+            if re.search(r'\d', data):
+                self.sup_digits.append(self.in_ref_link)
 
     def lines(self):
-        return [re.sub(r'\s+', ' ', line).strip() for line in ''.join(self.parts).split('\n') if line.strip()]
+        """（原文の行, 文献番号を外した行）の一覧。番号だけの行は含めない。"""
+        rows = []
+        for line in ''.join(self.parts).split('\n'):
+            texts = re.sub(f'[{REF}{SUP}{END}]', '', line), strip_citations(line)
+            raw, text = (re.sub(r'\s+', ' ', value).strip() for value in texts)
+            if text:
+                rows.append((raw, text))
+        return rows
 
 
 def block_lines(html):
@@ -368,11 +433,12 @@ def rest_with_bracket(line, match):
 
 
 def revision_notice(html, published, lastmod_day, window):
-    """本文の改訂告知のうち、公開日より後で今回の lastmod に近い最新のものを返す。"""
+    """本文の改訂告知のうち、公開日より後で今回の lastmod に近い最新のものを返す。要約に文献番号は残さない。"""
     start = html.find('<div class="entry-content')
     end = html.find('<footer class="entry-footer', start)
     body = html[start:end] if start >= 0 and end > start else html
-    lines = block_lines(body)
+    rows = block_lines(body)
+    lines = [text for _, text in rows]
     best = None
     for i, line in enumerate(lines):
         for pattern in NOTICE_PATTERNS:
@@ -398,7 +464,7 @@ def revision_notice(html, published, lastmod_day, window):
                     rest = nxt if nxt.startswith(rest) else f'{rest}：{nxt}'
             summary = shorten(rest, 140) if rest else '記事の内容を更新しました。'
             if not best or day > best[0]:
-                best = (day, summary, line)
+                best = (day, summary, rows[i][0])  # 記録用には原文の行を残す
     return best
 
 
