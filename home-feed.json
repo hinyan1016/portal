@@ -1,28 +1,28 @@
 {
   "medical_news": [
     {
-      "title": "軽症頭部外傷でCTを撮るか｜カナダ頭部CTルールの対象と7項目、NICEとの違い",
-      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/31/080000",
-      "date": "2026-12-31",
-      "audience_label": "医師向け",
-      "summary": "転倒して頭を打った65歳の患者さん。",
-      "video": "E8aA0X_gW6g"
-    },
-    {
-      "title": "くも膜下出血の重症度分類とUCASスコア｜WFNS・Hunt & Hess・Fisherの使い分けと未破裂瘤の破裂率",
-      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/30/080000",
-      "date": "2026-12-30",
-      "audience_label": "医師向け",
-      "summary": "くも膜下出血の患者さんを診るとき、カルテにはWFNS、Hunt & Hess、Fisherという3つの数字が並びます。",
-      "video": "t3Fn8FzaHi4"
-    },
-    {
-      "title": "冷え症（冷え性）の原因と対策｜温め方・グッズ・薬と漢方、受診の目安まで図解",
-      "url": "https://blog.ichisouzo-lab.com/entry/2026/12/29/151601",
-      "date": "2026-12-29",
+      "title": "2027年の生活習慣病で何が変わる？新しい検査・治療12項目を「日本での段階」で整理",
+      "url": "https://blog.ichisouzo-lab.com/entry/2027/01/01/174303",
+      "date": "2027-01-01",
       "audience_label": "",
-      "summary": "この記事では、冷えが起こるしくみから、家でできる対策、グッズの選び方、薬と漢方薬、受診の目安までを、図を使って順番に説明します。",
-      "video": "-vQJCofLNQc"
+      "summary": "2027年の生活習慣病の診療では、2025〜2026年に承認された治療が現場に広がり始めます。",
+      "video": ""
+    },
+    {
+      "title": "2027年の脳神経内科で何が変わる？新しい検査・治療12項目を「日本での段階」で整理",
+      "url": "https://blog.ichisouzo-lab.com/entry/2027/01/01/125432",
+      "date": "2027-01-01",
+      "audience_label": "",
+      "summary": "2027年の脳神経領域では、2026年に承認された薬や検査を、どう安全に使い始めるかが課題になると予想します。",
+      "video": "un0kIwCEwmA"
+    },
+    {
+      "title": "WellsスコアとDダイマー｜DVT・PEの点数から次の検査を決める",
+      "url": "https://blog.ichisouzo-lab.com/entry/2027/01/01/080000",
+      "date": "2027-01-01",
+      "audience_label": "医療者向け",
+      "summary": "Wellsスコアは、深部静脈血栓症（DVT）や肺塞栓症（PE）らしさを、検査の前に見積もる点数です。",
+      "video": "5CZrD-bd8Do"
     }
   ],
   "pro_tools": [
@@ -76,7 +76,7 @@
       "text": "286件：ツール179・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
     }
   },
-  "updated": "2026-12-31T21:23:03.618359+00:00",
+  "updated": "2027-01-01T10:59:27.745078+00:00",
   "weekly_picks": {
     "week": "2026-12-28",
     "items": [
@@ -111,19 +111,19 @@
   },
   "latest_videos": [
     {
-      "id": "E8aA0X_gW6g",
-      "title": "軽症頭部外傷でCTを撮るか｜カナダ頭部CTルールの対象と7項目、NICEとの違い【医師向け】",
-      "date": "2026-12-31"
+      "id": "un0kIwCEwmA",
+      "title": "2027年の脳神経内科｜もう使える薬、まだ先の薬",
+      "date": "2027-01-01"
     },
     {
-      "id": "t3Fn8FzaHi4",
-      "title": "くも膜下出血の重症度分類とUCASスコア｜WFNS・Hunt & Hess・Fisherの使い分けと未破裂瘤の破裂率【医師向け】",
-      "date": "2026-12-30"
+      "id": "sWuhnAYeTjc",
+      "title": "謹賀新年 2027｜新年のごあいさつ（1分版）【医知創造ラボ】",
+      "date": "2027-01-01"
     },
     {
-      "id": "-vQJCofLNQc",
-      "title": "冷え症の原因と温め方｜グッズ・薬と漢方、受診の目安まで",
-      "date": "2026-12-29"
+      "id": "5CZrD-bd8Do",
+      "title": "WellsスコアとDダイマー｜DVT・PEの点数から次の検査を決める【医療者向け】",
+      "date": "2027-01-01"
     }
   ],
   "ranking": {
@@ -131,34 +131,34 @@
     "urls": [
       "https://blog.ichisouzo-lab.com/entry/2026/01/11/004510",
       "https://blog.ichisouzo-lab.com/entry/2025/12/22/142408",
-      "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850",
       "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547",
-      "https://blog.ichisouzo-lab.com/entry/2025/11/26/101309",
+      "https://blog.ichisouzo-lab.com/entry/2027/01/01/125432",
+      "https://blog.ichisouzo-lab.com/entry/2026/02/06/181222",
       "https://blog.ichisouzo-lab.com/entry/2026/05/24/103920",
       "https://blog.ichisouzo-lab.com/entry/2025/03/31/141108",
-      "https://blog.ichisouzo-lab.com/entry/2026/06/05/161854",
+      "https://blog.ichisouzo-lab.com/entry/2027/01/01/004852",
       "https://blog.ichisouzo-lab.com/entry/2025/06/17/142436",
-      "https://blog.ichisouzo-lab.com/entry/2026/01/14/234123",
-      "https://blog.ichisouzo-lab.com/entry/2026/05/28/094257",
-      "https://blog.ichisouzo-lab.com/entry/2026/05/07/161948",
-      "https://blog.ichisouzo-lab.com/entry/2025/08/23/150413",
-      "https://blog.ichisouzo-lab.com/entry/2026/02/06/181222",
-      "https://blog.ichisouzo-lab.com/entry/2025/06/06/194636",
-      "https://blog.ichisouzo-lab.com/entry/2025/12/20/182855",
+      "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850",
+      "https://blog.ichisouzo-lab.com/entry/2025/04/10/072612",
       "https://blog.ichisouzo-lab.com/entry/2026/05/06/204047",
-      "https://blog.ichisouzo-lab.com/entry/2025/05/29/140015",
-      "https://blog.ichisouzo-lab.com/entry/2026/06/16/003501",
+      "https://blog.ichisouzo-lab.com/entry/2025/05/25/085117",
+      "https://blog.ichisouzo-lab.com/entry/2025/11/26/101309",
+      "https://blog.ichisouzo-lab.com/entry/2025/12/11/040651",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/07/161948",
+      "https://blog.ichisouzo-lab.com/entry/2026/10/21/082630",
+      "https://blog.ichisouzo-lab.com/entry/2025/05/23/192201",
+      "https://blog.ichisouzo-lab.com/entry/2026/01/28/111213",
+      "https://blog.ichisouzo-lab.com/entry/2026/04/22/165659",
+      "https://blog.ichisouzo-lab.com/entry/2026/06/06/085024",
       "https://blog.ichisouzo-lab.com/entry/2026/07/23/142835",
-      "https://blog.ichisouzo-lab.com/entry/2026/08/25/100731",
-      "https://blog.ichisouzo-lab.com/entry/2026/10/06/062504",
-      "https://blog.ichisouzo-lab.com/entry/2025/05/24/221301",
-      "https://blog.ichisouzo-lab.com/entry/2025/06/05/120955",
-      "https://blog.ichisouzo-lab.com/entry/2025/09/01/195249",
-      "https://blog.ichisouzo-lab.com/entry/2025/11/20/123541",
-      "https://blog.ichisouzo-lab.com/entry/2026/04/22/032144",
-      "https://blog.ichisouzo-lab.com/entry/2025/03/14/140026",
+      "https://blog.ichisouzo-lab.com/entry/2025/04/04/174249",
       "https://blog.ichisouzo-lab.com/entry/2025/04/25/194043",
-      "https://blog.ichisouzo-lab.com/entry/2025/12/11/040651"
+      "https://blog.ichisouzo-lab.com/entry/2025/09/01/195249",
+      "https://blog.ichisouzo-lab.com/entry/2025/11/02/184932",
+      "https://blog.ichisouzo-lab.com/entry/2026/02/17/013750",
+      "https://blog.ichisouzo-lab.com/entry/2026/04/12/200741",
+      "https://blog.ichisouzo-lab.com/entry/2026/04/28/114130",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/09/060709"
     ]
   },
   "weekly_feature": {

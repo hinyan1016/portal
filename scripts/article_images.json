@@ -1,6 +1,18 @@
 {
- "cursor": 42,
+ "cursor": 43,
  "articles": {
+  "https://blog.ichisouzo-lab.com/entry/2027/01/01/174303": {
+   "src": "https://tools.ichisouzo-lab.com/infographics/metabolic-outlook-2027/overview.png",
+   "img": "thumbs/articles/20270101-174303.webp"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2027/01/01/125432": {
+   "src": "https://tools.ichisouzo-lab.com/infographics/neurology-outlook-2027/overview.png",
+   "img": "thumbs/articles/20270101-125432.webp"
+  },
+  "https://blog.ichisouzo-lab.com/entry/2027/01/01/080000": {
+   "src": "https://tools.ichisouzo-lab.com/infographics/wells-d-dimer/overview.png",
+   "img": "thumbs/articles/20270101-080000.webp"
+  },
   "https://blog.ichisouzo-lab.com/entry/2027/01/01/004852": {
    "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20270101/20270101004842.png",
    "img": "thumbs/articles/20270101-004852.webp"
