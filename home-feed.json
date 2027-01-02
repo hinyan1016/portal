@@ -1,7 +1,15 @@
 {
   "medical_news": [
     {
-      "title": "2027年の生活習慣病で何が変わる？新しい検査・治療12項目を「日本での段階」で整理",
+      "title": "【第3回】2027年のワクチンと検診はどう変わる？ 65歳の肺炎球菌、大腸がん・乳がん検診、職場の健診",
+      "url": "https://blog.ichisouzo-lab.com/entry/2027/01/02/135521",
+      "date": "2027-01-02",
+      "audience_label": "",
+      "summary": "2027年は、ワクチンと検診で変わることがいくつもあります。",
+      "video": ""
+    },
+    {
+      "title": "【第2回】2027年の生活習慣病で何が変わる？新しい検査・治療12項目を「日本での段階」で整理",
       "url": "https://blog.ichisouzo-lab.com/entry/2027/01/01/174303",
       "date": "2027-01-01",
       "audience_label": "",
@@ -9,20 +17,12 @@
       "video": "rXmumKZSSos"
     },
     {
-      "title": "2027年の脳神経内科で何が変わる？新しい検査・治療12項目を「日本での段階」で整理",
+      "title": "【第1回】2027年の脳神経内科で何が変わる？新しい検査・治療12項目を「日本での段階」で整理",
       "url": "https://blog.ichisouzo-lab.com/entry/2027/01/01/125432",
       "date": "2027-01-01",
       "audience_label": "",
       "summary": "2027年の脳神経領域では、2026年に承認された薬や検査を、どう安全に使い始めるかが課題になると予想します。",
       "video": "un0kIwCEwmA"
-    },
-    {
-      "title": "WellsスコアとDダイマー｜DVT・PEの点数から次の検査を決める",
-      "url": "https://blog.ichisouzo-lab.com/entry/2027/01/01/080000",
-      "date": "2027-01-01",
-      "audience_label": "医療者向け",
-      "summary": "Wellsスコアは、深部静脈血栓症（DVT）や肺塞栓症（PE）らしさを、検査の前に見積もる点数です。",
-      "video": "5CZrD-bd8Do"
     }
   ],
   "pro_tools": [
@@ -76,7 +76,7 @@
       "text": "286件：ツール179・症状チェッカー30・ハンドアウト77（HTML）。容量の制限が厳しい環境向け"
     }
   },
-  "updated": "2027-01-01T21:42:03.750007+00:00",
+  "updated": "2027-01-02T10:17:31.711675+00:00",
   "weekly_picks": {
     "week": "2026-12-28",
     "items": [
@@ -112,12 +112,12 @@
   "latest_videos": [
     {
       "id": "rXmumKZSSos",
-      "title": "2027年の生活習慣病｜もう使える治療、まだ先の薬",
+      "title": "【第2回】2027年の生活習慣病｜もう使える治療、まだ先の薬",
       "date": "2027-01-02"
     },
     {
       "id": "un0kIwCEwmA",
-      "title": "2027年の脳神経内科｜もう使える薬、まだ先の薬",
+      "title": "【第1回】2027年の脳神経内科｜もう使える薬、まだ先の薬",
       "date": "2027-01-01"
     },
     {
@@ -130,35 +130,35 @@
     "date": "2027-01-02",
     "urls": [
       "https://blog.ichisouzo-lab.com/entry/2026/01/11/004510",
-      "https://blog.ichisouzo-lab.com/entry/2025/12/22/142408",
-      "https://blog.ichisouzo-lab.com/entry/2027/01/01/125432",
-      "https://blog.ichisouzo-lab.com/entry/2026/02/06/181222",
       "https://blog.ichisouzo-lab.com/entry/2025/12/23/070547",
+      "https://blog.ichisouzo-lab.com/entry/2025/12/22/142408",
+      "https://blog.ichisouzo-lab.com/entry/2026/02/10/091635",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/24/103920",
       "https://blog.ichisouzo-lab.com/entry/2027/01/01/174303",
-      "https://blog.ichisouzo-lab.com/entry/2025/06/17/142436",
-      "https://blog.ichisouzo-lab.com/entry/2025/03/31/141108",
-      "https://blog.ichisouzo-lab.com/entry/2027/01/01/004852",
-      "https://blog.ichisouzo-lab.com/entry/2025/04/10/072612",
-      "https://blog.ichisouzo-lab.com/entry/2025/05/25/085117",
-      "https://blog.ichisouzo-lab.com/entry/2026/04/11/083220",
-      "https://blog.ichisouzo-lab.com/entry/2026/05/07/161948",
-      "https://blog.ichisouzo-lab.com/entry/2025/11/02/184932",
-      "https://blog.ichisouzo-lab.com/entry/2026/03/18/100922",
-      "https://blog.ichisouzo-lab.com/entry/2026/04/22/165659",
-      "https://blog.ichisouzo-lab.com/entry/2026/04/23/133800",
-      "https://blog.ichisouzo-lab.com/entry/2025/09/01/195249",
+      "https://blog.ichisouzo-lab.com/entry/2025/11/19/063658",
       "https://blog.ichisouzo-lab.com/entry/2025/12/11/040651",
-      "https://blog.ichisouzo-lab.com/entry/2026/04/22/032144",
-      "https://blog.ichisouzo-lab.com/entry/2026/05/06/204047",
-      "https://blog.ichisouzo-lab.com/entry/2026/05/09/060709",
-      "https://blog.ichisouzo-lab.com/entry/2026/06/06/085024",
+      "https://blog.ichisouzo-lab.com/entry/2027/01/01/125432",
+      "https://blog.ichisouzo-lab.com/entry/2025/06/17/142436",
       "https://blog.ichisouzo-lab.com/entry/2026/10/23/162850",
-      "https://blog.ichisouzo-lab.com/entry/2025/04/05/044451",
-      "https://blog.ichisouzo-lab.com/entry/2025/12/20/182855",
-      "https://blog.ichisouzo-lab.com/entry/2026/01/02/182831",
-      "https://blog.ichisouzo-lab.com/entry/2026/02/17/013750",
-      "https://blog.ichisouzo-lab.com/entry/2026/03/03/045557",
-      "https://blog.ichisouzo-lab.com/entry/2026/05/24/103920"
+      "https://blog.ichisouzo-lab.com/entry/2025/04/04/174249",
+      "https://blog.ichisouzo-lab.com/entry/2026/02/06/181222",
+      "https://blog.ichisouzo-lab.com/entry/2025/03/31/141108",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/07/161948",
+      "https://blog.ichisouzo-lab.com/entry/2026/03/18/100922",
+      "https://blog.ichisouzo-lab.com/entry/2026/06/05/161854",
+      "https://blog.ichisouzo-lab.com/entry/2026/04/22/032144",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/05/071044",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/18/204643",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/27/140457",
+      "https://blog.ichisouzo-lab.com/entry/2026/06/03/115539",
+      "https://blog.ichisouzo-lab.com/entry/2026/06/15/023556",
+      "https://blog.ichisouzo-lab.com/entry/2025/07/29/073902",
+      "https://blog.ichisouzo-lab.com/entry/2025/11/02/184932",
+      "https://blog.ichisouzo-lab.com/entry/2025/11/26/101309",
+      "https://blog.ichisouzo-lab.com/entry/2026/05/06/204047",
+      "https://blog.ichisouzo-lab.com/entry/2026/07/23/142835",
+      "https://blog.ichisouzo-lab.com/entry/2026/09/25/210311",
+      "https://blog.ichisouzo-lab.com/entry/2026/10/27/102445"
     ]
   },
   "weekly_feature": {

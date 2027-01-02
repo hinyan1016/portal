@@ -1,6 +1,10 @@
 {
- "cursor": 44,
+ "cursor": 45,
  "articles": {
+  "https://blog.ichisouzo-lab.com/entry/2027/01/02/135521": {
+   "src": "https://tools.ichisouzo-lab.com/infographics/prevention-outlook-2027/overview.png",
+   "img": "thumbs/articles/20270102-135521.webp"
+  },
   "https://blog.ichisouzo-lab.com/entry/2027/01/01/174303": {
    "src": "https://tools.ichisouzo-lab.com/infographics/metabolic-outlook-2027/overview.png",
    "img": "thumbs/articles/20270101-174303.webp"
@@ -5142,8 +5146,8 @@
    "img": "thumbs/articles/20250427-235830.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/04/26/092856": {
-   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261016/20261016222020.png",
-   "img": "thumbs/articles/20250426-092856.webp"
+   "src": "https://tools.ichisouzo-lab.com/infographics/prescription-days-regional/infographic.png",
+   "img": "thumbs/prescription-days-regional.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/04/26/081712": {
    "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20251127/20251127145729.png",
@@ -5186,7 +5190,7 @@
    "img": "thumbs/articles/20250424-113845.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/04/24/022132": {
-   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20251127/20251127150955.png",
+   "src": "https://tools.ichisouzo-lab.com/infographics/b138-family-medical-certificate-ethics/infographic.png",
    "img": "thumbs/articles/20250424-022132.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/04/23/173446": {
@@ -5194,7 +5198,7 @@
    "img": "thumbs/articles/20250423-173446.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/04/23/085755": {
-   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20251215/20251215212451.png",
+   "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/h/hinyan1016/20261027/20261027222408.png",
    "img": "thumbs/articles/20250423-085755.webp"
   },
   "https://blog.ichisouzo-lab.com/entry/2025/04/23/061954": {
